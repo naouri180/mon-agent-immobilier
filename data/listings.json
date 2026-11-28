@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T14:15:05.533Z",
+  "updatedAt": "2026-11-28T22:09:19.669Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -821,8 +821,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -870,8 +870,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -919,8 +919,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -965,7 +965,7 @@
       "procedure": true,
       "quartier": "Beyris",
       "city": "Bayonne",
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-20",
@@ -982,7 +982,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "postalCode": "64100",
-      "distanceKm": 0
+      "distanceKm": 0,
+      "removedOn": "2026-11-28"
     },
     {
       "id": "paruvendu-1292446049",
@@ -1018,8 +1019,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -1069,8 +1070,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -1164,7 +1165,7 @@
       "procedure": true,
       "quartier": null,
       "city": "Bayonne",
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-20",
@@ -1184,7 +1185,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "postalCode": "64100",
-      "distanceKm": 0
+      "distanceKm": 0,
+      "removedOn": "2026-11-28"
     },
     {
       "id": "paruvendu-1290929451",
@@ -1219,8 +1221,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -1267,8 +1269,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -1321,8 +1323,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -1376,8 +1378,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -10395,8 +10397,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -10453,8 +10455,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -10509,8 +10511,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -10575,8 +10577,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -10624,8 +10626,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -10681,8 +10683,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -10730,8 +10732,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -10787,8 +10789,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -10844,8 +10846,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -10901,8 +10903,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -10957,8 +10959,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -11012,8 +11014,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -18125,6 +18127,12 @@
       ],
       "weaknesses": [
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298030539A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -21653,8 +21661,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-11-01",
@@ -21754,8 +21762,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-11-01",
@@ -21803,8 +21811,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-11-01",
@@ -21909,8 +21917,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-28",
+      "lastChecked": "2026-11-28",
       "priceHistory": [
         {
           "date": "2026-11-01",

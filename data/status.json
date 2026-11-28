@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-11-28T14:15:05.533Z",
+  "lastRun": "2026-11-28T22:09:19.669Z",
   "mode": "search",
-  "message": "5 nouvelle(s) annonce(s), 2 baisse(s) de prix, 5 retirée(s). 22 annonce(s) revérifiée(s), 2 source(s) bloquée(s).",
+  "message": "0 nouvelle(s) annonce(s), 0 baisse(s) de prix, 2 retirée(s). 25 annonce(s) revérifiée(s), 2 source(s) bloquée(s).",
   "sources": [
     {
       "name": "Foncia",
@@ -21,16 +21,12 @@
     }
   ],
   "stats": {
-    "pagesFetched": 94,
-    "new": 5,
-    "priceDrops": 2,
-    "removed": 5,
-    "duplicates": 5,
-    "rejected": 6,
-    "rechecked": 22
-  },
-  "notifications": [
-    "ntfy : 1/1 envoyée(s)",
-    "e-mail non configuré (secrets SMTP absents)"
-  ]
+    "pagesFetched": 83,
+    "new": 0,
+    "priceDrops": 0,
+    "removed": 2,
+    "duplicates": 1,
+    "rejected": 4,
+    "rechecked": 25
+  }
 }
