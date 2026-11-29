@@ -1381,7 +1381,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1294636784A1KIVHAP000": {
     "reason": "surface 21 m² hors collecte",
-    "date": "2026-10-28"
+    "date": "2026-11-29"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1295728548A1KIVHAP000": {
     "reason": "surface 88 m² hors collecte",
@@ -1469,7 +1469,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1295677670A1KIVHAP000": {
     "reason": "surface 101 m² hors collecte",
-    "date": "2026-10-30"
+    "date": "2026-11-29"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1292824500A1KIVHAP000": {
     "reason": "surface 108 m² hors collecte",
@@ -1497,7 +1497,7 @@
   },
   "https://www.fnaim.fr/annonce-immobiliere/52481543/17-acheter-appartement-urrugne-64122.htm": {
     "reason": "surface 106 m² hors collecte",
-    "date": "2026-10-30"
+    "date": "2026-11-29"
   },
   "https://www.fnaim.fr/annonce-immobiliere/52248000/17-acheter-appartement-urrugne-64122.htm": {
     "reason": "surface 97 m² hors collecte",
@@ -1513,7 +1513,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296841886A1KIVHAP000": {
     "reason": "surface 107 m² hors collecte",
-    "date": "2026-10-30"
+    "date": "2026-11-29"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296849419A1KIVHAP000": {
     "reason": "surface 110 m² hors collecte",
@@ -1533,7 +1533,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296853794A1KIVHAP000": {
     "reason": "surface 33 m² hors collecte",
-    "date": "2026-10-30"
+    "date": "2026-11-29"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296858134A1KIVHAP000": {
     "reason": "surface 90 m² hors collecte",
@@ -4530,5 +4530,25 @@
   "https://www.fnaim.fr/annonce-immobiliere/53265468/17-acheter-appartement-capbreton-40130.htm": {
     "reason": "surface 32 m² hors collecte",
     "date": "2026-11-28"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298060601A1KIVHAP000": {
+    "reason": "surface 17 m² hors collecte",
+    "date": "2026-11-29"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298061594A1KIVHAP000": {
+    "reason": "surface 86 m² hors collecte",
+    "date": "2026-11-29"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298036929A1KIVHAP000": {
+    "reason": "surface 100 m² hors collecte",
+    "date": "2026-11-29"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298036896A1KIVHAP000": {
+    "reason": "surface 38 m² hors collecte",
+    "date": "2026-11-29"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53266362/17-acheter-appartement-capbreton-40130.htm": {
+    "reason": "surface 32 m² hors collecte",
+    "date": "2026-11-29"
   }
 }

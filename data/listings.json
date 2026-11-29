@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:09:19.669Z",
+  "updatedAt": "2026-11-29T14:17:38.178Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -1234,7 +1234,13 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "postalCode": "64100",
-      "distanceKm": 0
+      "distanceKm": 0,
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298061669A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
+      ]
     },
     {
       "id": "paruvendu-1295470967",
@@ -21966,8 +21972,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-01",
@@ -22016,8 +22022,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-01",
@@ -22063,8 +22069,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-01",
@@ -22113,8 +22119,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-01",
@@ -22164,7 +22170,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-01",
       "lastSeen": "2026-11-20",
@@ -22186,7 +22192,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-11-29"
     },
     {
       "id": "paruvendu-1295814940",
@@ -22223,8 +22230,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-01",
@@ -25880,8 +25887,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -25929,8 +25936,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -25978,8 +25985,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -26025,8 +26032,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -26071,7 +26078,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-11-20",
@@ -26087,7 +26094,8 @@
         "Procédure en cours dans la copropriété",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-11-29"
     },
     {
       "id": "paruvendu-1295992936",
@@ -26125,8 +26133,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -26175,8 +26183,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -26232,8 +26240,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -26282,8 +26290,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -26332,8 +26340,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -26389,8 +26397,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -26439,8 +26447,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -26484,7 +26492,7 @@
       "city": "Urt",
       "postalCode": "64240",
       "distanceKm": 14.7,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-11-20",
@@ -26498,7 +26506,8 @@
       "weaknesses": [
         "Procédure en cours dans la copropriété",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-11-29"
     },
     {
       "id": "paruvendu-1295841082",
@@ -26535,8 +26544,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -26584,8 +26593,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -26745,8 +26754,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -26762,7 +26771,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/53238931/17-acheter-appartement-tarnos-40220.htm",
       "title": "Achat Appartement 2 pièce(s) 53 m² TARNOS 40220 208 750 € - fnaim.fr",
-      "price": 208750,
+      "price": 165000,
       "surface": 53,
       "surfaceCarrez": 45,
       "rooms": 2,
@@ -26777,13 +26786,13 @@
         "type": "inconnu",
         "detail": "parking"
       },
-      "floor": null,
+      "floor": "rez-de-jardin",
       "elevator": true,
       "charges": 600,
       "taxeFonciere": 700,
       "exterior": "1 chambre Balcon Parking / Garage",
       "condition": "inconnu",
-      "year": null,
+      "year": 2018,
       "procedure": null,
       "quartier": null,
       "city": "Tarnos",
@@ -26792,12 +26801,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
           "price": 208750
+        },
+        {
+          "date": "2026-11-29",
+          "price": 165000
         }
       ],
       "weaknesses": [
@@ -26841,8 +26854,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -26890,8 +26903,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -27040,7 +27053,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-11-20",
@@ -27055,7 +27068,8 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-11-29"
     },
     {
       "id": "paruvendu-1297132339",
@@ -27143,8 +27157,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -36720,7 +36734,8 @@
       ],
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297757617A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1297774644A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1297774644A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298036772A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -38163,6 +38178,12 @@
       "weaknesses": [
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298036712A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -38211,6 +38232,12 @@
       "weaknesses": [
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298036773A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -39005,6 +39032,12 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/52948022/17-acheter-appartement-seignosse-40510.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
       ]
     },
     {
@@ -39054,6 +39087,13 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298061582A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298052298A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -39889,6 +39929,201 @@
       ],
       "weaknesses": [
         "Nature du parking non précisée",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "fnaim-64600-774",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53265780/17-acheter-appartement-anglet-64600.htm",
+      "title": "Achat Appartement 2 pièce(s) 45 m² ANGLET 64600 249 100 € - fnaim.fr",
+      "price": 249100,
+      "surface": 45,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "E",
+      "dpeKwh": 258,
+      "ges": "B",
+      "gesKg": 10,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "box",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": 1104,
+      "taxeFonciere": null,
+      "exterior": "1 chambre Terrasse Ascenseur Parking / Garage",
+      "condition": "excellent",
+      "year": 1999,
+      "procedure": false,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
+      "priceHistory": [
+        {
+          "date": "2026-11-29",
+          "price": 249100
+        }
+      ],
+      "weaknesses": [
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "fnaim-64700-775",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53147349/17-acheter-appartement-hendaye-64700.htm",
+      "title": "Achat Appartement 3 pièce(s) 46 m² HENDAYE 64700 330 000 € - fnaim.fr",
+      "price": 330000,
+      "surface": 46,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "D",
+      "dpeKwh": 204,
+      "ges": "B",
+      "gesKg": 7,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": 1176,
+      "taxeFonciere": null,
+      "exterior": "verture sur une agréable terrasse prolonge naturellement l'espace de vie vers",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": false,
+      "quartier": null,
+      "city": "Hendaye",
+      "postalCode": "64700",
+      "distanceKm": 28.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
+      "priceHistory": [
+        {
+          "date": "2026-11-29",
+          "price": 330000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "fnaim-40510-776",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53216378/17-acheter-appartement-seignosse-40510.htm",
+      "title": "Achat Appartement 3 pièce(s) 63 m² SEIGNOSSE 40510 297 000 € - fnaim.fr",
+      "price": 297000,
+      "surface": 63,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 100,
+      "ges": "C",
+      "gesKg": 21,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "exterieur",
+        "detail": "parking"
+      },
+      "floor": "rez-de-jardin",
+      "elevator": true,
+      "charges": 750,
+      "taxeFonciere": null,
+      "exterior": "Situé en rez-de-jardin, cet appartement de 63,5 m² en très bon état",
+      "condition": "bon",
+      "year": null,
+      "procedure": true,
+      "quartier": null,
+      "city": "Seignosse",
+      "postalCode": "40510",
+      "distanceKm": 23.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
+      "priceHistory": [
+        {
+          "date": "2026-11-29",
+          "price": 297000
+        }
+      ],
+      "weaknesses": [
+        "Procédure en cours dans la copropriété",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "fnaim-52958125",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/52958125/17-acheter-appartement-landes-40.htm",
+      "title": "Achat Appartement 3 pièce(s) 63 m² 330 000 € - fnaim.fr",
+      "price": 330000,
+      "surface": 63,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 76,
+      "ges": "C",
+      "gesKg": 14,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "couvert",
+        "detail": "parking"
+      },
+      "floor": "rez-de-jardin",
+      "elevator": true,
+      "charges": 1050,
+      "taxeFonciere": null,
+      "exterior": "nt T3 de 64 m² en rez-de-jardin, situé dans une résidence récente de 2018 et",
+      "condition": "inconnu",
+      "year": 2018,
+      "procedure": false,
+      "quartier": null,
+      "city": "Seignosse",
+      "postalCode": "40510",
+      "distanceKm": 23.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
+      "priceHistory": [
+        {
+          "date": "2026-11-29",
+          "price": 330000
+        }
+      ],
+      "weaknesses": [
+        "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
