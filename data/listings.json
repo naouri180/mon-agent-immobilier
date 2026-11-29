@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:17:38.178Z",
+  "updatedAt": "2026-11-29T22:10:15.138Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -1429,7 +1429,7 @@
       "procedure": false,
       "quartier": "Saint-Esprit",
       "city": "Bayonne",
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-21",
@@ -1446,7 +1446,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "postalCode": "64100",
-      "distanceKm": 0
+      "distanceKm": 0,
+      "removedOn": "2026-11-29"
     },
     {
       "id": "fnaim-64100",
@@ -1482,8 +1483,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -1531,8 +1532,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -1581,8 +1582,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -30765,8 +30766,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -30810,7 +30811,7 @@
       "city": "Biarritz",
       "postalCode": "64200",
       "distanceKm": 6.8,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-14",
       "lastSeen": "2026-11-20",
@@ -30824,7 +30825,8 @@
       "weaknesses": [
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-11-29"
     },
     {
       "id": "paruvendu-1297413405",
@@ -30861,8 +30863,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -30914,7 +30916,7 @@
       "city": "Bidart",
       "postalCode": "64210",
       "distanceKm": 11.2,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-14",
       "lastSeen": "2026-11-20",
@@ -30935,7 +30937,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-11-29"
     },
     {
       "id": "paruvendu-1297406254",
@@ -31029,8 +31032,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31085,8 +31088,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31139,8 +31142,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31189,8 +31192,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31354,8 +31357,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31404,8 +31407,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31463,7 +31466,8 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00582487",
@@ -31511,7 +31515,8 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00852090",
@@ -31559,7 +31564,8 @@
       "weaknesses": [
         "Nature du parking non précisée",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00824774",
@@ -31608,7 +31614,8 @@
       "weaknesses": [
         "Parking non confirmé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00822812",
@@ -31657,7 +31664,8 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00786621",
@@ -35847,8 +35855,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-20",
@@ -35897,8 +35905,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-20",
@@ -35946,8 +35954,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-20",
@@ -35996,8 +36004,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-20",
@@ -36015,7 +36023,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/53254404/17-acheter-appartement-anglet-64600.htm",
       "title": "Achat Appartement 2 pièce(s) 41 m² ANGLET 64600 220 000 € - fnaim.fr",
-      "price": 220000,
+      "price": 123100,
       "surface": 41,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -36030,7 +36038,7 @@
         "type": "inconnu",
         "detail": "parking"
       },
-      "floor": null,
+      "floor": "2ème étage",
       "elevator": true,
       "charges": 1140,
       "taxeFonciere": null,
@@ -36045,12 +36053,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-20",
           "price": 220000
+        },
+        {
+          "date": "2026-11-29",
+          "price": 123100
         }
       ],
       "weaknesses": [
@@ -36100,8 +36112,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-20",
@@ -36118,7 +36130,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1296416360A1KIVHAP000",
       "title": "Annonce vente appartement 4 pièces de 80m2 à Bayonne (64100) - ParuVendu.fr ref 992791343120",
-      "price": 336000,
+      "price": 321000,
       "surface": 80,
       "surfaceCarrez": null,
       "rooms": 4,
@@ -36148,12 +36160,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29",
       "priceHistory": [
         {
           "date": "2026-11-20",
           "price": 336000
+        },
+        {
+          "date": "2026-11-29",
+          "price": 321000
         }
       ],
       "weaknesses": [
@@ -36194,7 +36210,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-11-20",
@@ -36210,7 +36226,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-11-29"
     },
     {
       "id": "fnaim-64700-700",
