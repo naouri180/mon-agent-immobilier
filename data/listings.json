@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:58:43.778Z",
+  "updatedAt": "2026-12-04T19:07:34.686Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -9737,7 +9737,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1296315655A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1296914168A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1296976937A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1297216167A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1297216167A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298241436A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -16070,7 +16071,8 @@
       ],
       "altUrls": [
         "https://www.fnaim.fr/annonce-immobiliere/52908126/17-acheter-appartement-pyrenees-atlantiques-.htm",
-        "https://www.fnaim.fr/annonce-immobiliere/53274672/17-acheter-appartement-bayonne-64100.htm"
+        "https://www.fnaim.fr/annonce-immobiliere/53274672/17-acheter-appartement-bayonne-64100.htm",
+        "https://www.fnaim.fr/annonce-immobiliere/53274681/17-acheter-appartement-bayonne-64100.htm"
       ],
       "duplicates": [
         "fnaim.fr"
@@ -38439,6 +38441,12 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298248326A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -41855,6 +41863,204 @@
       ],
       "duplicates": [
         "fnaim.fr"
+      ]
+    },
+    {
+      "id": "paruvendu-1298249019",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298249019A1KIVHAP000",
+      "title": "Annonce vente appartement 4 pièces de 80m2 à Biarritz (64200) - ParuVendu.fr ref 992792966586",
+      "price": 470000,
+      "surface": 80,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "C",
+      "dpeKwh": 130,
+      "ges": "C",
+      "gesKg": 25,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "box",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": 1440,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Biarritz",
+      "postalCode": "64200",
+      "distanceKm": 6.8,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 470000
+        }
+      ],
+      "weaknesses": [
+        "Prix au m² élevé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298246510",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298246510A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 65m2 à Tarnos (40220) - ParuVendu.fr ref 992792964113",
+      "price": 298000,
+      "surface": 65,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 66,
+      "ges": "C",
+      "gesKg": 12,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "box",
+        "detail": "parking"
+      },
+      "floor": "rez-de-jardin",
+      "elevator": true,
+      "charges": 900,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": 2021,
+      "procedure": true,
+      "quartier": null,
+      "city": "Tarnos",
+      "postalCode": "40220",
+      "distanceKm": 5.5,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 298000
+        }
+      ],
+      "weaknesses": [
+        "Procédure en cours dans la copropriété",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298242297",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298242297A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 66m2 à Saint jean de luz (64500) - ParuVendu.fr ref 992792960092",
+      "price": 495000,
+      "surface": 66,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 121,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": "1er étage",
+      "elevator": true,
+      "charges": 1200,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Saint-Jean-de-Luz",
+      "postalCode": "64500",
+      "distanceKm": 19.2,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 495000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "Prix au m² élevé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298248595",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298248595A1KIVHAP000",
+      "title": "Appartement de luxe à vendre à Capbreton (40130) | 625 000 € | 4 pièces | 83 m² - ParuVendu.fr ref 992792966164",
+      "price": 625000,
+      "surface": 83,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "C",
+      "dpeKwh": 72,
+      "ges": "C",
+      "gesKg": 13,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "box",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": 1112,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "bon",
+      "year": null,
+      "procedure": true,
+      "quartier": null,
+      "city": "Capbreton",
+      "postalCode": "40130",
+      "distanceKm": 16.9,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 625000
+        }
+      ],
+      "weaknesses": [
+        "Procédure en cours dans la copropriété",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
   ]
