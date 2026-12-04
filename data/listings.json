@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:04:59.560Z",
+  "updatedAt": "2026-12-04T05:58:43.778Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -582,7 +582,8 @@
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1295566028A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297873034A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1297913847A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1297913847A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298209531A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -3251,7 +3252,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297025014A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297087975A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298092952A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298181861A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298181861A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298223210A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -16067,7 +16069,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.fnaim.fr/annonce-immobiliere/52908126/17-acheter-appartement-pyrenees-atlantiques-.htm"
+        "https://www.fnaim.fr/annonce-immobiliere/52908126/17-acheter-appartement-pyrenees-atlantiques-.htm",
+        "https://www.fnaim.fr/annonce-immobiliere/53274672/17-acheter-appartement-bayonne-64100.htm"
       ],
       "duplicates": [
         "fnaim.fr"
@@ -20382,6 +20385,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298199662A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -30920,7 +30929,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297412138A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297757422A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298092953A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298181866A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298181866A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298228663A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -40231,6 +40241,13 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/52958125/17-acheter-appartement-landes-.htm",
+        "https://www.fnaim.fr/annonce-immobiliere/53043127/17-acheter-appartement-seignosse-40510.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
       ]
     },
     {
@@ -41372,6 +41389,12 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/53273886/17-acheter-appartement-hendaye-64700.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
       ]
     },
     {
@@ -41420,6 +41443,418 @@
       "weaknesses": [
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298221385",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298221385A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 61m2 à Bayonne (64100) - ParuVendu.fr ref 992792941220",
+      "price": 289000,
+      "surface": 61,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "B",
+      "dpeKwh": 35,
+      "ges": "B",
+      "gesKg": 2,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking"
+      },
+      "floor": "3ème étage",
+      "elevator": true,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 289000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298201651",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298201651A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 67m2 à Tarnos (40220) - ParuVendu.fr ref 992792922603",
+      "price": 250000,
+      "surface": 67,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "E",
+      "dpeKwh": 317,
+      "ges": "D",
+      "gesKg": 12,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "garage",
+        "detail": "parking"
+      },
+      "floor": "rez-de-chaussée",
+      "elevator": null,
+      "charges": 1000,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": true,
+      "quartier": null,
+      "city": "Tarnos",
+      "postalCode": "40220",
+      "distanceKm": 5.5,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 250000
+        }
+      ],
+      "weaknesses": [
+        "Procédure en cours dans la copropriété",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298200921",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298200921A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 70m2 à Saint-pierre-d",
+      "price": 238500,
+      "surface": 70,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 173,
+      "ges": "A",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking"
+      },
+      "floor": "rez-de-chaussée",
+      "elevator": null,
+      "charges": 1136,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": true,
+      "quartier": null,
+      "city": "Saint-Pierre-d'Irube",
+      "postalCode": "64990",
+      "distanceKm": 2.2,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 238500
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Procédure en cours dans la copropriété",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298198653",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298198653A1KIVHAP000",
+      "title": "Annonce vente appartement 4 pièces de 79m2 à Saint jean de luz (64500) - ParuVendu.fr ref 992792919845",
+      "price": 369000,
+      "surface": 79,
+      "surfaceCarrez": 69,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "D",
+      "dpeKwh": 201,
+      "ges": "D",
+      "gesKg": 41,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "box",
+        "detail": "parking"
+      },
+      "floor": "rez-de-chaussée",
+      "elevator": null,
+      "charges": 771,
+      "taxeFonciere": null,
+      "exterior": null,
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Saint-Jean-de-Luz",
+      "postalCode": "64500",
+      "distanceKm": 19.2,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 369000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298219170",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298219170A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 41m2 à Hendaye (64700) - ParuVendu.fr ref 992792939034",
+      "price": 169500,
+      "surface": 41,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "D",
+      "dpeKwh": 206,
+      "ges": "B",
+      "gesKg": 7,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "garage",
+        "detail": "garage hendaye"
+      },
+      "floor": "dernier étage",
+      "elevator": false,
+      "charges": 855,
+      "taxeFonciere": null,
+      "exterior": "le 2 pièce(s) 41 m2 avec balcon et son garage Hendaye",
+      "condition": "bon",
+      "year": null,
+      "procedure": false,
+      "quartier": null,
+      "city": "Hendaye",
+      "postalCode": "64700",
+      "distanceKm": 28.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 169500
+        }
+      ],
+      "weaknesses": [
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/53273861/17-acheter-appartement-hendaye-64700.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
+      ]
+    },
+    {
+      "id": "fnaim-64340-807",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53271440/17-acheter-appartement-boucau-64340.htm",
+      "title": "Achat Appartement 2 pièce(s) 64 m² BOUCAU 64340 265 000 € - fnaim.fr",
+      "price": 265000,
+      "surface": 64,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "C",
+      "dpeKwh": 140,
+      "ges": "A",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking"
+      },
+      "floor": "rez-de-jardin",
+      "elevator": true,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "1 chambre Terrasse Parking / Garage",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": false,
+      "quartier": null,
+      "city": "Boucau",
+      "postalCode": "64340",
+      "distanceKm": 3.6,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 265000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/53271461/17-acheter-appartement-boucau-64340.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
+      ]
+    },
+    {
+      "id": "fnaim-64700-808",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53271456/17-acheter-appartement-hendaye-64700.htm",
+      "title": "Achat Appartement 3 pièce(s) 46 m² HENDAYE 64700 310 000 € - fnaim.fr",
+      "price": 310000,
+      "surface": 46,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 154,
+      "ges": "A",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": 1187,
+      "taxeFonciere": null,
+      "exterior": "d'un accès direct à une terrasse extérieure offrant un net aperçu mer",
+      "condition": "travaux",
+      "year": null,
+      "procedure": false,
+      "quartier": null,
+      "city": "Hendaye",
+      "postalCode": "64700",
+      "distanceKm": 28.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 310000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/53271403/17-acheter-appartement-hendaye-64700.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
+      ]
+    },
+    {
+      "id": "fnaim-40510-809",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53219020/17-acheter-appartement-seignosse-40510.htm",
+      "title": "Achat Appartement 3 pièce(s) 68 m² SEIGNOSSE 40510 426 000 € - fnaim.fr",
+      "price": 426000,
+      "surface": 68,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 67,
+      "ges": "C",
+      "gesKg": 12,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "garage",
+        "detail": "parking"
+      },
+      "floor": "2ème étage",
+      "elevator": true,
+      "charges": 1068,
+      "taxeFonciere": null,
+      "exterior": "2 chambres Terrasse Ascenseur Parking / Garage",
+      "condition": "excellent",
+      "year": null,
+      "procedure": false,
+      "quartier": null,
+      "city": "Seignosse",
+      "postalCode": "40510",
+      "distanceKm": 23.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 426000
+        }
+      ],
+      "weaknesses": [
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/53219057/17-acheter-appartement-seignosse-40510.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
       ]
     }
   ]
