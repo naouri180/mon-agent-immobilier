@@ -693,7 +693,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296674607A1KIVHAP000": {
     "reason": "surface 35 m² hors collecte",
-    "date": "2026-10-26"
+    "date": "2026-12-05"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1293268641A1KIVHAP000": {
     "reason": "surface 86 m² hors collecte",
@@ -4665,6 +4665,26 @@
   },
   "https://www.fnaim.fr/annonce-immobiliere/53275648/17-acheter-appartement-ondres-40440.htm": {
     "reason": "surface 102 m² hors collecte",
+    "date": "2026-12-05"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298310500A1KIVHAP000": {
+    "reason": "surface 110 m² hors collecte",
+    "date": "2026-12-05"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298310501A1KIVHAP000": {
+    "reason": "surface 110 m² hors collecte",
+    "date": "2026-12-05"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298310502A1KIVHAP000": {
+    "reason": "surface 115 m² hors collecte",
+    "date": "2026-12-05"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298310503A1KIVHAP000": {
+    "reason": "surface 115 m² hors collecte",
+    "date": "2026-12-05"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298316562A1KIVHAP000": {
+    "reason": "surface 90 m² hors collecte",
     "date": "2026-12-05"
   }
 }
