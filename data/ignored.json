@@ -689,7 +689,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1293066562A1KIVHAP000": {
     "reason": "surface 32 m² hors collecte",
-    "date": "2026-10-26"
+    "date": "2026-12-05"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296674607A1KIVHAP000": {
     "reason": "surface 35 m² hors collecte",
@@ -4650,5 +4650,21 @@
   "https://www.fnaim.fr/annonce-immobiliere/53271462/17-acheter-appartement-seignosse-40510.htm": {
     "reason": "surface 27 m² hors collecte",
     "date": "2026-12-04"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298261427A1KIVHAP000": {
+    "reason": "surface 152 m² hors collecte",
+    "date": "2026-12-05"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298269114A1KIVHAP000": {
+    "reason": "surface 107 m² hors collecte",
+    "date": "2026-12-05"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298297280A1KIVHAP000": {
+    "reason": "surface 106 m² hors collecte",
+    "date": "2026-12-05"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53275648/17-acheter-appartement-ondres-40440.htm": {
+    "reason": "surface 102 m² hors collecte",
+    "date": "2026-12-05"
   }
 }

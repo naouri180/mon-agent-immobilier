@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:07:34.686Z",
+  "updatedAt": "2026-12-05T14:25:09.015Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -42060,6 +42060,151 @@
       "weaknesses": [
         "Procédure en cours dans la copropriété",
         "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298291494",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298291494A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 57m2 à Anglet (64600) - ParuVendu.fr ref 992793005658",
+      "price": 392000,
+      "surface": 57,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 71,
+      "ges": "C",
+      "gesKg": 13,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "box",
+        "detail": "une place de stationnement sécurisé pouvant être boxé, un local à vélos et un emplacem"
+      },
+      "floor": "3e étage",
+      "elevator": true,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "lastChecked": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 392000
+        }
+      ],
+      "weaknesses": [
+        "Prix au m² élevé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298293415",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298293415A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 85m2 à Boucau (64340) - ParuVendu.fr ref 992793007425",
+      "price": 293000,
+      "surface": 85,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 177,
+      "ges": "B",
+      "gesKg": 7,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "box",
+        "detail": "garage"
+      },
+      "floor": "rez-de-chaussée",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": null,
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Boucau",
+      "postalCode": "64340",
+      "distanceKm": 3.6,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "lastChecked": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 293000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298281998",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298281998A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 67m2 à St vincent de tyrosse (40230) - ParuVendu.fr ref 992792996451",
+      "price": 183000,
+      "surface": 67,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "D",
+      "dpeKwh": 194,
+      "ges": "D",
+      "gesKg": 7,
+      "dpeDerived": false,
+      "parking": {
+        "count": 5,
+        "type": "inconnu",
+        "detail": "5 parking st vincent de tyrosse"
+      },
+      "floor": "rez-de-chaussée",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "bon",
+      "year": null,
+      "procedure": false,
+      "quartier": null,
+      "city": "Saint-Vincent-de-Tyrosse",
+      "postalCode": "40230",
+      "distanceKm": 23,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "lastChecked": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 183000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
