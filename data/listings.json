@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:27:16.976Z",
+  "updatedAt": "2026-12-06T22:23:21.052Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -25159,6 +25159,12 @@
         "Nature du parking non précisée",
         "Procédure en cours dans la copropriété",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298339144A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -42519,6 +42525,56 @@
       ],
       "weaknesses": [
         "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298347604",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298347604A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 59m2 à Anglet (64600) - ParuVendu.fr ref 992793049039",
+      "price": 338000,
+      "surface": 59,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "nt 3 PIÈCES de 59m² + UN BALCON - ANGLET Anglet",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "price": 338000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
