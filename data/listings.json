@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:23:21.052Z",
+  "updatedAt": "2026-12-07T17:03:26.663Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -11211,6 +11211,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/52978935/17-acheter-appartement-seignosse-40510.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
       ]
     },
     {
@@ -35205,6 +35211,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/53277588/17-acheter-appartement-soorts-hossegor-40150.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
       ]
     },
     {
@@ -38463,10 +38475,12 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298248326A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298248326A1KIVHAP000",
+        "https://www.fnaim.fr/annonce-immobiliere/53277547/17-acheter-appartement-hendaye-64700.htm"
       ],
       "duplicates": [
-        "paruvendu.fr"
+        "paruvendu.fr",
+        "fnaim.fr"
       ]
     },
     {
@@ -42576,6 +42590,156 @@
       "weaknesses": [
         "Parking non confirmé",
         "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298370523A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
+      ]
+    },
+    {
+      "id": "paruvendu-1298377181",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298377181A1KIVHAP000",
+      "title": "Annonce vente appartement 4 pièces de 84m2 à Bayonne (64100) - ParuVendu.fr ref 992793075964",
+      "price": 385900,
+      "surface": 84,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking - bayonne bayonne"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "IÈCES de 84m² + UN GRAND BALCON + PARKING - BAYONNE Bayonne",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "lastChecked": "2026-12-07",
+      "priceHistory": [
+        {
+          "date": "2026-12-07",
+          "price": 385900
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298376166",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298376166A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 43m2 à Hendaye (64700) - ParuVendu.fr ref 992793075121",
+      "price": 185000,
+      "surface": 43,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "C",
+      "dpeKwh": 109,
+      "ges": "C",
+      "gesKg": 20,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "souterrain",
+        "detail": "parking sécurisé en sous sol hendaye"
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": 1080,
+      "taxeFonciere": null,
+      "exterior": "Appartement T2 rénové + balcon + parking sécurisé en sous sol Hendaye",
+      "condition": "travaux",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Hendaye",
+      "postalCode": "64700",
+      "distanceKm": 28.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "lastChecked": "2026-12-07",
+      "priceHistory": [
+        {
+          "date": "2026-12-07",
+          "price": 185000
+        }
+      ],
+      "weaknesses": [
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "fnaim-40150-826",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53277592/17-acheter-appartement-soorts-hossegor-40150.htm",
+      "title": "Achat Appartement 3 pièce(s) 65 m² SOORTS HOSSEGOR 40150 599 000 € - fnaim.fr",
+      "price": 599000,
+      "surface": 65,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "D",
+      "dpeKwh": 241,
+      "ges": "B",
+      "gesKg": 7,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "souterrain",
+        "detail": "parking"
+      },
+      "floor": "rez-de-chaussée",
+      "elevator": true,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "2 chambres Terrasse Parking / Garage",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": false,
+      "quartier": null,
+      "city": "Soorts-Hossegor",
+      "postalCode": "40150",
+      "distanceKm": 20.1,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "lastChecked": "2026-12-07",
+      "priceHistory": [
+        {
+          "date": "2026-12-07",
+          "price": 599000
+        }
+      ],
+      "weaknesses": [
+        "Prix au m² élevé",
+        "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
