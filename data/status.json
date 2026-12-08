@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-07T17:03:26.663Z",
+  "lastRun": "2026-12-08T16:46:00.597Z",
   "mode": "search",
-  "message": "3 nouvelle(s) annonce(s), 0 baisse(s) de prix, 0 retirée(s). 0 annonce(s) revérifiée(s), 2 source(s) bloquée(s).",
+  "message": "6 nouvelle(s) annonce(s), 0 baisse(s) de prix, 0 retirée(s). 0 annonce(s) revérifiée(s), 2 source(s) bloquée(s).",
   "sources": [
     {
       "name": "Foncia",
@@ -9,11 +9,11 @@
     },
     {
       "name": "ParuVendu",
-      "result": "343 annonce(s) listée(s)"
+      "result": "341 annonce(s) listée(s)"
     },
     {
       "name": "FNAIM",
-      "result": "313 annonce(s) listée(s)"
+      "result": "314 annonce(s) listée(s)"
     },
     {
       "name": "Capifrance",
@@ -21,8 +21,8 @@
     }
   ],
   "stats": {
-    "pagesFetched": 96,
-    "new": 3,
+    "pagesFetched": 99,
+    "new": 6,
     "priceDrops": 0,
     "removed": 0,
     "duplicates": 4,

@@ -129,7 +129,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296158266A1KIVHAP000": {
     "reason": "surface 37 m² hors collecte",
-    "date": "2026-10-25"
+    "date": "2026-12-08"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1289773336A1KIVHAP000": {
     "reason": "surface 123 m² hors collecte",
@@ -1901,7 +1901,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297011919A1KIVHAP000": {
     "reason": "surface 31 m² hors collecte",
-    "date": "2026-11-04"
+    "date": "2026-12-08"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1289814819A1KIVHAP000": {
     "reason": "surface 28 m² hors collecte",
@@ -2493,7 +2493,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297126422A1KIVHAP000": {
     "reason": "surface 138 m² hors collecte",
-    "date": "2026-11-07"
+    "date": "2026-12-08"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297132149A1KIVHAP000": {
     "reason": "surface 20 m² hors collecte",
@@ -2633,7 +2633,7 @@
   },
   "https://www.fnaim.fr/annonce-immobiliere/53241076/17-acheter-appartement-bidart-64210.htm": {
     "reason": "surface 29 m² hors collecte",
-    "date": "2026-11-08"
+    "date": "2026-12-08"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297189500A1KIVHAP000": {
     "reason": "commune non reconnue",
@@ -4710,5 +4710,33 @@
   "https://www.fnaim.fr/annonce-immobiliere/53277573/17-acheter-appartement-soorts-hossegor-40150.htm": {
     "reason": "déjà vendu / sous compromis",
     "date": "2026-12-07"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298389759A1KIVHAP000": {
+    "reason": "surface 34 m² hors collecte",
+    "date": "2026-12-08"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298389603A1KIVHAP000": {
+    "reason": "surface 129 m² hors collecte",
+    "date": "2026-12-08"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298376245A1KIVHAP000": {
+    "reason": "surface 107 m² hors collecte",
+    "date": "2026-12-08"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298389604A1KIVHAP000": {
+    "reason": "surface 91 m² hors collecte",
+    "date": "2026-12-08"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298389607A1KIVHAP000": {
+    "reason": "surface 132 m² hors collecte",
+    "date": "2026-12-08"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298389606A1KIVHAP000": {
+    "reason": "surface 86 m² hors collecte",
+    "date": "2026-12-08"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298405168A1KIVHAP000": {
+    "reason": "surface 96 m² hors collecte",
+    "date": "2026-12-08"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:03:26.663Z",
+  "updatedAt": "2026-12-08T16:46:00.597Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -39287,6 +39287,12 @@
       "weaknesses": [
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298372810A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -39337,6 +39343,12 @@
         "Parking non confirmé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298406963A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -40442,7 +40454,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298181873A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298181873A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298413554A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -41334,6 +41347,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298389610A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -42739,6 +42758,304 @@
       ],
       "weaknesses": [
         "Prix au m² élevé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298409547",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298409547A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 64m2 à Bayonne (64100) - ParuVendu.fr ref 992793105331",
+      "price": 290000,
+      "surface": 64,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "D",
+      "dpeKwh": 221,
+      "ges": "D",
+      "gesKg": 46,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": 1468,
+      "taxeFonciere": null,
+      "exterior": "x de 63,5 m² avec grande terrasse Bayonne",
+      "condition": "travaux",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "lastChecked": "2026-12-08",
+      "priceHistory": [
+        {
+          "date": "2026-12-08",
+          "price": 290000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298399051",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298399051A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 58m2 à Bayonne (64100) - ParuVendu.fr ref 992793095803",
+      "price": 230000,
+      "surface": 58,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 69,
+      "ges": "C",
+      "gesKg": 12,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "exterieur",
+        "detail": "une place de stationnement privative"
+      },
+      "floor": "1er étage",
+      "elevator": true,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "nt Bayonne 3 pièces avec terrasse Bayonne",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": "Belharra",
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "lastChecked": "2026-12-08",
+      "priceHistory": [
+        {
+          "date": "2026-12-08",
+          "price": 230000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298399049",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298399049A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 41m2 à Anglet (64600) - ParuVendu.fr ref 992793095801",
+      "price": 290000,
+      "surface": 41,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "C",
+      "dpeKwh": 155,
+      "ges": "A",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": 1200,
+      "taxeFonciere": 810,
+      "exterior": "ppartement 2 pièces avec terrasse Anglet",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": false,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "lastChecked": "2026-12-08",
+      "priceHistory": [
+        {
+          "date": "2026-12-08",
+          "price": 290000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "Charges élevées",
+        "Prix au m² élevé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298398144",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298398144A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 41m2 à Capbreton (40130) - ParuVendu.fr ref 992793094993",
+      "price": 290000,
+      "surface": 41,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "C",
+      "dpeKwh": 122,
+      "ges": "C",
+      "gesKg": 24,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "box",
+        "detail": "parking"
+      },
+      "floor": "2ème étage",
+      "elevator": true,
+      "charges": 760,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": true,
+      "quartier": null,
+      "city": "Capbreton",
+      "postalCode": "40130",
+      "distanceKm": 16.9,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "lastChecked": "2026-12-08",
+      "priceHistory": [
+        {
+          "date": "2026-12-08",
+          "price": 290000
+        }
+      ],
+      "weaknesses": [
+        "Procédure en cours dans la copropriété",
+        "Prix au m² élevé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298389608",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298389608A1KIVHAP000",
+      "title": "Annonce vente appartement 4 pièces de 75m2 à Soorts hossegor (40150) - ParuVendu.fr ref 992793086819",
+      "price": 565000,
+      "surface": 75,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "A",
+      "dpeKwh": 50,
+      "ges": "D",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "ment Appartement T4 avec terrasse en étage à Soorts-Hossegor Soorts hossegor",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Soorts-Hossegor",
+      "postalCode": "40150",
+      "distanceKm": 20.1,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "lastChecked": "2026-12-08",
+      "priceHistory": [
+        {
+          "date": "2026-12-08",
+          "price": 565000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "fnaim-64200-832",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53278959/17-acheter-appartement-biarritz-64200.htm",
+      "title": "Achat Appartement 2 pièce(s) 50 m² BIARRITZ 64200 150 000 € - fnaim.fr",
+      "price": 150000,
+      "surface": 50,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "D",
+      "dpeKwh": 223,
+      "ges": "B",
+      "gesKg": 8,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": 1700,
+      "taxeFonciere": null,
+      "exterior": "1 chambre Balcon",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": false,
+      "quartier": null,
+      "city": "Biarritz",
+      "postalCode": "64200",
+      "distanceKm": 6.8,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "lastChecked": "2026-12-08",
+      "priceHistory": [
+        {
+          "date": "2026-12-08",
+          "price": 150000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "Charges élevées",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
