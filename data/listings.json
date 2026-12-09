@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:46:00.597Z",
+  "updatedAt": "2026-12-09T18:59:29.381Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -3253,7 +3253,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297087975A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298092952A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298181861A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298223210A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298223210A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298413589A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -30944,7 +30945,9 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297757422A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298092953A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298181866A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298228663A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298228663A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298428369A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298413591A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -33292,6 +33295,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298421652A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -36679,7 +36688,8 @@
       ],
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297973399A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298316302A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298316302A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298458949A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -36741,7 +36751,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297973716A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298010877A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298010878A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298316417A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298316417A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298459067A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -37923,7 +37934,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298337280A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298337280A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298459564A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -38267,6 +38279,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298446546A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -38423,6 +38441,12 @@
       "weaknesses": [
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/53258624/17-acheter-appartement-pyrenees-atlantiques-.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
       ]
     },
     {
@@ -39495,6 +39519,12 @@
         "Parking non confirmé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/53262001/17-acheter-appartement-pyrenees-atlantiques-.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
       ]
     },
     {
@@ -43056,6 +43086,110 @@
       "weaknesses": [
         "Parking non confirmé",
         "Charges élevées",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "fnaim-64340-833",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53279890/17-acheter-appartement-boucau-64340.htm",
+      "title": "Achat Appartement 2 pièce(s) 47 m² BOUCAU 64340 200 000 € - fnaim.fr",
+      "price": 200000,
+      "surface": 47,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "C",
+      "dpeKwh": 165,
+      "ges": "A",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "exterieur",
+        "detail": "parking"
+      },
+      "floor": "dernier étage",
+      "elevator": true,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "1 chambre Balcon Parking / Garage",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": false,
+      "quartier": null,
+      "city": "Boucau",
+      "postalCode": "64340",
+      "distanceKm": 3.6,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "priceHistory": [
+        {
+          "date": "2026-12-09",
+          "price": 200000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/53279841/17-acheter-appartement-boucau-64340.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
+      ]
+    },
+    {
+      "id": "fnaim-40510-834",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53279153/17-acheter-appartement-seignosse-40510.htm",
+      "title": "Achat Appartement 4 pièce(s) 76 m² SEIGNOSSE 40510 289 000 € - fnaim.fr",
+      "price": 289000,
+      "surface": 76,
+      "surfaceCarrez": 38,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "E",
+      "dpeKwh": 304,
+      "ges": "C",
+      "gesKg": 12,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": "3e et dernier étage",
+      "elevator": true,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "3 chambres Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Seignosse",
+      "postalCode": "40510",
+      "distanceKm": 23.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "priceHistory": [
+        {
+          "date": "2026-12-09",
+          "price": 289000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
