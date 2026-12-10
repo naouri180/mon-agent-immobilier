@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:59:29.381Z",
+  "updatedAt": "2026-12-10T20:55:17.314Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -787,7 +787,13 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "postalCode": "64100",
-      "distanceKm": 0
+      "distanceKm": 0,
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298444777A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
+      ]
     },
     {
       "id": "paruvendu-1289547977",
@@ -3254,7 +3260,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298092952A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298181861A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298223210A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298413589A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298413589A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298488514A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -9329,7 +9336,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1297485672A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1297485672A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298468637A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -11214,10 +11222,12 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.fnaim.fr/annonce-immobiliere/52978935/17-acheter-appartement-seignosse-40510.htm"
+        "https://www.fnaim.fr/annonce-immobiliere/52978935/17-acheter-appartement-seignosse-40510.htm",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298488506A1KIVHAP000"
       ],
       "duplicates": [
-        "fnaim.fr"
+        "fnaim.fr",
+        "paruvendu.fr"
       ]
     },
     {
@@ -30947,7 +30957,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298181866A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298228663A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298428369A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298413591A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298413591A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298488515A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -37176,6 +37187,12 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298499036A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -41035,6 +41052,12 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298488507A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -43190,6 +43213,500 @@
       ],
       "weaknesses": [
         "Parking non confirmé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1297245789",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1297245789A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 63m2 à Bayonne (64100) - ParuVendu.fr ref 992792068537",
+      "price": 239500,
+      "surface": 63,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "B",
+      "dpeKwh": 106,
+      "ges": "B",
+      "gesKg": 6,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking"
+      },
+      "floor": "2 ème étage",
+      "elevator": null,
+      "charges": 1840,
+      "taxeFonciere": null,
+      "exterior": "es de 63 m2 environ avec balcon et vue, BAYONNE (64) Bayonne",
+      "condition": "excellent",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "price": 239500
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Charges élevées",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298474401",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298474401A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 47m2 à Bayonne (64100) - ParuVendu.fr ref 992793164486",
+      "price": 153700,
+      "surface": 47,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "D",
+      "dpeKwh": 239,
+      "ges": "B",
+      "gesKg": 7,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": "3e étage",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": null,
+      "condition": "travaux",
+      "year": null,
+      "procedure": true,
+      "quartier": "Grand Bayonne",
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "price": 153700
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "Procédure en cours dans la copropriété",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298492990",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298492990A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 72m2 à Anglet (64600) - ParuVendu.fr ref 992793181264",
+      "price": 402800,
+      "surface": 72,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 88,
+      "ges": "C",
+      "gesKg": 18,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "inconnu",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "bon",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "price": 402800
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298488464",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298488464A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 68m2 à Anglet (64600) - ParuVendu.fr ref 992793177313",
+      "price": 437000,
+      "surface": 68,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "B",
+      "dpeKwh": 63,
+      "ges": "C",
+      "gesKg": 15,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "garage",
+        "detail": "garage anglet"
+      },
+      "floor": "rez-de-chaussée",
+      "elevator": null,
+      "charges": 1164,
+      "taxeFonciere": null,
+      "exterior": "ENT TROIS PIÈCES AVEC UN TERRASSE ET GARAGE Anglet",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "price": 437000
+        }
+      ],
+      "weaknesses": [
+        "Prix au m² élevé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298476977",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298476977A1KIVHAP000",
+      "title": "Appartement de luxe à vendre à Biarritz (64200) | 650 000 € | 2 pièces | 51 m² - ParuVendu.fr ref 992793167022",
+      "price": 650000,
+      "surface": 51,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "E",
+      "dpeKwh": 327,
+      "ges": "C",
+      "gesKg": 27,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": "9ème étage",
+      "elevator": true,
+      "charges": 2828,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": 1960,
+      "procedure": false,
+      "quartier": null,
+      "city": "Biarritz",
+      "postalCode": "64200",
+      "distanceKm": 6.8,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "price": 650000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "Charges élevées",
+        "Prix au m² élevé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298475934",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298475934A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 65m2 à Biarritz (64200) - ParuVendu.fr ref 992793165996",
+      "price": 379000,
+      "surface": 65,
+      "surfaceCarrez": 65.26,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 147,
+      "ges": "A",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "box",
+        "detail": "parking"
+      },
+      "floor": "rez-de-chaussée",
+      "elevator": null,
+      "charges": 1300,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "rafraichir",
+      "year": null,
+      "procedure": true,
+      "quartier": null,
+      "city": "Biarritz",
+      "postalCode": "64200",
+      "distanceKm": 6.8,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "price": 379000
+        }
+      ],
+      "weaknesses": [
+        "Procédure en cours dans la copropriété",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298468636",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298468636A1KIVHAP000",
+      "title": "Annonce vente appartement 4 pièces de 84m2 à Capbreton (40130) - ParuVendu.fr ref 992793158972",
+      "price": 523800,
+      "surface": 84,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "A",
+      "dpeKwh": 50,
+      "ges": "A",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "souterrain",
+        "detail": "parking"
+      },
+      "floor": "rez-de-jardin",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "Jardin / Terrain",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Capbreton",
+      "postalCode": "40130",
+      "distanceKm": 16.9,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "price": 523800
+        }
+      ],
+      "weaknesses": [
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298496680",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298496680A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 55m2 à Soorts hossegor (40150) - ParuVendu.fr ref 992793184444",
+      "price": 418000,
+      "surface": 55,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 2,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking soorts hossegor"
+      },
+      "floor": "1er étage",
+      "elevator": true,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "de 55,5m² avec 9,8m² de terrasse et parking Soorts hossegor",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Soorts-Hossegor",
+      "postalCode": "40150",
+      "distanceKm": 20.1,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "price": 418000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298499009",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298499009A1KIVHAP000",
+      "title": "Annonce vente appartement 4 pièces de 82m2 à Seignosse (40510) - ParuVendu.fr ref 992793186462",
+      "price": 459900,
+      "surface": 82,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking - seignosse seignosse"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "62m² + UN JARDIN + PARKING - SEIGNOSSE Seignosse",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Seignosse",
+      "postalCode": "40510",
+      "distanceKm": 23.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "price": 459900
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "fnaim-40150-844",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53281147/17-acheter-appartement-soorts-hossegor-40150.htm",
+      "title": "Achat Appartement 3 pièce(s) 53 m² SOORTS HOSSEGOR 40150 485 000 € - fnaim.fr",
+      "price": 485000,
+      "surface": 53,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "D",
+      "dpeKwh": 194,
+      "ges": "B",
+      "gesKg": 7,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": 600,
+      "taxeFonciere": null,
+      "exterior": "2 chambres Balcon Parking / Garage",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": false,
+      "quartier": null,
+      "city": "Soorts-Hossegor",
+      "postalCode": "40150",
+      "distanceKm": 20.1,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "price": 485000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]

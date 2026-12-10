@@ -2381,7 +2381,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1295241911A1KIVHAP000": {
     "reason": "surface 201 m² hors collecte",
-    "date": "2026-11-07"
+    "date": "2026-12-10"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1295301727A1KIVHAP000": {
     "reason": "surface 86 m² hors collecte",
@@ -2789,11 +2789,11 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296355968A1KIVHAP000": {
     "reason": "surface 35 m² hors collecte",
-    "date": "2026-11-10"
+    "date": "2026-12-10"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1288079575A1KIVHAP000": {
     "reason": "surface 19 m² hors collecte",
-    "date": "2026-11-10"
+    "date": "2026-12-10"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1293294912A1KIVHAP000": {
     "reason": "surface 30 m² hors collecte",
@@ -2865,7 +2865,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297256899A1KIVHAP000": {
     "reason": "surface 31 m² hors collecte",
-    "date": "2026-11-10"
+    "date": "2026-12-10"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297256482A1KIVHAP000": {
     "reason": "surface 149 m² hors collecte",
@@ -2889,7 +2889,7 @@
   },
   "https://www.fnaim.fr/annonce-immobiliere/53242511/17-acheter-appartement-hendaye-64700.htm": {
     "reason": "surface 35 m² hors collecte",
-    "date": "2026-11-10"
+    "date": "2026-12-10"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297257678A1KIVHAP000": {
     "reason": "surface 88 m² hors collecte",
@@ -4750,5 +4750,69 @@
   "https://www.paruvendu.fr/immobilier/vente/appartement/1298459208A1KIVHAP000": {
     "reason": "surface 90 m² hors collecte",
     "date": "2026-12-09"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298499674A1KIVHAP000": {
+    "reason": "surface 39 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298488644A1KIVHAP000": {
+    "reason": "surface 39 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298469074A1KIVHAP000": {
+    "reason": "surface 34 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298469270A1KIVHAP000": {
+    "reason": "surface 16 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298465263A1KIVHAP000": {
+    "reason": "surface 27 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298371674A1KIVHAP000": {
+    "reason": "surface 152 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298500082A1KIVHAP000": {
+    "reason": "surface 86 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298496959A1KIVHAP000": {
+    "reason": "surface 107 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298493043A1KIVHAP000": {
+    "reason": "surface 93 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298488508A1KIVHAP000": {
+    "reason": "surface 106 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298488509A1KIVHAP000": {
+    "reason": "surface 88 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298499697A1KIVHAP000": {
+    "reason": "surface 109 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298499539A1KIVHAP000": {
+    "reason": "surface 96 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53281587/17-acheter-appartement-landes-40.htm": {
+    "reason": "surface 26 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53282295/17-acheter-appartement-seignosse-40510.htm": {
+    "reason": "surface 28 m² hors collecte",
+    "date": "2026-12-10"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53283082/17-acheter-appartement-seignosse-40510.htm": {
+    "reason": "surface 28 m² hors collecte",
+    "date": "2026-12-10"
   }
 }
