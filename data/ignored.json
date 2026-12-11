@@ -1501,7 +1501,7 @@
   },
   "https://www.fnaim.fr/annonce-immobiliere/52248000/17-acheter-appartement-urrugne-64122.htm": {
     "reason": "surface 97 m² hors collecte",
-    "date": "2026-10-30"
+    "date": "2026-12-11"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296836797A1KIVHAP000": {
     "reason": "surface 134 m² hors collecte",
@@ -2657,7 +2657,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1294063981A1KIVHAP000": {
     "reason": "surface 26 m² hors collecte",
-    "date": "2026-11-09"
+    "date": "2026-12-11"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1291959462A1KIVHAP000": {
     "reason": "commune non reconnue",
@@ -2905,11 +2905,11 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1295260283A1KIVHAP000": {
     "reason": "surface 27 m² hors collecte",
-    "date": "2026-11-11"
+    "date": "2026-12-11"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297297116A1KIVHAP000": {
     "reason": "surface 35 m² hors collecte",
-    "date": "2026-11-11"
+    "date": "2026-12-11"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296133237A1KIVHAP000": {
     "reason": "commune non reconnue",
@@ -2949,19 +2949,19 @@
   },
   "https://www.fnaim.fr/annonce-immobiliere/53243744/17-acheter-appartement-biarritz-64200.htm": {
     "reason": "surface 19 m² hors collecte",
-    "date": "2026-11-11"
+    "date": "2026-12-11"
   },
   "https://www.fnaim.fr/annonce-immobiliere/53243917/17-acheter-appartement-pyrenees-atlantiques-64.htm": {
     "reason": "surface 25 m² hors collecte",
-    "date": "2026-11-11"
+    "date": "2026-12-11"
   },
   "https://www.fnaim.fr/annonce-immobiliere/53243779/17-acheter-appartement-seignosse-40510.htm": {
     "reason": "surface 18 m² hors collecte",
-    "date": "2026-11-11"
+    "date": "2026-12-11"
   },
   "https://www.fnaim.fr/annonce-immobiliere/53243740/17-acheter-appartement-seignosse-40510.htm": {
     "reason": "surface 18 m² hors collecte",
-    "date": "2026-11-11"
+    "date": "2026-12-11"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297312400A1KIVHAP000": {
     "reason": "surface 86 m² hors collecte",
@@ -4814,5 +4814,25 @@
   "https://www.fnaim.fr/annonce-immobiliere/53283082/17-acheter-appartement-seignosse-40510.htm": {
     "reason": "surface 28 m² hors collecte",
     "date": "2026-12-10"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298507588A1KIVHAP000": {
+    "reason": "surface 88 m² hors collecte",
+    "date": "2026-12-11"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298515234A1KIVHAP000": {
+    "reason": "surface 107 m² hors collecte",
+    "date": "2026-12-11"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298504852A1KIVHAP000": {
+    "reason": "surface 152 m² hors collecte",
+    "date": "2026-12-11"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53286585/17-acheter-appartement-anglet-64600.htm": {
+    "reason": "surface 33 m² hors collecte",
+    "date": "2026-12-11"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53281587/17-acheter-appartement-landes-.htm": {
+    "reason": "surface 26 m² hors collecte",
+    "date": "2026-12-11"
   }
 }
