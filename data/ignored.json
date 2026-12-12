@@ -2997,11 +2997,11 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297328102A1KIVHAP000": {
     "reason": "surface 92 m² hors collecte",
-    "date": "2026-11-12"
+    "date": "2026-12-12"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296124188A1KIVHAP000": {
     "reason": "surface 25 m² hors collecte",
-    "date": "2026-11-12"
+    "date": "2026-12-12"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1295280871A1KIVHAP000": {
     "reason": "commune non reconnue",
@@ -4834,5 +4834,17 @@
   "https://www.fnaim.fr/annonce-immobiliere/53281587/17-acheter-appartement-landes-.htm": {
     "reason": "surface 26 m² hors collecte",
     "date": "2026-12-11"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298542933A1KIVHAP000": {
+    "reason": "surface 39 m² hors collecte",
+    "date": "2026-12-12"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298542549A1KIVHAP000": {
+    "reason": "surface 87 m² hors collecte",
+    "date": "2026-12-12"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298550765A1KIVHAP000": {
+    "reason": "surface 87 m² hors collecte",
+    "date": "2026-12-12"
   }
 }

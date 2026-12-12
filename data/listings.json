@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:59:33.735Z",
+  "updatedAt": "2026-12-12T20:46:18.266Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -522,7 +522,8 @@
         "https://www.fnaim.fr/annonce-immobiliere/53180903/17-acheter-appartement-seignosse-40510.htm",
         "https://www.fnaim.fr/annonce-immobiliere/53180897/17-acheter-appartement-seignosse-40510.htm",
         "https://fr.foncia.com/achat/anglet-64600/appartement/00854078.htm",
-        "https://fr.foncia.com/achat/anglet-64600/appartement/00829847.htm"
+        "https://fr.foncia.com/achat/anglet-64600/appartement/00829847.htm",
+        "https://www.fnaim.fr/annonce-immobiliere/53186392/17-acheter-appartement-bayonne-64100.htm"
       ],
       "duplicates": [
         "paruvendu.fr",
@@ -39438,6 +39439,12 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298562872A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -41351,6 +41358,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298542550A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -44455,6 +44468,106 @@
       "weaknesses": [
         "Parking non confirmé",
         "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298550661",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298550661A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 53m2 à Biarritz (64200) - ParuVendu.fr ref 992793233302",
+      "price": 450000,
+      "surface": 53,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": null,
+      "dpeKwh": null,
+      "ges": null,
+      "gesKg": null,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": 1200,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "travaux",
+      "year": null,
+      "procedure": true,
+      "quartier": null,
+      "city": "Biarritz",
+      "postalCode": "64200",
+      "distanceKm": 6.8,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "lastChecked": "2026-12-12",
+      "priceHistory": [
+        {
+          "date": "2026-12-12",
+          "price": 450000
+        }
+      ],
+      "weaknesses": [
+        "DPE non trouvé dans l’annonce",
+        "Parking non confirmé",
+        "Procédure en cours dans la copropriété",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "fnaim-64990",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53289084/17-acheter-appartement-mouguerre-64990.htm",
+      "title": "Achat Appartement 3 pièce(s) 58 m² MOUGUERRE 64990 255 000 € - fnaim.fr",
+      "price": 255000,
+      "surface": 58,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 114,
+      "ges": "A",
+      "gesKg": 4,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "souterrain",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": 100,
+      "taxeFonciere": null,
+      "exterior": "urellement par une belle terrasse couverte de 11 m², bénéficiant d'une vue dég",
+      "condition": "inconnu",
+      "year": 2012,
+      "procedure": false,
+      "quartier": null,
+      "city": "Mouguerre",
+      "postalCode": "64990",
+      "distanceKm": 5.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "lastChecked": "2026-12-12",
+      "priceHistory": [
+        {
+          "date": "2026-12-12",
+          "price": 255000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
