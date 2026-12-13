@@ -3093,7 +3093,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297362391A1KIVHAP000": {
     "reason": "surface 100 m² hors collecte",
-    "date": "2026-11-13"
+    "date": "2026-12-13"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1289656605A1KIVHAP000": {
     "reason": "commune non reconnue",
@@ -3125,7 +3125,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297369417A1KIVHAP000": {
     "reason": "surface 38 m² hors collecte",
-    "date": "2026-11-13"
+    "date": "2026-12-13"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297289633A1KIVHAP000": {
     "reason": "surface 134 m² hors collecte",
@@ -3133,11 +3133,11 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1292442181A1KIVHAP000": {
     "reason": "surface 27 m² hors collecte",
-    "date": "2026-11-13"
+    "date": "2026-12-13"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297372522A1KIVHAP000": {
     "reason": "surface 89 m² hors collecte",
-    "date": "2026-11-13"
+    "date": "2026-12-13"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296132787A1KIVHAP000": {
     "reason": "surface 143 m² hors collecte",
@@ -4846,5 +4846,21 @@
   "https://www.paruvendu.fr/immobilier/vente/appartement/1298550765A1KIVHAP000": {
     "reason": "surface 87 m² hors collecte",
     "date": "2026-12-12"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298576581A1KIVHAP000": {
+    "reason": "surface 38 m² hors collecte",
+    "date": "2026-12-13"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298576645A1KIVHAP000": {
+    "reason": "surface 100 m² hors collecte",
+    "date": "2026-12-13"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298577553A1KIVHAP000": {
+    "reason": "surface 123 m² hors collecte",
+    "date": "2026-12-13"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298576518A1KIVHAP000": {
+    "reason": "surface 102 m² hors collecte",
+    "date": "2026-12-13"
   }
 }

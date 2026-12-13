@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:46:18.266Z",
+  "updatedAt": "2026-12-13T19:57:50.548Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -37697,7 +37697,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298153661A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298153661A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298593118A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -40859,6 +40860,12 @@
         "Parking non confirmé",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298594993A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -44567,6 +44574,106 @@
         }
       ],
       "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298577830",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298577830A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 49m2 à Capbreton (40130) - ParuVendu.fr ref 992793256841",
+      "price": 249000,
+      "surface": 49,
+      "surfaceCarrez": 42,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "D",
+      "dpeKwh": 206,
+      "ges": "B",
+      "gesKg": 7,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": 1320,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "bon",
+      "year": null,
+      "procedure": true,
+      "quartier": null,
+      "city": "Capbreton",
+      "postalCode": "40130",
+      "distanceKm": 16.9,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "price": 249000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "Procédure en cours dans la copropriété",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "fnaim-53216266",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53216266/17-acheter-appartement-pyrenees-atlantiques-64.htm",
+      "title": "Achat Appartement 2 pièce(s) 55 m² 199 500 € - fnaim.fr",
+      "price": 199500,
+      "surface": 55,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "C",
+      "dpeKwh": 132,
+      "ges": "A",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking"
+      },
+      "floor": "1er étage",
+      "elevator": true,
+      "charges": 1897,
+      "taxeFonciere": null,
+      "exterior": "1 chambre Terrasse Ascenseur Parking / Garage",
+      "condition": "inconnu",
+      "year": 2005,
+      "procedure": false,
+      "quartier": "Saint-Esprit",
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "price": 199500
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Charges élevées",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
