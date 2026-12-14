@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:57:50.548Z",
+  "updatedAt": "2026-12-14T22:43:46.339Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -36819,7 +36819,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1297757266A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1297757266A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298633414A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -37190,7 +37191,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298499036A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298499036A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298633516A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -37244,6 +37246,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298633553A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -37444,6 +37452,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298633365A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -41068,7 +41082,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298488507A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298488507A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298633344A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -42737,6 +42752,12 @@
       "weaknesses": [
         "Nature du parking non précisée",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298633384A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -44124,6 +44145,13 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298644727A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298633581A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -44674,6 +44702,653 @@
       "weaknesses": [
         "Nature du parking non précisée",
         "Charges élevées",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298643986",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298643986A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 62m2 à Bayonne (64100) - ParuVendu.fr ref 992793315910",
+      "price": 310000,
+      "surface": 62,
+      "surfaceCarrez": 60.42,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 122,
+      "ges": "C",
+      "gesKg": 26,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": 1280,
+      "taxeFonciere": null,
+      "exterior": "e, T3 lumineux avec deux balcons et cave Bayonne",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "price": 310000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298640639",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298640639A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 76m2 à Bayonne (64100) - ParuVendu.fr ref 992793312783",
+      "price": 329000,
+      "surface": 76,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "D",
+      "dpeKwh": 241,
+      "ges": "D",
+      "gesKg": 48,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": false,
+      "charges": 636,
+      "taxeFonciere": null,
+      "exterior": "Balcon",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": false,
+      "quartier": "Saint-Esprit",
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "price": 329000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298644740",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298644740A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 46m2 à Anglet (64600) - ParuVendu.fr ref 992793316523",
+      "price": 285300,
+      "surface": 46,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking - anglet anglet"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "t 2 PIÈCES de 46m² + UNE TERRASSE + PARKING - ANGLET Anglet",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "price": 285300
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298644628",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298644628A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 41m2 à Anglet (64600) - ParuVendu.fr ref 992793316411",
+      "price": 258300,
+      "surface": 41,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking - anglet anglet"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "t 2 PIÈCES de 41m² + UNE TERRASSE + PARKING - ANGLET Anglet",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "price": 258300
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298644502A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298644546A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
+      ]
+    },
+    {
+      "id": "paruvendu-1298644478",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298644478A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 40m2 à Anglet (64600) - ParuVendu.fr ref 992793316261",
+      "price": 233100,
+      "surface": 40,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking - anglet anglet"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "t 2 PIÈCES de 40m² + UNE TERRASSE + PARKING - ANGLET Anglet",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "price": 233100
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298644528",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298644528A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 53m2 à Anglet (64600) - ParuVendu.fr ref 992793316311",
+      "price": 318100,
+      "surface": 53,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking - anglet anglet"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "t 2 PIÈCES de 53m² + UNE TERRASSE + PARKING - ANGLET Anglet",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "price": 318100
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298643339",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298643339A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 49m2 à Anglet (64600) - ParuVendu.fr ref 992793315393",
+      "price": 368000,
+      "surface": 49,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "t 2 PIÈCES de 49m² + UNE TERRASSE - ANGLET Anglet",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "price": 368000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298633675",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298633675A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 79m2 à Biarritz (64200) - ParuVendu.fr ref 992793307232",
+      "price": 872000,
+      "surface": 79,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking biarritz"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "ent BIARRITZ : 3 pièces, terrasse, parking Biarritz",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Biarritz",
+      "postalCode": "64200",
+      "distanceKm": 6.8,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "price": 872000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298627997",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298627997A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 45m2 à Tarnos (40220) - ParuVendu.fr ref 992793301944",
+      "price": 208750,
+      "surface": 45,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "C",
+      "dpeKwh": 92,
+      "ges": "C",
+      "gesKg": 18,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "exterieur",
+        "detail": "parking et résidence sécurisée ! tarnos"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": 600,
+      "taxeFonciere": null,
+      "exterior": "ARNOS ! Charmant T2 avec balcon, parking et résidence sécurisée ! Tarnos",
+      "condition": "travaux",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Tarnos",
+      "postalCode": "40220",
+      "distanceKm": 5.5,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "price": 208750
+        }
+      ],
+      "weaknesses": [
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298641301",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298641301A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 62m2 à Bidart (64210) - ParuVendu.fr ref 992793313376",
+      "price": 1180000,
+      "surface": 62,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": null,
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Bidart",
+      "postalCode": "64210",
+      "distanceKm": 11.2,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "price": 1180000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298641303",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298641303A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 51m2 à Bidart (64210) - ParuVendu.fr ref 992793313378",
+      "price": 980000,
+      "surface": 51,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking - bidart bidart"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "nt 3 PIÈCES de 51m² + UN JARDIN + PARKING - BIDART Bidart",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Bidart",
+      "postalCode": "64210",
+      "distanceKm": 11.2,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "price": 980000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298641302",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298641302A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 61m2 à Bidart (64210) - ParuVendu.fr ref 992793313377",
+      "price": 1130000,
+      "surface": 61,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": null,
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Bidart",
+      "postalCode": "64210",
+      "distanceKm": 11.2,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "price": 1130000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298605479",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298605479A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 56m2 à Saint-jean-de-luz (64500) - ParuVendu.fr ref 992793281768",
+      "price": 310000,
+      "surface": 56,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 85,
+      "ges": "C",
+      "gesKg": 16,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "couvert",
+        "detail": "parking"
+      },
+      "floor": "1er étage",
+      "elevator": null,
+      "charges": 1420,
+      "taxeFonciere": null,
+      "exterior": "appartement avec grande terrasse Saint-jean-de-luz",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Saint-Jean-de-Luz",
+      "postalCode": "64500",
+      "distanceKm": 19.2,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "price": 310000
+        }
+      ],
+      "weaknesses": [
+        "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
