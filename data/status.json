@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-16T01:14:51.239Z",
+  "lastRun": "2026-12-16T15:59:38.121Z",
   "mode": "search",
-  "message": "8 nouvelle(s) annonce(s), 0 baisse(s) de prix, 0 retirée(s). 0 annonce(s) revérifiée(s), 2 source(s) bloquée(s).",
+  "message": "2 nouvelle(s) annonce(s), 0 baisse(s) de prix, 0 retirée(s). 0 annonce(s) revérifiée(s), 2 source(s) bloquée(s).",
   "sources": [
     {
       "name": "Foncia",
@@ -21,11 +21,11 @@
     }
   ],
   "stats": {
-    "pagesFetched": 119,
-    "new": 8,
+    "pagesFetched": 101,
+    "new": 2,
     "priceDrops": 0,
     "removed": 0,
-    "duplicates": 15,
+    "duplicates": 3,
     "rejected": 18,
     "rechecked": 0
   }

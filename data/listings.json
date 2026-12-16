@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:14:51.239Z",
+  "updatedAt": "2026-12-16T15:59:38.121Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -42316,6 +42316,12 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298713035A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -42967,6 +42973,12 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298713031A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -43019,6 +43031,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298713033A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -45775,6 +45793,104 @@
       ],
       "duplicates": [
         "paruvendu.fr"
+      ]
+    },
+    {
+      "id": "paruvendu-1298671405",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298671405A1KIVHAP000",
+      "title": "Annonce : appartement t3 de 52 m², dernier étage, béhobie, vente 3 pièces de particulier Pyrénées-Atlantiques - ParuVendu.fr ref WI178299391",
+      "price": 175000,
+      "surface": 52,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "D",
+      "dpeKwh": 230,
+      "ges": "D",
+      "gesKg": 35,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": "dernier étage",
+      "elevator": false,
+      "charges": 828,
+      "taxeFonciere": 376,
+      "exterior": "serelle d'accès + mur du jardin (1",
+      "condition": "excellent",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Urrugne",
+      "postalCode": "64122",
+      "distanceKm": 23.2,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "priceHistory": [
+        {
+          "date": "2026-12-16",
+          "price": 175000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298720339",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298720339A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 68m2 à Capbreton (40130) - ParuVendu.fr ref 992793386658",
+      "price": 383000,
+      "surface": 68,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 35,
+      "ges": "A",
+      "gesKg": 2,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "inconnu",
+        "detail": "parking - capbreton capbreton"
+      },
+      "floor": "2e étage",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "nt Appartement T3 68m² - balcon 9m² - parking - Capbreton Capbreton",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Capbreton",
+      "postalCode": "40130",
+      "distanceKm": 16.9,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "priceHistory": [
+        {
+          "date": "2026-12-16",
+          "price": 383000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
   ]
