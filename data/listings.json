@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:42:32.915Z",
+  "updatedAt": "2026-12-17T19:45:44.087Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -37258,7 +37258,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298633553A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298633553A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298778182A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -44207,7 +44208,10 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298633581A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298760629A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298760626A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298760491A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298760491A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298778134A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298778136A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298778015A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -44914,7 +44918,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298760504A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298760504A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298778027A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -44973,7 +44978,11 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298644546A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298760385A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298760260A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298760304A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298760304A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298777813A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298777853A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298777925A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298778165A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -45083,7 +45092,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298760286A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298760286A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298777837A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -45782,6 +45792,12 @@
         "Parking non confirmé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/53292366/17-acheter-appartement-labenne-40530.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
       ]
     },
     {
@@ -45985,6 +46001,12 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298778139A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -46034,6 +46056,12 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298778125A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -46236,6 +46264,200 @@
       "weaknesses": [
         "Nature du parking non précisée",
         "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298777374",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298777374A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 66m2 à Anglet (64600) - ParuVendu.fr ref 992793437360",
+      "price": 320450,
+      "surface": 66,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking - anglet anglet"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": null,
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "lastChecked": "2026-12-17",
+      "priceHistory": [
+        {
+          "date": "2026-12-17",
+          "price": 320450
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298777426",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298777426A1KIVHAP000",
+      "title": "Annonce vente appartement 4 pièces de 77m2 à Anglet (64600) - ParuVendu.fr ref 992793437412",
+      "price": 393000,
+      "surface": 77,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking - anglet anglet"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": null,
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "lastChecked": "2026-12-17",
+      "priceHistory": [
+        {
+          "date": "2026-12-17",
+          "price": 393000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298775349",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298775349A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 42m2 à Capbreton (40130) - ParuVendu.fr ref 992793435631",
+      "price": 295000,
+      "surface": 42,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking - capbreton capbreton"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "nt 2 PIÈCES de 42m² + UN BALCON + PARKING - CAPBRETON Capbreton",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Capbreton",
+      "postalCode": "40130",
+      "distanceKm": 16.9,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "lastChecked": "2026-12-17",
+      "priceHistory": [
+        {
+          "date": "2026-12-17",
+          "price": 295000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298765717",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298765717A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 66m2 à Soorts hossegor (40150) - ParuVendu.fr ref 992793426955",
+      "price": 453000,
+      "surface": 66,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 35,
+      "ges": "A",
+      "gesKg": 2,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking soorts hossegor"
+      },
+      "floor": "rez-de-chaussée",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "de 66,3m² avec 40,3m² de jardin et parking Soorts hossegor",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Soorts-Hossegor",
+      "postalCode": "40150",
+      "distanceKm": 20.1,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "lastChecked": "2026-12-17",
+      "priceHistory": [
+        {
+          "date": "2026-12-17",
+          "price": 453000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
