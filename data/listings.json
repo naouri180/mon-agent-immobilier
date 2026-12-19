@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:46:36.609Z",
+  "updatedAt": "2026-12-19T10:48:10.816Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -95,8 +95,8 @@
       "verified": true,
       "seed": true,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -104,8 +104,7 @@
         }
       ],
       "postalCode": "64100",
-      "distanceKm": 0,
-      "lastCheckProblem": "accès refusé par le site"
+      "distanceKm": 0
     },
     {
       "id": "capifrance-117218",
@@ -195,7 +194,7 @@
         "Plus petite surface",
         "Charges : 1 008 € (fiche) ou 1 200 € (texte)"
       ],
-      "status": "active",
+      "status": "removed",
       "verified": true,
       "seed": true,
       "firstSeen": "2026-10-25",
@@ -209,7 +208,8 @@
       ],
       "postalCode": "64100",
       "distanceKm": 0,
-      "lastCheckProblem": "accès refusé par le site"
+      "lastCheckProblem": "accès refusé par le site",
+      "removedOn": "2026-12-19"
     },
     {
       "id": "foncia-00752272",
@@ -351,7 +351,7 @@
       "weaknesses": [
         "DPE C proche du seuil D (180 kWh)"
       ],
-      "status": "active",
+      "status": "removed",
       "verified": true,
       "seed": true,
       "firstSeen": "2026-10-25",
@@ -369,7 +369,8 @@
       ],
       "postalCode": "64100",
       "distanceKm": 0,
-      "lastCheckProblem": "accès refusé par le site"
+      "lastCheckProblem": "accès refusé par le site",
+      "removedOn": "2026-12-19"
     },
     {
       "id": "fnaim-53014705",
@@ -31540,15 +31541,15 @@
       "condition": "inconnu",
       "year": 2021,
       "procedure": false,
-      "quartier": null,
+      "quartier": "Habas La Plaine",
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31558,8 +31559,7 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00582487",
@@ -31593,7 +31593,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-14",
       "lastSeen": "2026-11-20",
@@ -31608,7 +31608,8 @@
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
-      "lastCheckProblem": "accès refusé par le site"
+      "lastCheckProblem": "accès refusé par le site",
+      "removedOn": "2026-12-19"
     },
     {
       "id": "foncia-00852090",
@@ -31642,7 +31643,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-14",
       "lastSeen": "2026-11-20",
@@ -31657,7 +31658,14 @@
         "Nature du parking non précisée",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
-      "lastCheckProblem": "accès refusé par le site"
+      "lastCheckProblem": "accès refusé par le site",
+      "altUrls": [
+        "https://fr.foncia.com/achat/bayonne-64100/appartement/00893532.htm"
+      ],
+      "duplicates": [
+        "fr.foncia.com"
+      ],
+      "removedOn": "2026-12-19"
     },
     {
       "id": "foncia-00824774",
@@ -31695,8 +31703,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-20",
-      "lastChecked": "2026-11-20",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31706,8 +31714,7 @@
       "weaknesses": [
         "Parking non confirmé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00822812",
@@ -31741,7 +31748,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-14",
       "lastSeen": "2026-11-20",
@@ -31757,7 +31764,8 @@
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
-      "lastCheckProblem": "accès refusé par le site"
+      "lastCheckProblem": "accès refusé par le site",
+      "removedOn": "2026-12-19"
     },
     {
       "id": "foncia-00786621",
@@ -31794,8 +31802,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31806,8 +31814,7 @@
         "Charges élevées",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00797274",
@@ -31844,8 +31851,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31856,8 +31863,7 @@
         "Charges élevées",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00848413",
@@ -31894,8 +31900,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31906,8 +31912,7 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00535169",
@@ -31944,8 +31949,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31956,8 +31961,7 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00762430",
@@ -31994,8 +31998,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -32008,8 +32012,7 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00736731",
@@ -32043,7 +32046,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-14",
       "lastSeen": "2026-11-21",
@@ -32059,7 +32062,8 @@
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
-      "lastCheckProblem": "accès refusé par le site"
+      "lastCheckProblem": "accès refusé par le site",
+      "removedOn": "2026-12-19"
     },
     {
       "id": "foncia-00662015",
@@ -32096,8 +32100,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -32107,8 +32111,7 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00828329",
@@ -32145,8 +32148,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -32161,15 +32164,14 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00855579",
       "source": "Foncia",
       "url": "https://fr.foncia.com/achat/biarritz-64200/appartement/00855579.htm",
       "title": "Appartement 2 pièces T2 F2 55 m² à vendre - 340000 € - Biarritz (64200)",
-      "price": 340000,
+      "price": 330000,
       "surface": 55,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -32200,12 +32202,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
           "price": 340000
+        },
+        {
+          "date": "2026-12-19",
+          "price": 330000
         }
       ],
       "weaknesses": [
@@ -32214,8 +32220,7 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00828813",
@@ -32252,8 +32257,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -32264,8 +32269,7 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00550328",
@@ -32302,8 +32306,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -32314,8 +32318,7 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00789124",
@@ -32352,8 +32355,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -32364,8 +32367,7 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00794913",
@@ -32403,8 +32405,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -32417,8 +32419,7 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00794670",
@@ -32452,7 +32453,7 @@
       "city": "Saint-Pierre-d'Irube",
       "postalCode": "64990",
       "distanceKm": 2.2,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-14",
       "lastSeen": "2026-11-21",
@@ -32467,7 +32468,8 @@
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
-      "lastCheckProblem": "accès refusé par le site"
+      "lastCheckProblem": "accès refusé par le site",
+      "removedOn": "2026-12-19"
     },
     {
       "id": "foncia-00632590",
@@ -32501,7 +32503,7 @@
       "city": "Lahonce",
       "postalCode": "64990",
       "distanceKm": 6.8,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-14",
       "lastSeen": "2026-11-21",
@@ -32517,7 +32519,8 @@
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
-      "lastCheckProblem": "accès refusé par le site"
+      "lastCheckProblem": "accès refusé par le site",
+      "removedOn": "2026-12-19"
     },
     {
       "id": "foncia-00803688",
@@ -32551,7 +32554,7 @@
       "city": "Bidart",
       "postalCode": "64210",
       "distanceKm": 11.2,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-14",
       "lastSeen": "2026-11-21",
@@ -32567,7 +32570,8 @@
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
-      "lastCheckProblem": "accès refusé par le site"
+      "lastCheckProblem": "accès refusé par le site",
+      "removedOn": "2026-12-19"
     },
     {
       "id": "foncia-00794382",
@@ -32605,8 +32609,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -32618,8 +32622,7 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00764790",
@@ -32653,7 +32656,7 @@
       "city": "Hendaye",
       "postalCode": "64700",
       "distanceKm": 28.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-14",
       "lastSeen": "2026-11-21",
@@ -32668,7 +32671,8 @@
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
-      "lastCheckProblem": "accès refusé par le site"
+      "lastCheckProblem": "accès refusé par le site",
+      "removedOn": "2026-12-19"
     },
     {
       "id": "foncia-00753228",
@@ -32705,8 +32709,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -32717,8 +32721,7 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00849165",
@@ -32755,8 +32758,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -32768,15 +32771,14 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00858861",
       "source": "Foncia",
       "url": "https://fr.foncia.com/achat/capbreton-40130/appartement/00858861.htm",
       "title": "Studio T1 F1 30.08 m² à vendre - 234000 € - Capbreton (40130)",
-      "price": 234000,
+      "price": 229000,
       "surface": 48.05,
       "surfaceCarrez": 30.08,
       "rooms": 1,
@@ -32806,18 +32808,21 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
           "price": 234000
+        },
+        {
+          "date": "2026-12-19",
+          "price": 229000
         }
       ],
       "weaknesses": [
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "foncia-00746562",
@@ -32855,8 +32860,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -32867,8 +32872,7 @@
         "Parking non confirmé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "paruvendu-1297435065",
@@ -41574,10 +41578,12 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.fnaim.fr/annonce-immobiliere/53273886/17-acheter-appartement-hendaye-64700.htm"
+        "https://www.fnaim.fr/annonce-immobiliere/53273886/17-acheter-appartement-hendaye-64700.htm",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298836354A1KIVHAP000"
       ],
       "duplicates": [
-        "fnaim.fr"
+        "fnaim.fr",
+        "paruvendu.fr"
       ]
     },
     {
@@ -46795,6 +46801,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298828707A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -47134,6 +47146,834 @@
       ],
       "weaknesses": [
         "Nature du parking non précisée",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "foncia-00892282",
+      "source": "Foncia",
+      "url": "https://fr.foncia.com/achat/bayonne-64100/appartement/00892282.htm",
+      "title": "Appartement 3 pièces T3 F3 57.31 m² à vendre - 235000 € - Bayonne (64100)",
+      "price": 235000,
+      "surface": 57.31,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "B",
+      "dpeKwh": 105,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "couvert",
+        "detail": "parking couvert inclus"
+      },
+      "floor": "dernier étage",
+      "elevator": true,
+      "charges": 1008,
+      "taxeFonciere": null,
+      "exterior": "Avec sa terrasse de 10 m² au faitage, ce bien récent (2011) c",
+      "condition": "inconnu",
+      "year": 2011,
+      "procedure": false,
+      "quartier": null,
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 235000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "foncia-00807337",
+      "source": "Foncia",
+      "url": "https://fr.foncia.com/achat/bayonne-64100/appartement/00807337.htm",
+      "title": "Appartement 2 pièces T2 F2 45.14 m² à vendre - 165000 € - Bayonne (64100)",
+      "price": 165000,
+      "surface": 45.14,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "C",
+      "dpeKwh": 67,
+      "ges": "C",
+      "gesKg": 12,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "une place de parking"
+      },
+      "floor": "2 ème étage",
+      "elevator": null,
+      "charges": 750,
+      "taxeFonciere": 901,
+      "exterior": "bre, une salle d'eau, un balcon et une place de parking",
+      "condition": "inconnu",
+      "year": 2018,
+      "procedure": false,
+      "quartier": null,
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 165000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "foncia-00834712",
+      "source": "Foncia",
+      "url": "https://fr.foncia.com/achat/bayonne-64100/appartement/00834712.htm",
+      "title": "Appartement 3 pièces T3 F3 73 m² à vendre - 296000 € - Bayonne (64100)",
+      "price": 296000,
+      "surface": 73,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "D",
+      "dpeKwh": 183,
+      "ges": "D",
+      "gesKg": 48,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "souterrain",
+        "detail": "parking en sous-sol et cave"
+      },
+      "floor": "Rez-de-chaussée",
+      "elevator": true,
+      "charges": 3480,
+      "taxeFonciere": null,
+      "exterior": "Il bénéficie d'un jardin de 115 m2 avec double exposition, donnant su",
+      "condition": "rafraichir",
+      "year": 1970,
+      "procedure": false,
+      "quartier": null,
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 296000
+        }
+      ],
+      "weaknesses": [
+        "Charges élevées",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "foncia-00603769",
+      "source": "Foncia",
+      "url": "https://fr.foncia.com/achat/bayonne-64100/appartement/00603769.htm",
+      "title": "Appartement 3 pièces T3 F3 64.53 m² à vendre - 335000 € - Bayonne (64100)",
+      "price": 335000,
+      "surface": 64.53,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "B",
+      "dpeKwh": 60,
+      "ges": "B",
+      "gesKg": 10,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "souterrain",
+        "detail": "une place de parking en sous-sol"
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": 900,
+      "taxeFonciere": 1110,
+      "exterior": "on Sud, prolongé par une terrasse de 16 m²",
+      "condition": "inconnu",
+      "year": 2015,
+      "procedure": false,
+      "quartier": null,
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 335000
+        }
+      ],
+      "weaknesses": [
+        "Prix au m² élevé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "foncia-00679602",
+      "source": "Foncia",
+      "url": "https://fr.foncia.com/achat/anglet-64600/appartement/00679602.htm",
+      "title": "Appartement 4 pièces T4 F4 75 m² à vendre - 349000 € - Anglet (64600)",
+      "price": 349000,
+      "surface": 75,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "C",
+      "dpeKwh": 138,
+      "ges": "A",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "souterrain",
+        "detail": "deux places de stationnement en sous-sol"
+      },
+      "floor": "rez-de-chaussée",
+      "elevator": true,
+      "charges": 1100,
+      "taxeFonciere": 1100,
+      "exterior": "75 m² au calme, avec une terrasse de 48 m² orientée sud",
+      "condition": "inconnu",
+      "year": 2008,
+      "procedure": false,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 349000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "foncia-00889142",
+      "source": "Foncia",
+      "url": "https://fr.foncia.com/achat/anglet-64600/appartement/00889142.htm",
+      "title": "Appartement 2 pièces T2 F2 47 m² à vendre - 225000 € - Anglet (64600)",
+      "price": 225000,
+      "surface": 47,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "C",
+      "dpeKwh": 94,
+      "ges": "C",
+      "gesKg": 17,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking et cellier"
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": 576,
+      "taxeFonciere": null,
+      "exterior": "47 m2 bénéficiant d'une terrasse couverte, une pièce de vie avec cuisine ouve",
+      "condition": "inconnu",
+      "year": 2019,
+      "procedure": false,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 225000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "foncia-00655776",
+      "source": "Foncia",
+      "url": "https://fr.foncia.com/achat/anglet-64600/appartement/00655776.htm",
+      "title": "Appartement 4 pièces T4 F4 82 m² à vendre - 349000 € - Anglet (64600)",
+      "price": 349000,
+      "surface": 82,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "D",
+      "dpeKwh": 140,
+      "ges": "D",
+      "gesKg": 30,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "exterieur",
+        "detail": "une place de parking extérieure et une cave complètent ce bien"
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": 1500,
+      "taxeFonciere": null,
+      "exterior": "bénéficiant d'une belle terrasse exposée Ouest sans vis à vis",
+      "condition": "inconnu",
+      "year": 1976,
+      "procedure": false,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 349000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "foncia-00887272",
+      "source": "Foncia",
+      "url": "https://fr.foncia.com/achat/ondres-40440/appartement/00887272.htm",
+      "title": "Appartement 3 pièces T3 F3 63 m² à vendre - 305000 € - Ondres (40440)",
+      "price": 305000,
+      "surface": 63,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 51,
+      "ges": "C",
+      "gesKg": 12,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "couvert",
+        "detail": "deux places de parking couvertes"
+      },
+      "floor": "2e étage",
+      "elevator": true,
+      "charges": 1042,
+      "taxeFonciere": 1017,
+      "exterior": "on 22 m², ouvert sur une terrasse couverte d'environ 11 m² exposée sud-est, qu",
+      "condition": "inconnu",
+      "year": 2020,
+      "procedure": false,
+      "quartier": null,
+      "city": "Ondres",
+      "postalCode": "40440",
+      "distanceKm": 8.3,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 305000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "foncia-00890704",
+      "source": "Foncia",
+      "url": "https://fr.foncia.com/achat/briscous-64240/appartement/00890704.htm",
+      "title": "Appartement 3 pièces T3 F3 62 m² à vendre - 209000 € - Briscous (64240)",
+      "price": 209000,
+      "surface": 62,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 148,
+      "ges": "A",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "garage",
+        "detail": "un garage et une place de parking extérieure complète le tout"
+      },
+      "floor": "Rez-de-chaussée",
+      "elevator": null,
+      "charges": 876,
+      "taxeFonciere": null,
+      "exterior": "verte et ouvrant sur une terrasse ensoleillée",
+      "condition": "inconnu",
+      "year": 2007,
+      "procedure": false,
+      "quartier": null,
+      "city": "Briscous",
+      "postalCode": "64240",
+      "distanceKm": 11.7,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 209000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "foncia-00884641",
+      "source": "Foncia",
+      "url": "https://fr.foncia.com/achat/saint-jean-de-luz-64500/appartement/00884641.htm",
+      "title": "Appartement 3 pièces T3 F3 57.46 m² à vendre - 275000 € - Saint-jean-de-luz (64500)",
+      "price": 275000,
+      "surface": 57.46,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 132,
+      "ges": "A",
+      "gesKg": 4,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "une place de parking sécurisée, un atout appréciable pour le stockage et le stat"
+      },
+      "floor": "rez-de-chaussée",
+      "elevator": null,
+      "charges": 1200,
+      "taxeFonciere": null,
+      "exterior": "de bains avec WC et une terrasse, idéale pour profiter de l'extérieur au quot",
+      "condition": "inconnu",
+      "year": 2010,
+      "procedure": false,
+      "quartier": null,
+      "city": "Saint-Jean-de-Luz",
+      "postalCode": "64500",
+      "distanceKm": 19.2,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 275000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "foncia-00884743",
+      "source": "Foncia",
+      "url": "https://fr.foncia.com/achat/hendaye-64700/appartement/00884743.htm",
+      "title": "Appartement 2 pièces T2 F2 42 m² à vendre - 195000 € - Hendaye (64700)",
+      "price": 195000,
+      "surface": 42,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "C",
+      "dpeKwh": 132,
+      "ges": "C",
+      "gesKg": 26,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "souterrain",
+        "detail": "une place de parking en sous-sol sécurisée"
+      },
+      "floor": "1er étage",
+      "elevator": null,
+      "charges": 948,
+      "taxeFonciere": null,
+      "exterior": "tué au 1er étage avec un balcon et une place de parking en sous-sol sécurisé",
+      "condition": "inconnu",
+      "year": 2004,
+      "procedure": false,
+      "quartier": null,
+      "city": "Hendaye",
+      "postalCode": "64700",
+      "distanceKm": 28.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 195000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "foncia-00746863",
+      "source": "Foncia",
+      "url": "https://fr.foncia.com/achat/benesse-maremne-40230/appartement/00746863.htm",
+      "title": "Appartement 2 pièces T2 F2 44.21 m² à vendre - 175725 € - Bénesse-maremne (40230)",
+      "price": 175725,
+      "surface": 44.21,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "C",
+      "dpeKwh": 50,
+      "ges": "C",
+      "gesKg": 11,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "exterieur",
+        "detail": "deux places de stationnement extérieures"
+      },
+      "floor": "1er et dernier étage",
+      "elevator": null,
+      "charges": 530,
+      "taxeFonciere": 800,
+      "exterior": "ne – Appartement T2 avec terrasse couverte",
+      "condition": "inconnu",
+      "year": 2016,
+      "procedure": false,
+      "quartier": null,
+      "city": "Bénesse-Maremne",
+      "postalCode": "40230",
+      "distanceKm": 18.5,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 175725
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298828678",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298828678A1KIVHAP000",
+      "title": "Annonce vente appartement 4 pièces de 67m2 à Anglet (64600) - ParuVendu.fr ref 992793484472",
+      "price": 320000,
+      "surface": 67,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "E",
+      "dpeKwh": 251,
+      "ges": "E",
+      "gesKg": 54,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": "rez-de-chaussée",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 320000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298820990",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298820990A1KIVHAP000",
+      "title": "Appartement de luxe à vendre à Biarritz (64200) | 899 000 € | 3 pièces | 83 m² - ParuVendu.fr ref 992793477024",
+      "price": 899000,
+      "surface": 83,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "D",
+      "dpeKwh": 226,
+      "ges": "B",
+      "gesKg": 7,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "box",
+        "detail": "un box fermé complètent ce bien"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "artement BIARRITZ - T3 - TERRASSE VUE OCÉAN Biarritz",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Biarritz",
+      "postalCode": "64200",
+      "distanceKm": 6.8,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 899000
+        }
+      ],
+      "weaknesses": [
+        "Prix au m² élevé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298828752",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298828752A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 70m2 à Saint-pierre-d",
+      "price": 238500,
+      "surface": 70,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 143,
+      "ges": "A",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "box",
+        "detail": "parking"
+      },
+      "floor": "rez-de-chaussée",
+      "elevator": null,
+      "charges": 1136,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": true,
+      "quartier": null,
+      "city": "Saint-Pierre-d'Irube",
+      "postalCode": "64990",
+      "distanceKm": 2.2,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 238500
+        }
+      ],
+      "weaknesses": [
+        "Procédure en cours dans la copropriété",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298836353",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298836353A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 74m2 à Saint-martin-de-seignanx (40390) - ParuVendu.fr ref 992793491996",
+      "price": 299000,
+      "surface": 74,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "E",
+      "dpeKwh": 287,
+      "ges": "C",
+      "gesKg": 11,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Saint-Martin-de-Seignanx",
+      "postalCode": "40390",
+      "distanceKm": 9.1,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 299000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "fnaim-64700-926",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53241283/17-acheter-appartement-hendaye-64700.htm",
+      "title": "Achat Appartement 3 pièce(s) 67 m² HENDAYE 64700 299 000 € - fnaim.fr",
+      "price": 299000,
+      "surface": 67,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 70,
+      "ges": "C",
+      "gesKg": 13,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": "dernier étage",
+      "elevator": true,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "Terrasse : Non",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Hendaye",
+      "postalCode": "64700",
+      "distanceKm": 28.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
+      "priceHistory": [
+        {
+          "date": "2026-12-19",
+          "price": 299000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
