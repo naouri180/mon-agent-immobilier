@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-19T10:48:10.816Z",
+  "lastRun": "2026-12-19T19:07:38.732Z",
   "mode": "search",
-  "message": "17 nouvelle(s) annonce(s), 2 baisse(s) de prix, 10 retirée(s). 20 annonce(s) revérifiée(s), 1 source(s) bloquée(s).",
+  "message": "0 nouvelle(s) annonce(s), 1 baisse(s) de prix, 8 retirée(s). 21 annonce(s) revérifiée(s), 2 source(s) bloquée(s).",
   "sources": [
     {
       "name": "Foncia",
-      "result": "173 annonce(s) listée(s)"
+      "result": "bloquée : accès refusé par le site"
     },
     {
       "name": "ParuVendu",
@@ -21,16 +21,12 @@
     }
   ],
   "stats": {
-    "pagesFetched": 153,
-    "new": 17,
-    "priceDrops": 2,
-    "removed": 10,
-    "duplicates": 3,
-    "rejected": 33,
-    "rechecked": 20
-  },
-  "notifications": [
-    "ntfy : 1/1 envoyée(s)",
-    "e-mail non configuré (secrets SMTP absents)"
-  ]
+    "pagesFetched": 78,
+    "new": 0,
+    "priceDrops": 1,
+    "removed": 8,
+    "duplicates": 0,
+    "rejected": 0,
+    "rechecked": 21
+  }
 }

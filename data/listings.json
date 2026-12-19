@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:48:10.816Z",
+  "updatedAt": "2026-12-19T19:07:38.732Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -3565,8 +3565,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -3672,8 +3672,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -3780,8 +3780,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -3835,8 +3835,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -3937,8 +3937,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -3986,8 +3986,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -11905,8 +11905,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -11965,8 +11965,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -12013,8 +12013,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -12052,7 +12052,7 @@
       "taxeFonciere": null,
       "exterior": "Terrasse : Non",
       "condition": "inconnu",
-      "year": null,
+      "year": 2008,
       "procedure": null,
       "quartier": null,
       "city": "Anglet",
@@ -12061,8 +12061,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -12114,8 +12114,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -12162,8 +12162,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -12179,7 +12179,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/53214407/17-acheter-appartement-anglet-64600.htm",
       "title": "Achat Appartement 3 pièce(s) 63 m² ANGLET 64600 265 000 € - fnaim.fr",
-      "price": 265000,
+      "price": 123100,
       "surface": 63,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -12200,7 +12200,7 @@
       "taxeFonciere": 850,
       "exterior": "2 chambres Balcon Ascenseur Parking / Garage",
       "condition": "inconnu",
-      "year": null,
+      "year": 2008,
       "procedure": false,
       "quartier": null,
       "city": "Anglet",
@@ -12209,12 +12209,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
           "price": 265000
+        },
+        {
+          "date": "2026-12-19",
+          "price": 123100
         }
       ],
       "weaknesses": [
@@ -12303,7 +12307,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-22",
@@ -12322,7 +12326,8 @@
       ],
       "duplicates": [
         "fnaim.fr"
-      ]
+      ],
+      "removedOn": "2026-12-19"
     },
     {
       "id": "fnaim-53161718",
@@ -12359,8 +12364,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -12412,7 +12417,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-26",
       "lastSeen": "2026-11-22",
@@ -12429,7 +12434,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-19"
     },
     {
       "id": "paruvendu-1294944222",
@@ -12516,7 +12522,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-26",
       "lastSeen": "2026-11-22",
@@ -12530,7 +12536,8 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-19"
     },
     {
       "id": "paruvendu-1296660261",
@@ -12771,8 +12778,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -12805,7 +12812,7 @@
         "type": "inconnu",
         "detail": "parking"
       },
-      "floor": null,
+      "floor": "rez-de-chaussée",
       "elevator": null,
       "charges": null,
       "taxeFonciere": 720,
@@ -12820,8 +12827,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -12869,8 +12876,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -36401,8 +36408,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-21",
@@ -36451,8 +36458,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-21",
@@ -36514,7 +36521,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "paruvendu-1297703617",
@@ -36552,8 +36560,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-21",
@@ -36588,7 +36596,7 @@
         "detail": "parking"
       },
       "floor": null,
-      "elevator": null,
+      "elevator": true,
       "charges": null,
       "taxeFonciere": null,
       "exterior": "'exception avec 44 m² de terrasse, aux portes Anglet",
@@ -36602,8 +36610,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-19",
+      "lastChecked": "2026-12-19",
       "priceHistory": [
         {
           "date": "2026-11-21",
@@ -36648,7 +36656,7 @@
       "city": "Biarritz",
       "postalCode": "64200",
       "distanceKm": 6.8,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-21",
       "lastSeen": "2026-11-21",
@@ -36662,7 +36670,8 @@
       "weaknesses": [
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-19"
     },
     {
       "id": "paruvendu-1297715747",
@@ -36697,7 +36706,7 @@
       "city": "Soorts-Hossegor",
       "postalCode": "40150",
       "distanceKm": 20.1,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-21",
       "lastSeen": "2026-11-21",
@@ -36722,7 +36731,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-19"
     },
     {
       "id": "paruvendu-1297715880",
@@ -36757,7 +36767,7 @@
       "city": "Soorts-Hossegor",
       "postalCode": "40150",
       "distanceKm": 20.1,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-21",
       "lastSeen": "2026-11-21",
@@ -36785,7 +36795,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-19"
     },
     {
       "id": "paruvendu-1297722065",
@@ -36819,7 +36830,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-21",
       "lastSeen": "2026-11-21",
@@ -36841,7 +36852,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-19"
     },
     {
       "id": "paruvendu-1297721982",
@@ -36875,7 +36887,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-21",
       "lastSeen": "2026-11-21",
@@ -36900,7 +36912,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-19"
     },
     {
       "id": "paruvendu-1294128790",
