@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:51:52.222Z",
+  "updatedAt": "2026-12-20T19:21:15.863Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -19032,8 +19032,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-10-28",
@@ -19080,8 +19080,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-10-28",
@@ -19128,8 +19128,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-10-28",
@@ -19177,8 +19177,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-10-28",
@@ -19226,8 +19226,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-10-28",
@@ -19301,7 +19301,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1296061125A1KIVHAP000",
       "title": "Annonce vente appartement 2 pièces de 44m2 à Bayonne (64100) - ParuVendu.fr ref 992791037981",
-      "price": 155000,
+      "price": 149000,
       "surface": 44,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -19332,12 +19332,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-10-28",
           "price": 155000
+        },
+        {
+          "date": "2026-12-20",
+          "price": 149000
         }
       ],
       "weaknesses": [
@@ -19381,8 +19385,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-10-28",
@@ -19430,8 +19434,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-10-28",
@@ -22419,8 +22423,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-02",
@@ -22465,7 +22469,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-11-22",
@@ -22479,7 +22483,8 @@
       "weaknesses": [
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-20"
     },
     {
       "id": "paruvendu-1296941135",
@@ -22725,7 +22730,7 @@
       "city": "Ondres",
       "postalCode": "40440",
       "distanceKm": 8.3,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-11-22",
@@ -22740,7 +22745,8 @@
         "Procédure en cours dans la copropriété",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-20"
     },
     {
       "id": "paruvendu-1293776844",
@@ -22777,8 +22783,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-02",
@@ -22796,7 +22802,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1295829772A1KIVHAP000",
       "title": "Annonce vente appartement 2 pièces de 50m2 à Bayonne (64100) - ParuVendu.fr ref 992790850637",
-      "price": 255000,
+      "price": 260000,
       "surface": 50,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -22826,12 +22832,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-02",
           "price": 255000
+        },
+        {
+          "date": "2026-12-20",
+          "price": 260000
         }
       ],
       "weaknesses": [
@@ -22871,7 +22881,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-11-22",
@@ -22891,14 +22901,15 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-20"
     },
     {
       "id": "paruvendu-1293740226",
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1293740226A1KIVHAP000",
       "title": "Annonce vente appartement 2 pièces de 47m2 à Bayonne (64100) - ParuVendu.fr ref 992789231865",
-      "price": 246000,
+      "price": 610000,
       "surface": 47,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -22928,12 +22939,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-02",
           "price": 246000
+        },
+        {
+          "date": "2026-12-20",
+          "price": 610000
         }
       ],
       "weaknesses": [
@@ -23085,8 +23100,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-02",
@@ -23135,8 +23150,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-02",
@@ -27509,8 +27524,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-08",
@@ -27613,8 +27628,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-08",
@@ -27663,8 +27678,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-08",
@@ -27712,8 +27727,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-08",
@@ -27757,7 +27772,7 @@
       "city": "Hendaye",
       "postalCode": "64700",
       "distanceKm": 28.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-08",
       "lastSeen": "2026-11-22",
@@ -27770,7 +27785,8 @@
       ],
       "weaknesses": [
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-20"
     },
     {
       "id": "paruvendu-1295203996",
@@ -32987,8 +33003,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-15",
@@ -33035,8 +33051,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-15",
@@ -33083,8 +33099,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-15",
@@ -33131,8 +33147,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-15",
@@ -33180,8 +33196,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-15",
@@ -33249,7 +33265,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1290001056A1KIVHAP000",
       "title": "Annonce vente appartement 3 pièces de 72m2 à Bayonne (64100) - ParuVendu.fr ref 992786022165",
-      "price": 310830,
+      "price": 295000,
       "surface": 72,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -33280,12 +33296,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
       "priceHistory": [
         {
           "date": "2026-11-15",
           "price": 310830
+        },
+        {
+          "date": "2026-12-20",
+          "price": 295000
         }
       ],
       "weaknesses": [
@@ -33326,7 +33346,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-15",
       "lastSeen": "2026-11-22",
@@ -33348,7 +33368,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-20"
     },
     {
       "id": "paruvendu-1297444583",
@@ -39451,7 +39472,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298406963A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298406963A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298899227A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -44267,7 +44289,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298812505A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298892913A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298892915A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298892780A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298892780A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298905664A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -44978,7 +45001,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298778027A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298800125A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298812519A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298892793A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298892793A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298905677A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -45052,7 +45076,10 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298892948A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298892678A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298892591A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298892488A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298892488A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298905565A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298905484A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298905440A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -45111,7 +45138,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298799823A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298812258A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298893396A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298892464A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298892464A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298905416A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -45170,7 +45198,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298777837A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298799929A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298812308A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298892573A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298892573A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298905466A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -46495,7 +46524,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298895134A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298895134A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298906657A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -47101,7 +47131,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298892144A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298892144A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298906529A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -48228,6 +48259,152 @@
       ],
       "weaknesses": [
         "Nature du parking non précisée",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298906321",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298906321A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 73m2 à Bayonne (64100) - ParuVendu.fr ref 992793556162",
+      "price": 420000,
+      "surface": 73,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking bayonne"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": null,
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
+      "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 420000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298901176",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298901176A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 61m2 à Saint vincent de tyrosse (40230) - ParuVendu.fr ref 992793551717",
+      "price": 229000,
+      "surface": 61,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking - saint-vincent-de-tyrosse saint vincent de tyrosse"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "3m² + UNE TERRASSE + PARKING - SAINT-VINCENT-DE-TYROSSE Saint v",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Saint-Vincent-de-Tyrosse",
+      "postalCode": "40230",
+      "distanceKm": 23,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
+      "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 229000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298906459",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298906459A1KIVHAP000",
+      "title": "Annonce vente appartement 4 pièces de 83m2 à Seignosse (40510) - ParuVendu.fr ref 992793556299",
+      "price": 479000,
+      "surface": 83,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "A",
+      "dpeKwh": 35,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "inconnu",
+        "detail": "parking - seignosse seignosse"
+      },
+      "floor": "2e étage",
+      "elevator": true,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "Charmant T4 de 83,15m² - Terrasse 18,66m² - Parking - Seignosse Seignosse",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Seignosse",
+      "postalCode": "40510",
+      "distanceKm": 23.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "lastChecked": "2026-12-20",
+      "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 479000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
