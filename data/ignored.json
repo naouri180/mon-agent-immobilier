@@ -1785,7 +1785,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1295576076A1KIVHAP000": {
     "reason": "surface 108 m² hors collecte",
-    "date": "2026-11-02"
+    "date": "2026-12-21"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1295784035A1KIVHAP000": {
     "reason": "surface 110 m² hors collecte",
@@ -3965,7 +3965,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297685985A1KIVHAP000": {
     "reason": "surface 87 m² hors collecte",
-    "date": "2026-11-21"
+    "date": "2026-12-21"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297049340A1KIVHAP000": {
     "reason": "commune non reconnue",
@@ -3993,11 +3993,11 @@
   },
   "https://www.fnaim.fr/annonce-immobiliere/53255579/17-acheter-appartement-ciboure-64500.htm": {
     "reason": "surface 39 m² hors collecte",
-    "date": "2026-11-21"
+    "date": "2026-12-21"
   },
   "https://www.fnaim.fr/annonce-immobiliere/52488678/17-acheter-appartement-hendaye-64700.htm": {
     "reason": "surface 94 m² hors collecte",
-    "date": "2026-11-21"
+    "date": "2026-12-21"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297701841A1KIVHAP000": {
     "reason": "surface 39 m² hors collecte",
@@ -5226,5 +5226,17 @@
   "https://www.paruvendu.fr/immobilier/vente/appartement/1298905243A1KIVHAP000": {
     "reason": "surface 34 m² hors collecte",
     "date": "2026-12-20"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298923359A1KIVHAP000": {
+    "reason": "surface 18 m² hors collecte",
+    "date": "2026-12-21"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298921726A1KIVHAP000": {
+    "reason": "surface 86 m² hors collecte",
+    "date": "2026-12-21"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298922135A1KIVHAP000": {
+    "reason": "surface 39 m² hors collecte",
+    "date": "2026-12-21"
   }
 }
