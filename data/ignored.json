@@ -4037,11 +4037,11 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297703188A1KIVHAP000": {
     "reason": "surface 23 m² hors collecte",
-    "date": "2026-11-21"
+    "date": "2026-12-22"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297702974A1KIVHAP000": {
     "reason": "surface 106 m² hors collecte",
-    "date": "2026-11-21"
+    "date": "2026-12-22"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297716014A1KIVHAP000": {
     "reason": "surface 90 m² hors collecte",
@@ -5270,5 +5270,37 @@
   "https://www.paruvendu.fr/immobilier/vente/appartement/1298935773A1KIVHAP000": {
     "reason": "surface 39 m² hors collecte",
     "date": "2026-12-21"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298919606A1KIVHAP000": {
+    "reason": "surface 86 m² hors collecte",
+    "date": "2026-12-22"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298909177A1KIVHAP000": {
+    "reason": "surface 107 m² hors collecte",
+    "date": "2026-12-22"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298941693A1KIVHAP000": {
+    "reason": "surface 35 m² hors collecte",
+    "date": "2026-12-22"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53300369/17-acheter-appartement-biarritz-64200.htm": {
+    "reason": "surface 21 m² hors collecte",
+    "date": "2026-12-22"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53300336/17-acheter-appartement-biarritz-64200.htm": {
+    "reason": "surface 21 m² hors collecte",
+    "date": "2026-12-22"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53299646/17-acheter-appartement-ciboure-64500.htm": {
+    "reason": "surface 31 m² hors collecte",
+    "date": "2026-12-22"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53299817/17-acheter-appartement-ciboure-64500.htm": {
+    "reason": "surface 39 m² hors collecte",
+    "date": "2026-12-22"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53300502/17-acheter-appartement-landes-40.htm": {
+    "reason": "surface 31 m² hors collecte",
+    "date": "2026-12-22"
   }
 }

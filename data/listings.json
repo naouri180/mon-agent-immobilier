@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:38:45.896Z",
+  "updatedAt": "2026-12-22T12:44:29.084Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -15526,7 +15526,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/53050423/17-acheter-appartement-hendaye-64700.htm",
       "title": "Achat Appartement 2 pièce(s) 44 m² HENDAYE 64700 229 000 € - fnaim.fr",
-      "price": 229000,
+      "price": 145500,
       "surface": 44,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -15541,13 +15541,13 @@
         "type": "souterrain",
         "detail": "parking"
       },
-      "floor": null,
+      "floor": "1er étage",
       "elevator": true,
       "charges": null,
       "taxeFonciere": null,
       "exterior": "compose d'un salon avec loggia, d'une cuisine donnant sur le salon, d'une c",
       "condition": "inconnu",
-      "year": null,
+      "year": 2008,
       "procedure": null,
       "quartier": null,
       "city": "Hendaye",
@@ -15556,12 +15556,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
           "price": 229000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 145500
         }
       ],
       "weaknesses": [
@@ -15612,8 +15616,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -15662,8 +15666,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -15710,8 +15714,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -15763,8 +15767,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -18659,6 +18663,12 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/53299376/17-acheter-appartement-bayonne-64100.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
       ]
     },
     {
@@ -19570,7 +19580,7 @@
       "city": "Mouguerre",
       "postalCode": "64990",
       "distanceKm": 5.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-28",
       "lastSeen": "2026-11-23",
@@ -19595,7 +19605,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-22"
     },
     {
       "id": "fnaim-64700-374",
@@ -19632,8 +19643,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-28",
@@ -19685,8 +19696,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-28",
@@ -19781,7 +19792,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-29",
       "lastSeen": "2026-11-23",
@@ -19796,7 +19807,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-22"
     },
     {
       "id": "fnaim-64100-378",
@@ -23238,8 +23250,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-03",
@@ -23287,8 +23299,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-03",
@@ -23345,8 +23357,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-03",
@@ -23395,8 +23407,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-03",
@@ -23650,8 +23662,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-03",
@@ -23700,8 +23712,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-03",
@@ -23718,7 +23730,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1296968355A1KIVHAP000",
       "title": "Annonce vente appartement 4 pièces de 82m2 à Biarritz (64200) - ParuVendu.fr ref 992791825949",
-      "price": 379000,
+      "price": 340000,
       "surface": 82,
       "surfaceCarrez": null,
       "rooms": 4,
@@ -23733,7 +23745,7 @@
         "type": "box",
         "detail": "box et cave - un fort potentiel pour cet appartement avec un gr"
       },
-      "floor": null,
+      "floor": "3e étage",
       "elevator": true,
       "charges": 4568,
       "taxeFonciere": null,
@@ -23748,12 +23760,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-03",
           "price": 379000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 340000
         }
       ],
       "weaknesses": [
@@ -23798,8 +23814,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-03",
@@ -23958,7 +23974,8 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "erreur réseau"
     },
     {
       "id": "paruvendu-1296398010",
@@ -23996,8 +24013,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-03",
@@ -27907,7 +27924,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-09",
       "lastSeen": "2026-11-23",
@@ -27929,7 +27946,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-22"
     },
     {
       "id": "paruvendu-1291280571",
@@ -27951,7 +27969,7 @@
         "type": "box",
         "detail": "parking"
       },
-      "floor": null,
+      "floor": "1er étage",
       "elevator": true,
       "charges": 2388,
       "taxeFonciere": null,
@@ -27966,8 +27984,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-09",
@@ -28017,8 +28035,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-09",
@@ -28067,8 +28085,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-09",
@@ -28117,8 +28135,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-09",
@@ -28215,8 +28233,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-09",
@@ -28238,7 +28256,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1297206551A1KIVHAP000",
       "title": "Annonce vente appartement 2 pièces de 47m2 à Saint vincent de tyrosse (40230) - ParuVendu.fr ref 992792035121",
-      "price": 181000,
+      "price": 169600,
       "surface": 47,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -28268,12 +28286,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-09",
           "price": 181000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 169600
         }
       ],
       "weaknesses": [
@@ -28313,7 +28335,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-09",
       "lastSeen": "2026-11-23",
@@ -28333,7 +28355,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-22"
     },
     {
       "id": "paruvendu-1294086789",
@@ -28370,8 +28393,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-09",
@@ -28572,8 +28595,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-09",
@@ -36578,8 +36601,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "lastChecked": "2026-11-21",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-21",
@@ -36591,8 +36614,7 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ],
-      "lastCheckProblem": "accès refusé par le site"
+      ]
     },
     {
       "id": "paruvendu-1297703617",
@@ -41325,6 +41347,12 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298942641A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -43927,6 +43955,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/53299576/17-acheter-appartement-soorts-hossegor-40150.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
       ]
     },
     {
@@ -48910,6 +48944,300 @@
       ],
       "weaknesses": [
         "Nature du parking non précisée",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "foncia-00856442",
+      "source": "Foncia",
+      "url": "https://fr.foncia.com/achat/saint-pee-sur-nivelle-64310/appartement/00856442.htm",
+      "title": "Appartement 2 pièces T2 F2 44.5 m² à vendre - 220000 € - Saint-pée-sur-nivelle (64310)",
+      "price": 220000,
+      "surface": 44.5,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "C",
+      "dpeKwh": 110,
+      "ges": "A",
+      "gesKg": 4,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "une place de parking complète le bien"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "aménagée donnant sur un balcon, une chambre avec un placard, d'une salle d'",
+      "condition": "travaux",
+      "year": 2008,
+      "procedure": false,
+      "quartier": null,
+      "city": "Saint-Pée-sur-Nivelle",
+      "postalCode": "64310",
+      "distanceKm": 16.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 220000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "foncia-00608034",
+      "source": "Foncia",
+      "url": "https://fr.foncia.com/achat/capbreton-40130/appartement/00608034.htm",
+      "title": "Appartement 2 pièces T2 F2 46.32 m² à vendre - 263000 € - Capbreton (40130)",
+      "price": 263000,
+      "surface": 52.22,
+      "surfaceCarrez": 46.32,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "D",
+      "dpeKwh": 210,
+      "ges": "B",
+      "gesKg": 8,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "un parking privatif avec accès réservé aux résidents"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": 960,
+      "taxeFonciere": null,
+      "exterior": "lumineux prolongé par la loggia",
+      "condition": "inconnu",
+      "year": 1981,
+      "procedure": false,
+      "quartier": null,
+      "city": "Capbreton",
+      "postalCode": "40130",
+      "distanceKm": 16.9,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 263000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298926820",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298926820A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 46m2 à Anglet (64600) - ParuVendu.fr ref 992793573786",
+      "price": 347000,
+      "surface": 46,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "A",
+      "dpeKwh": 35,
+      "ges": "A",
+      "gesKg": 2,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": "3e étage",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "e 46,69m² avec 8,63m² de terrasse à Anglet Anglet",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 347000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298948298",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298948298A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 68m2 à Anglet (64600) - ParuVendu.fr ref 992793592852",
+      "price": 270000,
+      "surface": 68,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "D",
+      "dpeKwh": 145,
+      "ges": "D",
+      "gesKg": 31,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "box",
+        "detail": "box"
+      },
+      "floor": "dernier étage",
+      "elevator": true,
+      "charges": 1455,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": 1975,
+      "procedure": false,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 270000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298942588",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298942588A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 48m2 à Anglet (64600) - ParuVendu.fr ref 992793587565",
+      "price": 298000,
+      "surface": 48,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": null,
+      "dpe": "A",
+      "dpeKwh": 50,
+      "ges": "A",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "souterrain",
+        "detail": "parking"
+      },
+      "floor": "rez-de-jardin",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 298000
+        }
+      ],
+      "weaknesses": [
+        "Prix au m² élevé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298943092",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298943092A1KIVHAP000",
+      "title": "Annonce vente appartement 1 pièce de 13m2 à Biarritz (64200) - ParuVendu.fr ref 992793588028",
+      "price": 147000,
+      "surface": null,
+      "surfaceCarrez": null,
+      "rooms": 1,
+      "bedrooms": 1,
+      "dpe": "E",
+      "dpeKwh": 372,
+      "ges": "C",
+      "gesKg": 14,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": 360,
+      "taxeFonciere": null,
+      "exterior": null,
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Biarritz",
+      "postalCode": "64200",
+      "distanceKm": 6.8,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 147000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
