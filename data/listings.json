@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:44:29.084Z",
+  "updatedAt": "2026-12-22T20:51:59.968Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -5401,8 +5401,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -5449,8 +5449,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -5664,7 +5664,7 @@
       "city": "Saint-Jean-de-Luz",
       "postalCode": "64500",
       "distanceKm": 19.2,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-24",
@@ -5680,7 +5680,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-22"
     },
     {
       "id": "paruvendu-1289283835",
@@ -5718,8 +5719,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -5769,8 +5770,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -6043,8 +6044,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9762,7 +9763,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1296976937A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297216167A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298241436A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298813206A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298813206A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298957883A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -15820,8 +15822,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -15870,8 +15872,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -15922,8 +15924,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -15977,8 +15979,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -16085,8 +16087,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -16134,8 +16136,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -16196,8 +16198,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -16251,8 +16253,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -16304,8 +16306,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -16359,8 +16361,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -16414,8 +16416,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -16460,7 +16462,7 @@
       "city": "Hasparren",
       "postalCode": "64240",
       "distanceKm": 18.3,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-26",
       "lastSeen": "2026-11-24",
@@ -16485,7 +16487,8 @@
       ],
       "duplicates": [
         "fnaim.fr"
-      ]
+      ],
+      "removedOn": "2026-12-22"
     },
     {
       "id": "fnaim-53179348",
@@ -23959,7 +23962,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-03",
       "lastSeen": "2026-11-23",
@@ -23975,7 +23978,8 @@
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
-      "lastCheckProblem": "erreur réseau"
+      "lastCheckProblem": "erreur réseau",
+      "removedOn": "2026-12-22"
     },
     {
       "id": "paruvendu-1296398010",
@@ -34120,7 +34124,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/52536852/17-acheter-appartement-seignosse-40510.htm",
       "title": "Achat Appartement 1 pièce(s) 44 m² SEIGNOSSE 40510 248 000 € - fnaim.fr",
-      "price": 248000,
+      "price": 56000,
       "surface": 44,
       "surfaceCarrez": null,
       "rooms": 1,
@@ -34131,10 +34135,9 @@
       "gesKg": 13,
       "dpeDerived": false,
       "parking": {
-        "count": 0,
-        "type": null,
-        "detail": null,
-        "uncertain": true
+        "count": 1,
+        "type": "garage",
+        "detail": "parkings - garages"
       },
       "floor": "dernier étage",
       "elevator": true,
@@ -34142,7 +34145,7 @@
       "taxeFonciere": null,
       "exterior": "vie ouvert sur une jolie terrasse avec cuisine équipée et îlot central, une bu",
       "condition": "inconnu",
-      "year": null,
+      "year": 2018,
       "procedure": false,
       "quartier": null,
       "city": "Seignosse",
@@ -34151,12 +34154,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-16",
           "price": 248000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 56000
         }
       ],
       "weaknesses": [
@@ -34199,7 +34206,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-16",
       "lastSeen": "2026-11-23",
@@ -34221,14 +34228,15 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-22"
     },
     {
       "id": "paruvendu-1292257296",
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1292257296A1KIVHAP000",
       "title": "Annonce vente appartement 2 pièces de 52m2 à Biarritz (64200) - ParuVendu.fr ref 992787968376",
-      "price": 437000,
+      "price": 395000,
       "surface": 52,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -34259,12 +34267,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-16",
           "price": 437000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 395000
         }
       ],
       "weaknesses": [
@@ -34306,7 +34318,7 @@
       "city": "Bidart",
       "postalCode": "64210",
       "distanceKm": 11.2,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-16",
       "lastSeen": "2026-11-23",
@@ -34321,7 +34333,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-22"
     },
     {
       "id": "paruvendu-1295799635",
@@ -34358,8 +34371,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-16",
@@ -37833,7 +37846,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
@@ -37854,7 +37867,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-22"
     },
     {
       "id": "paruvendu-1295684044",
@@ -37892,8 +37906,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-23",
@@ -37943,8 +37957,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
       "priceHistory": [
         {
           "date": "2026-11-23",
@@ -37989,7 +38003,7 @@
       "city": "Bidart",
       "postalCode": "64210",
       "distanceKm": 11.2,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
@@ -38011,7 +38025,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-22"
     },
     {
       "id": "paruvendu-1294554020",
@@ -38045,7 +38060,7 @@
       "city": "Ascain",
       "postalCode": "64310",
       "distanceKm": 20.2,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
@@ -38059,7 +38074,8 @@
       "weaknesses": [
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-22"
     },
     {
       "id": "paruvendu-1297796873",
@@ -38093,7 +38109,7 @@
       "city": "Bidart",
       "postalCode": "64210",
       "distanceKm": 11.2,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
@@ -38117,7 +38133,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-22"
     },
     {
       "id": "paruvendu-1297774587",
@@ -42886,7 +42903,9 @@
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298370523A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298813118A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298893132A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298893132A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298957794A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298957795A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -45404,7 +45423,8 @@
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298680257A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298813121A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298894089A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298894089A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298957798A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -47099,6 +47119,12 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298957808A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -49238,6 +49264,55 @@
       "weaknesses": [
         "Parking non confirmé",
         "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1298957747",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1298957747A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 42m2 à Cap breton (40130) - ParuVendu.fr ref 992793601424",
+      "price": 278000,
+      "surface": 42,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "stationnement cap breton"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "ppartement 2 pièces avec balcon et stationnement Cap breton",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Capbreton",
+      "postalCode": "40130",
+      "distanceKm": 16.9,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "priceHistory": [
+        {
+          "date": "2026-12-22",
+          "price": 278000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
