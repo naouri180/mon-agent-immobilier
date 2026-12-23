@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:21:27.950Z",
+  "updatedAt": "2026-12-23T20:43:45.089Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -6094,8 +6094,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -6144,8 +6144,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -6191,7 +6191,7 @@
       "city": "Ciboure",
       "postalCode": "64500",
       "distanceKm": 19.7,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-25",
@@ -6206,7 +6206,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-23"
     },
     {
       "id": "paruvendu-1296133674",
@@ -6240,7 +6241,7 @@
       "city": "Ciboure",
       "postalCode": "64500",
       "distanceKm": 19.7,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-25",
@@ -6257,7 +6258,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-23"
     },
     {
       "id": "paruvendu-1296092165",
@@ -6292,7 +6294,7 @@
       "city": "Ciboure",
       "postalCode": "64500",
       "distanceKm": 19.7,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-25",
@@ -6314,7 +6316,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-23"
     },
     {
       "id": "paruvendu-1293688311",
@@ -6403,8 +6406,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -6454,8 +6457,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -6755,8 +6758,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -6854,8 +6857,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -29431,8 +29434,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-11-10",
@@ -34645,8 +34648,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-11-17",
@@ -34698,8 +34701,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-11-17",
@@ -34748,8 +34751,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-11-17",
@@ -34799,8 +34802,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-11-17",
@@ -34847,8 +34850,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-11-17",
@@ -34897,8 +34900,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-11-17",
@@ -38195,7 +38198,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
@@ -38210,7 +38213,8 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-23"
     },
     {
       "id": "paruvendu-1297816627",
@@ -38244,7 +38248,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
@@ -38258,7 +38262,8 @@
       "weaknesses": [
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-23"
     },
     {
       "id": "paruvendu-1297802044",
@@ -38295,8 +38300,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-11-24",
@@ -38339,7 +38344,7 @@
       "city": "Biarritz",
       "postalCode": "64200",
       "distanceKm": 6.8,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
@@ -38353,7 +38358,8 @@
       "weaknesses": [
         "Nature du parking non précisée",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-23"
     },
     {
       "id": "paruvendu-1297752383",
@@ -38387,7 +38393,7 @@
       "city": "Arbonne",
       "postalCode": "64210",
       "distanceKm": 9.1,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
@@ -38402,7 +38408,8 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-23"
     },
     {
       "id": "paruvendu-1297818345",
@@ -38440,8 +38447,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-11-24",
@@ -38486,7 +38493,7 @@
       "city": "Bidart",
       "postalCode": "64210",
       "distanceKm": 11.2,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
@@ -38507,7 +38514,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-23"
     },
     {
       "id": "paruvendu-1297774577",
@@ -38541,7 +38549,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
@@ -38561,7 +38569,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-23"
     },
     {
       "id": "paruvendu-1297774645",
@@ -38595,7 +38604,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
@@ -38615,7 +38624,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-23"
     },
     {
       "id": "fnaim-53258624",
@@ -38652,8 +38662,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-11-24",
@@ -38706,8 +38716,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-11-24",
@@ -38765,8 +38775,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24",
-      "lastChecked": "2026-11-24",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "priceHistory": [
         {
           "date": "2026-11-24",
@@ -38810,7 +38820,7 @@
       "city": "Arbonne",
       "postalCode": "64210",
       "distanceKm": 9.1,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
@@ -38826,7 +38836,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-23"
     },
     {
       "id": "paruvendu-1297360735",
@@ -38860,7 +38871,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
@@ -38876,7 +38887,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-23"
     },
     {
       "id": "paruvendu-1297363772",
@@ -45238,7 +45250,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298989586A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298989940A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298989666A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298989540A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298989540A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299006331A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
