@@ -4009,7 +4009,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1297703154A1KIVHAP000": {
     "reason": "surface 39 m² hors collecte",
-    "date": "2026-11-21"
+    "date": "2026-12-23"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296321166A1KIVHAP000": {
     "reason": "surface 216 m² hors collecte",
@@ -5330,5 +5330,45 @@
   "https://www.paruvendu.fr/immobilier/vente/appartement/1298957915A1KIVHAP000": {
     "reason": "surface 114 m² hors collecte",
     "date": "2026-12-22"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298991508A1KIVHAP000": {
+    "reason": "surface 18 m² hors collecte",
+    "date": "2026-12-23"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298991509A1KIVHAP000": {
+    "reason": "surface 18 m² hors collecte",
+    "date": "2026-12-23"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298990697A1KIVHAP000": {
+    "reason": "surface 86 m² hors collecte",
+    "date": "2026-12-23"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298985826A1KIVHAP000": {
+    "reason": "surface 31 m² hors collecte",
+    "date": "2026-12-23"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298989715A1KIVHAP000": {
+    "reason": "surface 39 m² hors collecte",
+    "date": "2026-12-23"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298989598A1KIVHAP000": {
+    "reason": "surface 38 m² hors collecte",
+    "date": "2026-12-23"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1298985822A1KIVHAP000": {
+    "reason": "surface 91 m² hors collecte",
+    "date": "2026-12-23"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53300517/17-acheter-appartement-pyrenees-atlantiques-64.htm": {
+    "reason": "surface 25 m² hors collecte",
+    "date": "2026-12-23"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53301555/17-acheter-appartement-ciboure-64500.htm": {
+    "reason": "surface 33 m² hors collecte",
+    "date": "2026-12-23"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53301526/17-acheter-appartement-ciboure-64500.htm": {
+    "reason": "surface 33 m² hors collecte",
+    "date": "2026-12-23"
   }
 }
