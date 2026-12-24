@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:30:42.136Z",
+  "updatedAt": "2026-12-24T20:40:18.648Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -41,8 +41,8 @@
       "verified": true,
       "seed": true,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-26",
-      "lastChecked": "2026-11-26",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "publishedOrUpdated": "2026-10-24",
       "priceHistory": [
         {
@@ -408,8 +408,8 @@
       "verified": true,
       "seed": true,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-26",
-      "lastChecked": "2026-11-26",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -424,7 +424,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1296646474A1KIVHAP000",
       "title": "Annonce vente appartement 3 pièces de 64m2 à Bayonne (64100) - ParuVendu.fr ref 992791545914",
-      "price": 315000,
+      "price": 299000,
       "surface": 64,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -452,12 +452,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-26",
-      "lastChecked": "2026-11-26",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-25",
           "price": 315000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 299000
         }
       ],
       "weaknesses": [
@@ -498,7 +502,7 @@
       "procedure": false,
       "quartier": null,
       "city": "Bayonne",
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-26",
@@ -533,7 +537,8 @@
         "paruvendu.fr",
         "fnaim.fr",
         "fr.foncia.com"
-      ]
+      ],
+      "removedOn": "2026-12-24"
     },
     {
       "id": "paruvendu-1291824696",
@@ -565,7 +570,7 @@
       "procedure": true,
       "quartier": null,
       "city": "Bayonne",
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-26",
@@ -592,7 +597,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-24"
     },
     {
       "id": "paruvendu-1296548385",
@@ -624,7 +630,7 @@
       "procedure": null,
       "quartier": "Arènes",
       "city": "Bayonne",
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-26",
@@ -639,7 +645,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "postalCode": "64100",
-      "distanceKm": 0
+      "distanceKm": 0,
+      "removedOn": "2026-12-24"
     },
     {
       "id": "paruvendu-1294682927",
@@ -21060,8 +21067,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-30",
@@ -24391,8 +24398,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-04",
@@ -24467,7 +24474,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1297006158A1KIVHAP000",
       "title": "Annonce vente appartement 3 pièces de 63m2 à Saint jean de luz (64500) - ParuVendu.fr ref 992791859400",
-      "price": 330000,
+      "price": 310000,
       "surface": 63,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -24497,12 +24504,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-04",
           "price": 330000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 310000
         }
       ],
       "weaknesses": [
@@ -24705,7 +24716,7 @@
       "city": "Hendaye",
       "postalCode": "64700",
       "distanceKm": 28.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-04",
       "lastSeen": "2026-11-25",
@@ -24719,7 +24730,8 @@
       "weaknesses": [
         "Parking non confirmé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-24"
     },
     {
       "id": "paruvendu-1296871355",
@@ -24916,8 +24928,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-05",
@@ -24965,8 +24977,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-05",
@@ -24984,7 +24996,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1293060790A1KIVHAP000",
       "title": "Annonce vente appartement 3 pièces de 54m2 à Biarritz (64200) - ParuVendu.fr ref 992788647672",
-      "price": 370000,
+      "price": 350000,
       "surface": 54,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -25015,12 +25027,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-05",
           "price": 370000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 350000
         }
       ],
       "weaknesses": [
@@ -25064,8 +25080,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-05",
@@ -25112,8 +25128,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-05",
@@ -25162,8 +25178,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-05",
@@ -25210,8 +25226,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-05",
@@ -25266,8 +25282,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-05",
@@ -25345,7 +25361,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1297045695A1KIVHAP000",
       "title": "Annonce vente appartement 3 pièces de 75m2 à Bayonne (64100) - ParuVendu.fr ref 992791894784",
-      "price": 315000,
+      "price": 298000,
       "surface": 75,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -25375,12 +25391,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-05",
           "price": 315000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 298000
         }
       ],
       "weaknesses": [
@@ -39016,7 +39036,7 @@
       "city": "Biarritz",
       "postalCode": "64200",
       "distanceKm": 6.8,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-11-25",
@@ -39032,7 +39052,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-24"
     },
     {
       "id": "paruvendu-1297844364",
@@ -39069,8 +39090,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-25",
@@ -39117,7 +39138,7 @@
       "city": "Bidart",
       "postalCode": "64210",
       "distanceKm": 11.2,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-11-25",
@@ -39132,7 +39153,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-24"
     },
     {
       "id": "paruvendu-1297363776",
@@ -39166,7 +39188,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-11-25",
@@ -39182,7 +39204,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-24"
     },
     {
       "id": "paruvendu-1297363777",
@@ -39216,7 +39239,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-11-25",
@@ -39231,7 +39254,8 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-24"
     },
     {
       "id": "paruvendu-1297861413",
@@ -39266,7 +39290,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-11-25",
@@ -39281,7 +39305,8 @@
         "Parking non confirmé",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-24"
     },
     {
       "id": "paruvendu-1297873263",
@@ -39304,7 +39329,7 @@
         "detail": "parking"
       },
       "floor": null,
-      "elevator": null,
+      "elevator": true,
       "charges": 480,
       "taxeFonciere": null,
       "exterior": "rtement Appartement avec terrasse, à deux pas du centre-ville de Bayonne Bayon",
@@ -39318,8 +39343,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-25",
@@ -39336,7 +39361,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1297863772A1KIVHAP000",
       "title": "Annonce vente appartement 2 pièces de 57m2 à Bayonne (64100) - ParuVendu.fr ref 992792621276",
-      "price": 245000,
+      "price": 235000,
       "surface": 57,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -39366,12 +39391,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-25",
           "price": 245000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 235000
         }
       ],
       "weaknesses": [
@@ -39412,7 +39441,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-11-25",
@@ -39433,7 +39462,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-24"
     },
     {
       "id": "fnaim-52835625",
@@ -39470,8 +39500,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-25",
@@ -39488,7 +39518,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/52997883/17-acheter-appartement-seignosse-40510.htm",
       "title": "Achat Appartement 3 pièce(s) 44 m² SEIGNOSSE 40510 280 000 € - fnaim.fr",
-      "price": 280000,
+      "price": 56000,
       "surface": 44,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -39503,13 +39533,13 @@
         "type": "inconnu",
         "detail": "parking"
       },
-      "floor": null,
+      "floor": "5ème étage",
       "elevator": true,
       "charges": 1152,
       "taxeFonciere": null,
       "exterior": "e sur une exceptionnelle terrasse d'angle de 45 m2 exposée nord-ouest",
       "condition": "travaux",
-      "year": null,
+      "year": 2018,
       "procedure": false,
       "quartier": null,
       "city": "Seignosse",
@@ -39518,12 +39548,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-11-25",
           "price": 280000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 56000
         }
       ],
       "weaknesses": [
@@ -39754,7 +39788,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298562872A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298562872A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299030762A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -42941,6 +42976,12 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299047712A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
