@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:43:45.089Z",
+  "updatedAt": "2026-12-24T12:30:42.136Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -1248,7 +1248,8 @@
       "postalCode": "64100",
       "distanceKm": 0,
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298061669A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298061669A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299028341A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -2017,6 +2018,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299029428A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -2065,6 +2072,13 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299028839A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027969A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -2271,7 +2285,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1290055250A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1290055250A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299029441A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -6904,7 +6919,7 @@
       "city": "Hendaye",
       "postalCode": "64700",
       "distanceKm": 28.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-25",
@@ -6919,7 +6934,8 @@
         "Parking non confirmé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-24"
     },
     {
       "id": "paruvendu-1296361815",
@@ -7008,8 +7024,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -7061,8 +7077,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -7107,7 +7123,7 @@
       "city": "Hendaye",
       "postalCode": "64700",
       "distanceKm": 28.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-25",
@@ -7127,7 +7143,8 @@
       ],
       "duplicates": [
         "fnaim.fr"
-      ]
+      ],
+      "removedOn": "2026-12-24"
     },
     {
       "id": "paruvendu-1295793208",
@@ -7164,8 +7181,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -7312,8 +7329,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -7331,7 +7348,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1295525728A1KIVHAP000",
       "title": "Annonce vente appartement 2 pièces de 42m2 à Hendaye (64700) - ParuVendu.fr ref 992790601077",
-      "price": 175000,
+      "price": 159000,
       "surface": 42,
       "surfaceCarrez": 42.52,
       "rooms": 2,
@@ -7346,7 +7363,7 @@
         "type": "box",
         "detail": "parking"
       },
-      "floor": null,
+      "floor": "rez-de-chaussée",
       "elevator": true,
       "charges": 2757,
       "taxeFonciere": null,
@@ -7361,12 +7378,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-25",
           "price": 175000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 159000
         }
       ],
       "weaknesses": [
@@ -7410,8 +7431,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -7455,7 +7476,7 @@
       "city": "Ustaritz",
       "postalCode": "64480",
       "distanceKm": 10.8,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-25",
@@ -7469,7 +7490,8 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-24"
     },
     {
       "id": "paruvendu-1293388659",
@@ -7503,7 +7525,7 @@
       "city": "Ustaritz",
       "postalCode": "64480",
       "distanceKm": 10.8,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-25",
@@ -7517,7 +7539,8 @@
       "weaknesses": [
         "Nature du parking non précisée",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-24"
     },
     {
       "id": "paruvendu-1289274059",
@@ -7554,8 +7577,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9245,7 +9268,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1293475861A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1293475861A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299029381A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -9355,7 +9379,8 @@
       ],
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297485672A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298468637A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298468637A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027422A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -9506,6 +9531,12 @@
         "Charges élevées",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027215A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -9659,6 +9690,14 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027433A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027431A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027311A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -9767,7 +9806,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297216167A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298241436A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298813206A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298957883A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298957883A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299029513A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -11243,7 +11283,8 @@
       ],
       "altUrls": [
         "https://www.fnaim.fr/annonce-immobiliere/52978935/17-acheter-appartement-seignosse-40510.htm",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298488506A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298488506A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027784A1KIVHAP000"
       ],
       "duplicates": [
         "fnaim.fr",
@@ -12137,6 +12178,14 @@
       "weaknesses": [
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027463A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027143A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027102A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -12391,10 +12440,12 @@
       ],
       "altUrls": [
         "https://www.fnaim.fr/annonce-immobiliere/53161718/17-acheter-appartement-pyrenees-atlantiques-.htm",
-        "https://www.fnaim.fr/annonce-immobiliere/52661910/17-acheter-appartement-anglet-64600.htm"
+        "https://www.fnaim.fr/annonce-immobiliere/52661910/17-acheter-appartement-anglet-64600.htm",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027481A1KIVHAP000"
       ],
       "duplicates": [
-        "fnaim.fr"
+        "fnaim.fr",
+        "paruvendu.fr"
       ]
     },
     {
@@ -16867,7 +16918,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/53123407/17-acheter-appartement-capbreton-40130.htm",
       "title": "Achat Appartement 2 pièce(s) 42 m² CAPBRETON 40130 249 000 € - fnaim.fr",
-      "price": 100000,
+      "price": 170000,
       "surface": 42,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -16897,8 +16948,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -16907,6 +16958,10 @@
         {
           "date": "2026-11-18",
           "price": 100000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 170000
         }
       ],
       "weaknesses": [
@@ -16952,8 +17007,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -17003,8 +17058,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -17028,7 +17083,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/53147342/17-acheter-appartement-capbreton-40130.htm",
       "title": "Achat Appartement 2 pièce(s) 44 m² CAPBRETON 40130 275 000 € - fnaim.fr",
-      "price": 275000,
+      "price": 265000,
       "surface": 44,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -17058,12 +17113,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
           "price": 275000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 265000
         }
       ],
       "weaknesses": [
@@ -17113,8 +17172,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -17171,8 +17230,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -17194,7 +17253,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/52495302/17-acheter-appartement-capbreton-40130.htm",
       "title": "Achat Appartement 2 pièce(s) 42 m² CAPBRETON 40130 360 400 € - fnaim.fr",
-      "price": 360400,
+      "price": 170000,
       "surface": 42,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -17224,12 +17283,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
           "price": 360400
+        },
+        {
+          "date": "2026-12-24",
+          "price": 170000
         }
       ],
       "weaknesses": [
@@ -17243,7 +17306,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/52507338/17-acheter-appartement-soorts-hossegor-40150.htm",
       "title": "Achat Appartement 3 pièce(s) 42 m² SOORTS HOSSEGOR 40150 - fnaim.fr",
-      "price": 467000,
+      "price": 198000,
       "surface": 42,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -17264,7 +17327,7 @@
       "taxeFonciere": null,
       "exterior": "Un balcon permet de profiter pleinement du cadre privi",
       "condition": "excellent",
-      "year": null,
+      "year": 2005,
       "procedure": null,
       "quartier": null,
       "city": "Soorts-Hossegor",
@@ -17273,12 +17336,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
           "price": 467000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 198000
         }
       ],
       "weaknesses": [
@@ -17323,8 +17390,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -17373,8 +17440,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -17392,7 +17459,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/52558823/17-acheter-appartement-soorts-hossegor-40150.htm",
       "title": "Achat Appartement 2 pièce(s) 41 m² SOORTS HOSSEGOR 40150 340 000 € - fnaim.fr",
-      "price": 340000,
+      "price": 198000,
       "surface": 41,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -17413,7 +17480,7 @@
       "taxeFonciere": null,
       "exterior": "cuisine donnant sur une terrasse de 8m2 sans vis-à-vis",
       "condition": "inconnu",
-      "year": null,
+      "year": 2005,
       "procedure": false,
       "quartier": null,
       "city": "Soorts-Hossegor",
@@ -17422,12 +17489,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
           "price": 340000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 198000
         }
       ],
       "weaknesses": [
@@ -17441,7 +17512,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/53028704/17-acheter-appartement-soorts-hossegor-40150.htm",
       "title": "Achat Appartement 3 pièce(s) 56 m² SOORTS HOSSEGOR 40150 430 000 € - fnaim.fr",
-      "price": 430000,
+      "price": 198000,
       "surface": 56,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -17462,7 +17533,7 @@
       "taxeFonciere": null,
       "exterior": "2 chambres Terrasse Balcon Parking / Garage",
       "condition": "travaux",
-      "year": null,
+      "year": 2005,
       "procedure": false,
       "quartier": null,
       "city": "Soorts-Hossegor",
@@ -17471,12 +17542,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
           "price": 430000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 198000
         }
       ],
       "weaknesses": [
@@ -17519,8 +17594,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -17538,7 +17613,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/52558949/17-acheter-appartement-soorts-hossegor-40150.htm",
       "title": "Achat Appartement 4 pièce(s) 50 m² SOORTS HOSSEGOR 40150 441 000 € - fnaim.fr",
-      "price": 441000,
+      "price": 198000,
       "surface": 50,
       "surfaceCarrez": null,
       "rooms": 4,
@@ -17559,7 +17634,7 @@
       "taxeFonciere": null,
       "exterior": "avec cuisine ouverte, un balcon avec une vue sur l'océan, une chambre et une",
       "condition": "inconnu",
-      "year": null,
+      "year": 2005,
       "procedure": false,
       "quartier": null,
       "city": "Soorts-Hossegor",
@@ -17568,12 +17643,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
           "price": 441000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 198000
         }
       ],
       "weaknesses": [
@@ -17587,7 +17666,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/52751357/17-acheter-appartement-soorts-hossegor-40150.htm",
       "title": "Achat Appartement 3 pièce(s) 58 m² SOORTS HOSSEGOR 40150 449 000 € - fnaim.fr",
-      "price": 449000,
+      "price": 198000,
       "surface": 58,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -17598,18 +17677,17 @@
       "gesKg": 7,
       "dpeDerived": false,
       "parking": {
-        "count": 0,
-        "type": null,
-        "detail": null,
-        "uncertain": true
+        "count": 1,
+        "type": "garage",
+        "detail": "parkings - garages"
       },
-      "floor": null,
+      "floor": "4e étage",
       "elevator": true,
       "charges": 800,
       "taxeFonciere": null,
       "exterior": "2 chambres Terrasse",
       "condition": "inconnu",
-      "year": null,
+      "year": 2005,
       "procedure": false,
       "quartier": null,
       "city": "Soorts-Hossegor",
@@ -17618,12 +17696,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
           "price": 449000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 198000
         }
       ],
       "weaknesses": [
@@ -17638,7 +17720,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/52390850/17-acheter-appartement-soorts-hossegor-40150.htm",
       "title": "Achat Appartement 3 pièce(s) 56 m² SOORTS HOSSEGOR 40150 630 000 € - fnaim.fr",
-      "price": 630000,
+      "price": 198000,
       "surface": 56,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -17653,13 +17735,13 @@
         "type": "souterrain",
         "detail": "parking"
       },
-      "floor": null,
+      "floor": "4e étage",
       "elevator": true,
       "charges": null,
       "taxeFonciere": null,
       "exterior": "méricaine ouvert sur une terrasse, une chambre avec sa terrasse privative, une",
       "condition": "inconnu",
-      "year": null,
+      "year": 2005,
       "procedure": false,
       "quartier": null,
       "city": "Soorts-Hossegor",
@@ -17668,12 +17750,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
           "price": 630000
+        },
+        {
+          "date": "2026-12-24",
+          "price": 198000
         }
       ],
       "weaknesses": [
@@ -17714,11 +17800,11 @@
       "city": "Soorts-Hossegor",
       "postalCode": "40150",
       "distanceKm": 20.1,
-      "status": "active",
+      "status": "sold",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -17729,7 +17815,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-24"
     },
     {
       "id": "fnaim-52737070",
@@ -20662,8 +20749,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-30",
@@ -20923,8 +21010,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-25",
-      "lastChecked": "2026-11-25",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "priceHistory": [
         {
           "date": "2026-10-30",
@@ -30506,6 +30593,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027324A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -31094,7 +31187,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298428369A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298413591A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298488515A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298734194A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298734194A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299029431A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -40881,6 +40975,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299012401A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -45313,7 +45413,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298892464A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298905416A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298917843A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298989516A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298989516A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027080A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -45375,7 +45476,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298892573A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298905466A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298922002A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298989566A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298989566A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027126A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -46291,7 +46393,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298778139A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298800241A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298892918A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298989902A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298989902A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027436A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -49429,6 +49532,155 @@
         }
       ],
       "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299017299",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299017299A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 75m2 à Bayonne (64100) - ParuVendu.fr ref 992793654254",
+      "price": 380000,
+      "surface": 75,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 119,
+      "ges": "C",
+      "gesKg": 23,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "box",
+        "detail": "2 places de stationnement bayonne"
+      },
+      "floor": "1er étage",
+      "elevator": true,
+      "charges": 2244,
+      "taxeFonciere": 1314,
+      "exterior": "artier Marracq - T3 avec terrasse et 2 places de stationnement Bayonne",
+      "condition": "inconnu",
+      "year": 2011,
+      "procedure": false,
+      "quartier": "Marracq",
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "priceHistory": [
+        {
+          "date": "2026-12-24",
+          "price": 380000
+        }
+      ],
+      "weaknesses": [
+        "Charges élevées",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1296572390",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1296572390A1KIVHAP000",
+      "title": "Appartement de luxe à vendre à Capbreton (40130) | 599 500 € | 3 pièces | 85 m² - ParuVendu.fr ref 992791479935",
+      "price": 599500,
+      "surface": 85,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "C",
+      "dpeKwh": 111,
+      "ges": "A",
+      "gesKg": 4,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "stationnements privatifs au coeur du très recherché triangle d'or de capbr"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": 375,
+      "taxeFonciere": 1300,
+      "exterior": "Balcon / Terrasse",
+      "condition": "travaux",
+      "year": 1950,
+      "procedure": false,
+      "quartier": null,
+      "city": "Capbreton",
+      "postalCode": "40130",
+      "distanceKm": 16.9,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "priceHistory": [
+        {
+          "date": "2026-12-24",
+          "price": 599500
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299012090",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299012090A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 67m2 à Saint-vincent-de-tyrosse (40230) - ParuVendu.fr ref 992793649647",
+      "price": 165000,
+      "surface": 67,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": null,
+      "dpeKwh": null,
+      "ges": null,
+      "gesKg": null,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "inconnu",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "Jardin / Terrain",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": true,
+      "quartier": null,
+      "city": "Saint-Vincent-de-Tyrosse",
+      "postalCode": "40230",
+      "distanceKm": 23,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "priceHistory": [
+        {
+          "date": "2026-12-24",
+          "price": 165000
+        }
+      ],
+      "weaknesses": [
+        "DPE non trouvé dans l’annonce",
+        "Nature du parking non précisée",
+        "Procédure en cours dans la copropriété",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
