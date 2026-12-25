@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:16:31.893Z",
+  "updatedAt": "2026-12-25T20:35:03.280Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -783,7 +783,7 @@
       "procedure": null,
       "quartier": "Saint-Esprit",
       "city": "Bayonne",
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-28",
@@ -806,7 +806,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1289547977",
@@ -841,8 +842,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-28",
-      "lastChecked": "2026-11-28",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -890,8 +891,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-28",
-      "lastChecked": "2026-11-28",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -939,8 +940,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-28",
-      "lastChecked": "2026-11-28",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -1039,8 +1040,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-28",
-      "lastChecked": "2026-11-28",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -1090,8 +1091,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-28",
-      "lastChecked": "2026-11-28",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -1241,8 +1242,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-28",
-      "lastChecked": "2026-11-28",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -1269,7 +1270,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1295470967A1KIVHAP000",
       "title": "Annonce vente appartement 3 pièces de 74m2 à Bayonne (64100) - ParuVendu.fr ref 992790553766",
-      "price": 376000,
+      "price": 380000,
       "surface": 74,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -1297,12 +1298,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-28",
-      "lastChecked": "2026-11-28",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
           "price": 376000
+        },
+        {
+          "date": "2026-12-25",
+          "price": 380000
         }
       ],
       "weaknesses": [
@@ -8808,8 +8813,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -8910,8 +8915,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9009,8 +9014,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9118,8 +9123,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9168,8 +9173,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9214,7 +9219,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-27",
@@ -9235,7 +9240,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1295910476",
@@ -9272,8 +9278,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9328,8 +9334,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9375,7 +9381,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-27",
@@ -9398,11 +9404,13 @@
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297485672A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298468637A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027422A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027422A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299080947A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1296617203",
@@ -9439,8 +9447,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9537,8 +9545,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9551,7 +9559,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027215A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027215A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299080726A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -9592,8 +9601,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9641,8 +9650,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9665,7 +9674,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1295992883A1KIVHAP000",
       "title": "Annonce vente appartement 2 pièces de 43m2 à Capbreton (40130) - ParuVendu.fr ref 992790979969",
-      "price": 270000,
+      "price": 265000,
       "surface": 43,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -9695,12 +9704,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
           "price": 270000
+        },
+        {
+          "date": "2026-12-25",
+          "price": 265000
         }
       ],
       "weaknesses": [
@@ -9712,7 +9725,10 @@
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299027433A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299027431A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027311A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027311A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299080959A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299080957A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299080825A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -9753,8 +9769,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9802,8 +9818,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9922,8 +9938,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9981,7 +9997,7 @@
       "city": "Soorts-Hossegor",
       "postalCode": "40150",
       "distanceKm": 20.1,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-27",
@@ -10000,7 +10016,8 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1294979089",
@@ -12200,7 +12217,10 @@
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299027463A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299027143A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027102A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027102A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299080992A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299080645A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299080534A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -12459,7 +12479,8 @@
       "altUrls": [
         "https://www.fnaim.fr/annonce-immobiliere/53161718/17-acheter-appartement-pyrenees-atlantiques-.htm",
         "https://www.fnaim.fr/annonce-immobiliere/52661910/17-acheter-appartement-anglet-64600.htm",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027481A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027481A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299081013A1KIVHAP000"
       ],
       "duplicates": [
         "fnaim.fr",
@@ -19608,6 +19629,12 @@
         "Procédure en cours dans la copropriété",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299081825A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -30631,7 +30658,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027324A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027324A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299080838A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -39953,7 +39981,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-11-27",
@@ -39969,7 +39997,8 @@
         "Procédure en cours dans la copropriété",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1297956426",
@@ -40006,8 +40035,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-11-27",
@@ -40053,7 +40082,7 @@
       "city": "Seignosse",
       "postalCode": "40510",
       "distanceKm": 23.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-11-27",
@@ -40070,7 +40099,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "fnaim-64600-765",
@@ -40107,8 +40137,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-11-27",
@@ -41237,7 +41267,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298594993A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298594993A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299073906A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -42840,7 +42871,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298340767A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298340767A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299078684A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -45482,7 +45514,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298905416A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298917843A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298989516A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027080A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027080A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299080510A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -45545,7 +45578,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298905466A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298922002A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298989566A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027126A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027126A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299080627A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -46462,7 +46496,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298800241A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298892918A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298989902A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027436A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299027436A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299080962A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -47198,6 +47233,12 @@
         "Parking non confirmé",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299079490A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -48703,6 +48744,13 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299081725A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299080585A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -48960,6 +49008,12 @@
         "Parking non confirmé",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299079489A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -49799,6 +49853,106 @@
       "weaknesses": [
         "Procédure en cours dans la copropriété",
         "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299082007",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299082007A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 43m2 à Anglet (64600) - ParuVendu.fr ref 992793713861",
+      "price": 326000,
+      "surface": 43,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": null,
+      "dpeKwh": null,
+      "ges": null,
+      "gesKg": null,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": "2e étage",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "t 2 PIÈCES de 43m² + UNE TERRASSE - ANGLET Anglet",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
+      "priceHistory": [
+        {
+          "date": "2026-12-25",
+          "price": 326000
+        }
+      ],
+      "weaknesses": [
+        "DPE non trouvé dans l’annonce",
+        "Parking non confirmé",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299077501",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299077501A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 64m2 à Soorts hossegor (40150) - ParuVendu.fr ref 992793710035",
+      "price": 445000,
+      "surface": 64,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "B",
+      "dpeKwh": 35,
+      "ges": "B",
+      "gesKg": 2,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking"
+      },
+      "floor": "rez-de-jardin",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Soorts-Hossegor",
+      "postalCode": "40150",
+      "distanceKm": 20.1,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
+      "priceHistory": [
+        {
+          "date": "2026-12-25",
+          "price": 445000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
