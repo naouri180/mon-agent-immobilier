@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:40:18.648Z",
+  "updatedAt": "2026-12-25T12:16:31.893Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -679,7 +679,7 @@
       "procedure": null,
       "quartier": "Saint-Esprit",
       "city": "Bayonne",
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-26",
@@ -695,7 +695,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "postalCode": "64100",
-      "distanceKm": 0
+      "distanceKm": 0,
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1296566870",
@@ -1256,7 +1257,8 @@
       "distanceKm": 0,
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298061669A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299028341A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299028341A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299072506A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -3709,7 +3711,8 @@
       ],
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1296527700A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298793295A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298793295A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299069874A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -7681,8 +7684,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-26",
-      "lastChecked": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -7885,8 +7888,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-26",
-      "lastChecked": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -7930,7 +7933,7 @@
       "city": "Cambo-les-Bains",
       "postalCode": "64250",
       "distanceKm": 16,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-26",
@@ -7945,7 +7948,8 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1295424967",
@@ -8028,7 +8032,7 @@
       "city": "Cambo-les-Bains",
       "postalCode": "64250",
       "distanceKm": 16,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-27",
@@ -8041,7 +8045,8 @@
       ],
       "weaknesses": [
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1291868290",
@@ -8078,8 +8083,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -8131,8 +8136,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -8183,8 +8188,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -8233,8 +8238,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -8351,7 +8356,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1294354746A1KIVHAP000",
       "title": "Annonce vente appartement 4 pièces de 75m2 à Hasparren (64240) - ParuVendu.fr ref 992789688628",
-      "price": 179000,
+      "price": 175000,
       "surface": 75,
       "surfaceCarrez": null,
       "rooms": 4,
@@ -8382,12 +8387,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
           "price": 179000
+        },
+        {
+          "date": "2026-12-25",
+          "price": 175000
         }
       ],
       "weaknesses": [
@@ -8432,8 +8441,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -8527,7 +8536,7 @@
       "city": "Ondres",
       "postalCode": "40440",
       "distanceKm": 8.3,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-27",
@@ -8546,7 +8555,8 @@
         "Procédure en cours dans la copropriété",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1294322868",
@@ -8630,7 +8640,7 @@
       "city": "Ondres",
       "postalCode": "40440",
       "distanceKm": 8.3,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-27",
@@ -8645,7 +8655,8 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1294665881",
@@ -8682,8 +8693,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -14654,10 +14665,12 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.fnaim.fr/annonce-immobiliere/53177925/17-acheter-appartement-ciboure-64500.htm"
+        "https://www.fnaim.fr/annonce-immobiliere/53177925/17-acheter-appartement-ciboure-64500.htm",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299069868A1KIVHAP000"
       ],
       "duplicates": [
-        "fnaim.fr"
+        "fnaim.fr",
+        "paruvendu.fr"
       ]
     },
     {
@@ -29687,7 +29700,7 @@
       "city": "Biarritz",
       "postalCode": "64200",
       "distanceKm": 6.8,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-26",
@@ -29704,7 +29717,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1297274821",
@@ -29741,8 +29755,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-26",
-      "lastChecked": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-11-11",
@@ -29948,7 +29962,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-26",
@@ -29962,7 +29976,8 @@
       "weaknesses": [
         "Procédure en cours dans la copropriété",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1297303176",
@@ -30230,8 +30245,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-26",
-      "lastChecked": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-11-12",
@@ -30403,7 +30418,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-26",
@@ -30418,7 +30433,8 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1290064104",
@@ -30455,8 +30471,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-26",
-      "lastChecked": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-11-12",
@@ -35220,8 +35236,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-26",
-      "lastChecked": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-11-18",
@@ -35268,8 +35284,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-26",
-      "lastChecked": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-11-18",
@@ -35325,7 +35341,7 @@
       "city": "Souraïde",
       "postalCode": "64310",
       "distanceKm": 16.8,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-11-26",
@@ -35339,7 +35355,8 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1297593558",
@@ -35485,8 +35502,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-26",
-      "lastChecked": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-11-18",
@@ -39604,7 +39621,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-11-26",
@@ -39627,7 +39644,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1297884205",
@@ -39661,7 +39679,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-11-26",
@@ -39681,7 +39699,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1297928140",
@@ -39716,7 +39735,7 @@
       "city": "Urrugne",
       "postalCode": "64122",
       "distanceKm": 23.2,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-11-26",
@@ -39738,7 +39757,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "paruvendu-1297905553",
@@ -39772,7 +39792,7 @@
       "city": "Saint-Martin-de-Seignanx",
       "postalCode": "40390",
       "distanceKm": 9.1,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-11-26",
@@ -39793,7 +39813,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-25"
     },
     {
       "id": "fnaim-64600-760",
@@ -39817,7 +39838,7 @@
       },
       "floor": null,
       "elevator": true,
-      "charges": null,
+      "charges": 1405,
       "taxeFonciere": null,
       "exterior": "2 chambres Balcon Ascenseur Parking / Garage",
       "condition": "excellent",
@@ -39830,8 +39851,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
-      "lastChecked": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-11-26",
@@ -39879,8 +39900,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
-      "lastChecked": "2026-11-26",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
       "priceHistory": [
         {
           "date": "2026-11-26",
@@ -44107,6 +44128,12 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299070346A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -49721,6 +49748,55 @@
       "weaknesses": [
         "DPE non trouvé dans l’annonce",
         "Nature du parking non précisée",
+        "Procédure en cours dans la copropriété",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299058813",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299058813A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 52m2 à Anglet (64600) - ParuVendu.fr ref 992793692628",
+      "price": 259000,
+      "surface": 52,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "D",
+      "dpeKwh": 149,
+      "ges": "D",
+      "gesKg": 31,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "box",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": 958,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": true,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "lastChecked": "2026-12-25",
+      "priceHistory": [
+        {
+          "date": "2026-12-25",
+          "price": 259000
+        }
+      ],
+      "weaknesses": [
         "Procédure en cours dans la copropriété",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
