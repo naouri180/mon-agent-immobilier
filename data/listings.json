@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:49:45.741Z",
+  "updatedAt": "2026-12-27T19:49:41.980Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -1717,7 +1717,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-30",
@@ -1734,7 +1734,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-27"
     },
     {
       "id": "paruvendu-1294629491",
@@ -1772,8 +1773,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -1820,8 +1821,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -9572,7 +9573,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299080726A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299098325A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299109603A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299125957A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299125957A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299138127A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -12254,7 +12256,9 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299109851A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299126224A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299125877A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299125831A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299125831A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299138001A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299138045A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -14732,7 +14736,8 @@
       ],
       "altUrls": [
         "https://www.fnaim.fr/annonce-immobiliere/53177925/17-acheter-appartement-ciboure-64500.htm",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299069868A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299069868A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299133149A1KIVHAP000"
       ],
       "duplicates": [
         "fnaim.fr",
@@ -26872,7 +26877,7 @@
       "city": "Biarritz",
       "postalCode": "64200",
       "distanceKm": 6.8,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-11-29",
@@ -26886,7 +26891,8 @@
       "weaknesses": [
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-27"
     },
     {
       "id": "paruvendu-1296219585",
@@ -26969,7 +26975,7 @@
       "city": "Saint-Jean-de-Luz",
       "postalCode": "64500",
       "distanceKm": 19.2,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-11-29",
@@ -26984,7 +26990,8 @@
         "Procédure en cours dans la copropriété",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-27"
     },
     {
       "id": "paruvendu-1297124802",
@@ -27021,8 +27028,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -27152,7 +27159,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/53239318/17-acheter-appartement-anglet-64600.htm",
       "title": "Achat Appartement 3 pièce(s) 61 m² ANGLET 64600 265 000 € - fnaim.fr",
-      "price": 265000,
+      "price": 123100,
       "surface": 61,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -27167,13 +27174,13 @@
         "type": "souterrain",
         "detail": "parking"
       },
-      "floor": null,
+      "floor": "rez-de-jardin",
       "elevator": true,
       "charges": null,
       "taxeFonciere": null,
       "exterior": "2 chambres Terrasse Parking / Garage",
       "condition": "bon",
-      "year": null,
+      "year": 2008,
       "procedure": null,
       "quartier": null,
       "city": "Anglet",
@@ -27182,12 +27189,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-07",
           "price": 265000
+        },
+        {
+          "date": "2026-12-27",
+          "price": 123100
         }
       ],
       "weaknesses": [
@@ -27229,8 +27240,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -27282,8 +27293,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -27331,8 +27342,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-07",
@@ -27555,7 +27566,7 @@
       "source": "ParuVendu",
       "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1297126646A1KIVHAP000",
       "title": "Annonce vente appartement 3 pièces de 69m2 à Anglet (64600) - ParuVendu.fr ref 992791965155",
-      "price": 519000,
+      "price": 490000,
       "surface": 69,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -27585,12 +27596,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-07",
           "price": 519000
+        },
+        {
+          "date": "2026-12-27",
+          "price": 490000
         }
       ],
       "weaknesses": [
@@ -31230,8 +31245,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31324,7 +31339,7 @@
       "city": "Biarritz",
       "postalCode": "64200",
       "distanceKm": 6.8,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-14",
       "lastSeen": "2026-11-29",
@@ -31355,7 +31370,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-27"
     },
     {
       "id": "paruvendu-1297412128",
@@ -31505,8 +31521,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31530,7 +31546,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/53247414/17-acheter-appartement-boucau-64340.htm",
       "title": "Achat Appartement 3 pièce(s) 50 m² BOUCAU 64340 143 000 € - fnaim.fr",
-      "price": 143000,
+      "price": 178000,
       "surface": 50,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -31541,10 +31557,9 @@
       "gesKg": 17,
       "dpeDerived": false,
       "parking": {
-        "count": 0,
-        "type": null,
-        "detail": null,
-        "uncertain": true
+        "count": 1,
+        "type": "garage",
+        "detail": "parkings - garages"
       },
       "floor": "rez-de-chaussée",
       "elevator": true,
@@ -31552,7 +31567,7 @@
       "taxeFonciere": null,
       "exterior": "Terrasse : Non",
       "condition": "travaux",
-      "year": null,
+      "year": 2020,
       "procedure": false,
       "quartier": null,
       "city": "Boucau",
@@ -31561,12 +31576,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-14",
           "price": 143000
+        },
+        {
+          "date": "2026-12-27",
+          "price": 178000
         }
       ],
       "weaknesses": [
@@ -31615,8 +31634,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31665,8 +31684,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31830,8 +31849,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -31877,7 +31896,7 @@
       "city": "Saint-Vincent-de-Tyrosse",
       "postalCode": "40230",
       "distanceKm": 23,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-14",
       "lastSeen": "2026-11-29",
@@ -31891,7 +31910,8 @@
       "weaknesses": [
         "Procédure en cours dans la copropriété",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-27"
     },
     {
       "id": "foncia-00854852",
@@ -32799,6 +32819,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299138471A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -34565,6 +34591,12 @@
         "Procédure en cours dans la copropriété",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299138591A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -36389,8 +36421,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-20",
@@ -36439,8 +36471,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-20",
@@ -36488,8 +36520,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-20",
@@ -36538,8 +36570,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-20",
@@ -36557,7 +36589,7 @@
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/53254404/17-acheter-appartement-anglet-64600.htm",
       "title": "Achat Appartement 2 pièce(s) 41 m² ANGLET 64600 220 000 € - fnaim.fr",
-      "price": 123100,
+      "price": 220000,
       "surface": 41,
       "surfaceCarrez": null,
       "rooms": 2,
@@ -36587,8 +36619,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-20",
@@ -36597,6 +36629,10 @@
         {
           "date": "2026-11-29",
           "price": 123100
+        },
+        {
+          "date": "2026-12-27",
+          "price": 220000
         }
       ],
       "weaknesses": [
@@ -36646,8 +36682,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-20",
@@ -36694,8 +36730,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-20",
@@ -40688,8 +40724,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -40736,8 +40772,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -40792,8 +40828,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -40840,8 +40876,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -45628,7 +45664,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299080510A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299098176A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299109468A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299125806A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299125806A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299137977A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -45695,7 +45732,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299080627A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299098226A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299109514A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299125857A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299125857A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299138027A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -47354,7 +47392,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299079490A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299079490A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299136846A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -49129,7 +49168,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299079489A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299079489A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299136845A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -50079,6 +50119,12 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299136287A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -50175,6 +50221,56 @@
       "weaknesses": [
         "DPE non trouvé dans l’annonce",
         "Nature du parking non précisée",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299135780",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299135780A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 55m2 à Soorts hossegor (40150) - ParuVendu.fr ref 992793760858",
+      "price": 418000,
+      "surface": 55,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 35,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking - soorts-hossegor soorts hossegor"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "partement T3 de 55,5m² - Terrasse 9,8m² - Parking - Soorts-Hossegor Soorts hos",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Soorts-Hossegor",
+      "postalCode": "40150",
+      "distanceKm": 20.1,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "priceHistory": [
+        {
+          "date": "2026-12-27",
+          "price": 418000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }

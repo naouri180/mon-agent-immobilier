@@ -1345,7 +1345,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1295654713A1KIVHAP000": {
     "reason": "surface 36 m² hors collecte",
-    "date": "2026-11-27"
+    "date": "2026-12-27"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296754254A1KIVHAP000": {
     "reason": "surface 89 m² hors collecte",
@@ -1753,7 +1753,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1288558833A1KIVHAP000": {
     "reason": "surface 140 m² hors collecte",
-    "date": "2026-11-01"
+    "date": "2026-12-27"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296916186A1KIVHAP000": {
     "reason": "surface 20 m² hors collecte",
@@ -5525,6 +5525,22 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1299114903A1KIVHAP000": {
     "reason": "surface 107 m² hors collecte",
+    "date": "2026-12-27"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299138057A1KIVHAP000": {
+    "reason": "surface 38 m² hors collecte",
+    "date": "2026-12-27"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299136844A1KIVHAP000": {
+    "reason": "surface 28 m² hors collecte",
+    "date": "2026-12-27"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299138735A1KIVHAP000": {
+    "reason": "surface 90 m² hors collecte",
+    "date": "2026-12-27"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299139129A1KIVHAP000": {
+    "reason": "surface 39 m² hors collecte",
     "date": "2026-12-27"
   }
 }
