@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:49:41.980Z",
+  "updatedAt": "2026-12-28T14:22:14.886Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -1873,8 +1873,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -1972,8 +1972,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2021,8 +2021,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2077,8 +2077,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2129,7 +2129,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-30",
@@ -2144,7 +2144,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-28"
     },
     {
       "id": "paruvendu-1295115557",
@@ -2181,8 +2182,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2236,8 +2237,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2283,8 +2284,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2343,8 +2344,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2401,8 +2402,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2454,7 +2455,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-30",
@@ -2469,7 +2470,8 @@
         "Procédure en cours dans la copropriété",
         "Charges élevées",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-28"
     },
     {
       "id": "paruvendu-1286599732",
@@ -2506,8 +2508,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2554,8 +2556,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2653,8 +2655,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2703,8 +2705,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2756,8 +2758,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2804,8 +2806,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2854,8 +2856,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2905,8 +2907,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -2955,8 +2957,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-02",
-      "lastChecked": "2026-12-02",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -3036,10 +3038,9 @@
       "gesKg": 25,
       "dpeDerived": false,
       "parking": {
-        "count": 0,
-        "type": null,
-        "detail": null,
-        "uncertain": true
+        "count": 1,
+        "type": "souterrain",
+        "detail": "parking"
       },
       "floor": "dernier étage",
       "elevator": true,
@@ -3056,8 +3057,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-02",
-      "lastChecked": "2026-12-02",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -3275,8 +3276,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-02",
-      "lastChecked": "2026-12-02",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -3339,8 +3340,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-02",
-      "lastChecked": "2026-12-02",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -3386,7 +3387,7 @@
       "city": "Biarritz",
       "postalCode": "64200",
       "distanceKm": 6.8,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-12-02",
@@ -3408,7 +3409,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-28"
     },
     {
       "id": "paruvendu-1292607314",
@@ -3442,7 +3444,7 @@
       "city": "Biarritz",
       "postalCode": "64200",
       "distanceKm": 6.8,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-12-02",
@@ -3459,7 +3461,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-28"
     },
     {
       "id": "paruvendu-1293826041",
@@ -9574,7 +9577,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299098325A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299109603A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299125957A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299138127A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299138127A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299165422A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -9751,7 +9755,10 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299109821A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299126189A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299126057A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299126191A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299126191A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299165514A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299165634A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299165636A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -11329,8 +11336,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-02",
-      "lastChecked": "2026-12-02",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -12258,7 +12265,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299125877A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299125831A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299138001A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299138045A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299138045A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299165665A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -12521,7 +12529,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299081013A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299098612A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299109868A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299126243A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299126243A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299165682A1KIVHAP000"
       ],
       "duplicates": [
         "fnaim.fr",
@@ -13150,7 +13159,8 @@
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299098547A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299109810A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299126179A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299126179A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299165625A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -15381,6 +15391,12 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299159139A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -30765,7 +30781,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299080838A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299098438A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299109707A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299126070A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299126070A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299165527A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -40932,8 +40949,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-11-30",
@@ -40983,8 +41000,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "priceHistory": [
         {
           "date": "2026-11-30",
@@ -41028,7 +41045,7 @@
       "city": "Hendaye",
       "postalCode": "64700",
       "distanceKm": 28.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
@@ -41053,7 +41070,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-28"
     },
     {
       "id": "paruvendu-1298096616",
@@ -41087,7 +41105,7 @@
       "city": "Saint-Martin-de-Seignanx",
       "postalCode": "40390",
       "distanceKm": 9.1,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
@@ -41101,7 +41119,8 @@
       "weaknesses": [
         "Nature du parking non précisée",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-28"
     },
     {
       "id": "paruvendu-1298144461",
@@ -45841,7 +45860,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298680257A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298813121A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298894089A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298957798A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298957798A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299159880A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -46654,7 +46674,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299080962A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299098563A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299109824A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299126194A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299126194A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299165639A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -47025,7 +47046,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298938399A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298938399A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299159138A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -50271,6 +50293,200 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299156675",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299156675A1KIVHAP000",
+      "title": "Annonce vente appartement 4 pièces de 81m2 à Bayonne (64100) - ParuVendu.fr ref 992793779606",
+      "price": 375900,
+      "surface": 81,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "A",
+      "dpeKwh": null,
+      "ges": null,
+      "gesKg": null,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "BAYONNE / 4 PIÈCES AVEC BALCON 23M² - Vie balnéaire - À deux pas des plages",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 375900
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299163725",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299163725A1KIVHAP000",
+      "title": "Annonce vente appartement 4 pièces de 79m2 à Urrugne (64122) - ParuVendu.fr ref 992793785733",
+      "price": 253000,
+      "surface": 79,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "D",
+      "dpeKwh": 211,
+      "ges": "D",
+      "gesKg": 45,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "garage",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "un espace généreux, d'un jardinet, et de la proximité des plages pour une qual",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Urrugne",
+      "postalCode": "64122",
+      "distanceKm": 23.2,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 253000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299163726",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299163726A1KIVHAP000",
+      "title": "Annonce vente appartement 4 pièces de 78m2 à Urrugne (64122) - ParuVendu.fr ref 992793785734",
+      "price": 243000,
+      "surface": 78,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "F",
+      "dpeKwh": 379,
+      "ges": "C",
+      "gesKg": 17,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "garage",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "ec un garage privé et un jardin à partager",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Urrugne",
+      "postalCode": "64122",
+      "distanceKm": 23.2,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 243000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299145341",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299145341A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 69m2 à Soorts-hossegor (40150) - ParuVendu.fr ref 992793768750",
+      "price": 366490,
+      "surface": 69,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "E",
+      "dpeKwh": 284,
+      "ges": "B",
+      "gesKg": 9,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "box",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": 988,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "rafraichir",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Soorts-Hossegor",
+      "postalCode": "40150",
+      "distanceKm": 20.1,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "lastChecked": "2026-12-28",
+      "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 366490
+        }
+      ],
+      "weaknesses": [
+        "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
