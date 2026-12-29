@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:34:34.322Z",
+  "updatedAt": "2026-12-29T21:50:41.298Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -2303,7 +2303,8 @@
       ],
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1290055250A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299029441A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299029441A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299201787A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -9766,7 +9767,9 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299165514A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299165634A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299165636A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299170830A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299170830A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299170216A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299170345A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -19737,7 +19740,8 @@
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299081825A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299110404A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299171162A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299171162A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299170196A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -43722,8 +43726,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
-      "lastChecked": "2026-12-08",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-08",
@@ -43772,8 +43776,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
-      "lastChecked": "2026-12-08",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-08",
@@ -43822,8 +43826,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
-      "lastChecked": "2026-12-08",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-08",
@@ -43872,8 +43876,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
-      "lastChecked": "2026-12-09",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-09",
@@ -43927,8 +43931,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
-      "lastChecked": "2026-12-09",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-09",
@@ -43976,8 +43980,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
-      "lastChecked": "2026-12-10",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-10",
@@ -44026,8 +44030,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
-      "lastChecked": "2026-12-10",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-10",
@@ -44072,7 +44076,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-10",
       "lastSeen": "2026-12-10",
@@ -44087,7 +44091,8 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-29"
     },
     {
       "id": "paruvendu-1298488464",
@@ -44124,8 +44129,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
-      "lastChecked": "2026-12-10",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-10",
@@ -44171,7 +44176,7 @@
       "city": "Biarritz",
       "postalCode": "64200",
       "distanceKm": 6.8,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-10",
       "lastSeen": "2026-12-10",
@@ -44188,7 +44193,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-29"
     },
     {
       "id": "paruvendu-1298475934",
@@ -44225,8 +44231,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
-      "lastChecked": "2026-12-10",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-10",
@@ -44274,8 +44280,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
-      "lastChecked": "2026-12-10",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-10",
@@ -44325,7 +44331,7 @@
       "city": "Soorts-Hossegor",
       "postalCode": "40150",
       "distanceKm": 20.1,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-10",
       "lastSeen": "2026-12-10",
@@ -44346,7 +44352,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-29"
     },
     {
       "id": "paruvendu-1298499009",
@@ -44380,7 +44387,7 @@
       "city": "Seignosse",
       "postalCode": "40510",
       "distanceKm": 23.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-10",
       "lastSeen": "2026-12-10",
@@ -44401,14 +44408,15 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-29"
     },
     {
       "id": "fnaim-40150-844",
       "source": "FNAIM",
       "url": "https://www.fnaim.fr/annonce-immobiliere/53281147/17-acheter-appartement-soorts-hossegor-40150.htm",
       "title": "Achat Appartement 3 pièce(s) 53 m² SOORTS HOSSEGOR 40150 485 000 € - fnaim.fr",
-      "price": 485000,
+      "price": 198000,
       "surface": 53,
       "surfaceCarrez": null,
       "rooms": 3,
@@ -44423,13 +44431,13 @@
         "type": "inconnu",
         "detail": "parking"
       },
-      "floor": null,
+      "floor": "4e étage",
       "elevator": true,
       "charges": 600,
       "taxeFonciere": null,
       "exterior": "2 chambres Balcon Parking / Garage",
       "condition": "inconnu",
-      "year": null,
+      "year": 2005,
       "procedure": false,
       "quartier": null,
       "city": "Soorts-Hossegor",
@@ -44438,12 +44446,16 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
-      "lastChecked": "2026-12-10",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-10",
           "price": 485000
+        },
+        {
+          "date": "2026-12-29",
+          "price": 198000
         }
       ],
       "weaknesses": [
@@ -44492,7 +44504,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-11",
@@ -44512,7 +44524,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-29"
     },
     {
       "id": "paruvendu-1298515232",
@@ -44547,7 +44560,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-11",
@@ -44568,7 +44581,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-29"
     },
     {
       "id": "paruvendu-1298515231",
@@ -44606,8 +44620,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "lastChecked": "2026-12-11",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-11",
@@ -44655,8 +44669,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "lastChecked": "2026-12-11",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-11",
@@ -44703,8 +44717,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "lastChecked": "2026-12-11",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-11",
@@ -44750,7 +44764,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-11",
@@ -44765,7 +44779,8 @@
         "Parking non confirmé",
         "Procédure en cours dans la copropriété",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-29"
     },
     {
       "id": "paruvendu-1298507087",
@@ -44800,7 +44815,7 @@
       "city": "Bayonne",
       "postalCode": "64100",
       "distanceKm": 0,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-11",
@@ -44815,7 +44830,8 @@
         "Parking non confirmé",
         "Procédure en cours dans la copropriété",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-29"
     },
     {
       "id": "paruvendu-1298535095",
@@ -44849,7 +44865,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-11",
@@ -44888,7 +44904,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-29"
     },
     {
       "id": "paruvendu-1298515449",
@@ -44925,8 +44942,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "lastChecked": "2026-12-11",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-11",
@@ -44972,7 +44989,7 @@
       "city": "Boucau",
       "postalCode": "64340",
       "distanceKm": 3.6,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-11",
@@ -44986,7 +45003,8 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-29"
     },
     {
       "id": "paruvendu-1298507320",
@@ -45023,8 +45041,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "lastChecked": "2026-12-11",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-11",
@@ -45071,7 +45089,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-11",
@@ -45086,7 +45104,8 @@
         "Parking non confirmé",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-29"
     },
     {
       "id": "fnaim-64600-857",
@@ -45123,8 +45142,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "lastChecked": "2026-12-11",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-11",
@@ -45179,8 +45198,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "lastChecked": "2026-12-11",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-11",
@@ -45228,8 +45247,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "lastChecked": "2026-12-11",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
       "priceHistory": [
         {
           "date": "2026-12-11",
@@ -48245,6 +48264,12 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299202925A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -50761,6 +50786,156 @@
       "weaknesses": [
         "Nature du parking non précisée",
         "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299142799",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299142799A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 61m2 à Anglet (64600) - ParuVendu.fr ref 992793766791",
+      "price": 695000,
+      "surface": 61,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": null,
+      "dpeKwh": null,
+      "ges": null,
+      "gesKg": null,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "inconnu",
+        "detail": "deux places de stationnement idéalement situé près des plages et du golf à anglet anglet"
+      },
+      "floor": "rez-de-jardin",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "ièces avec un très grand jardin et deux places de stationnement idéalement s",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 695000
+        }
+      ],
+      "weaknesses": [
+        "DPE non trouvé dans l’annonce",
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299202260",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299202260A1KIVHAP000",
+      "title": "Annonce vente appartement 1 pièce de 13m2 à Biarritz (64200) - ParuVendu.fr ref 992793820944",
+      "price": 147000,
+      "surface": null,
+      "surfaceCarrez": null,
+      "rooms": 1,
+      "bedrooms": 1,
+      "dpe": "E",
+      "dpeKwh": 372,
+      "ges": "C",
+      "gesKg": 14,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": 360,
+      "taxeFonciere": null,
+      "exterior": null,
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Biarritz",
+      "postalCode": "64200",
+      "distanceKm": 6.8,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 147000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299199683",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299199683A1KIVHAP000",
+      "title": "Annonce vente appartement 4 pièces de 67m2 à Capbreton (40130) - ParuVendu.fr ref 992793818539",
+      "price": 435000,
+      "surface": 67,
+      "surfaceCarrez": null,
+      "rooms": 4,
+      "bedrooms": 3,
+      "dpe": "D",
+      "dpeKwh": 233,
+      "ges": "B",
+      "gesKg": 9,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking"
+      },
+      "floor": null,
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Capbreton",
+      "postalCode": "40130",
+      "distanceKm": 16.9,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29",
+      "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 435000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
