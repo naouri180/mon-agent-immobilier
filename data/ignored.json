@@ -613,11 +613,11 @@
   },
   "https://www.fnaim.fr/annonce-immobiliere/53147366/17-acheter-appartement-bayonne-64100.htm": {
     "reason": "surface 30 m² hors collecte",
-    "date": "2026-11-24"
+    "date": "2026-12-29"
   },
   "https://www.fnaim.fr/annonce-immobiliere/53147351/17-acheter-appartement-bayonne-64100.htm": {
     "reason": "surface 30 m² hors collecte",
-    "date": "2026-11-24"
+    "date": "2026-12-29"
   },
   "https://www.fnaim.fr/annonce-immobiliere/53169925/17-acheter-appartement-bayonne-64100.htm": {
     "reason": "surface 39 m² hors collecte",
@@ -5585,6 +5585,30 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1299161225A1KIVHAP000": {
     "reason": "surface 152 m² hors collecte",
+    "date": "2026-12-29"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299171501A1KIVHAP000": {
+    "reason": "surface 17 m² hors collecte",
+    "date": "2026-12-29"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299168149A1KIVHAP000": {
+    "reason": "surface 18 m² hors collecte",
+    "date": "2026-12-29"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299155878A1KIVHAP000": {
+    "reason": "surface 86 m² hors collecte",
+    "date": "2026-12-29"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299179193A1KIVHAP000": {
+    "reason": "surface 129 m² hors collecte",
+    "date": "2026-12-29"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299178822A1KIVHAP000": {
+    "reason": "surface 99 m² hors collecte",
+    "date": "2026-12-29"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299159136A1KIVHAP000": {
+    "reason": "surface 39 m² hors collecte",
     "date": "2026-12-29"
   }
 }

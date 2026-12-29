@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-29T00:12:37.147Z",
+  "lastRun": "2026-12-29T13:34:34.322Z",
   "mode": "search",
-  "message": "2 nouvelle(s) annonce(s), 2 baisse(s) de prix, 10 retirée(s). 20 annonce(s) revérifiée(s), 2 source(s) bloquée(s).",
+  "message": "2 nouvelle(s) annonce(s), 0 baisse(s) de prix, 13 retirée(s). 17 annonce(s) revérifiée(s), 2 source(s) bloquée(s).",
   "sources": [
     {
       "name": "Foncia",
@@ -9,7 +9,7 @@
     },
     {
       "name": "ParuVendu",
-      "result": "336 annonce(s) listée(s)"
+      "result": "335 annonce(s) listée(s)"
     },
     {
       "name": "FNAIM",
@@ -21,16 +21,12 @@
     }
   ],
   "stats": {
-    "pagesFetched": 98,
+    "pagesFetched": 92,
     "new": 2,
-    "priceDrops": 2,
-    "removed": 10,
-    "duplicates": 11,
-    "rejected": 7,
-    "rechecked": 20
-  },
-  "notifications": [
-    "ntfy : 1/1 envoyée(s)",
-    "e-mail non configuré (secrets SMTP absents)"
-  ]
+    "priceDrops": 0,
+    "removed": 13,
+    "duplicates": 4,
+    "rejected": 8,
+    "rechecked": 17
+  }
 }
