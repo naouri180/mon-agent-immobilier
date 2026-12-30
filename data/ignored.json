@@ -1657,7 +1657,7 @@
   },
   "https://www.fnaim.fr/annonce-immobiliere/53229345/17-acheter-appartement-pyrenees-atlantiques-64.htm": {
     "reason": "surface 86 m² hors collecte",
-    "date": "2026-11-30"
+    "date": "2026-12-30"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296877954A1KIVHAP000": {
     "reason": "surface 100 m² hors collecte",
@@ -1685,7 +1685,7 @@
   },
   "https://www.fnaim.fr/annonce-immobiliere/52421672/17-acheter-appartement-pyrenees-atlantiques-64.htm": {
     "reason": "surface 16 m² hors collecte",
-    "date": "2026-11-30"
+    "date": "2026-12-30"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296891231A1KIVHAP000": {
     "reason": "surface 96 m² hors collecte",
@@ -5630,5 +5630,33 @@
   "https://www.paruvendu.fr/immobilier/vente/appartement/1299178772A1KIVHAP000": {
     "reason": "surface 107 m² hors collecte",
     "date": "2026-12-29"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299215271A1KIVHAP000": {
+    "reason": "surface 87 m² hors collecte",
+    "date": "2026-12-30"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299237160A1KIVHAP000": {
+    "reason": "surface 132 m² hors collecte",
+    "date": "2026-12-30"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299237205A1KIVHAP000": {
+    "reason": "surface 114 m² hors collecte",
+    "date": "2026-12-30"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299237234A1KIVHAP000": {
+    "reason": "surface 115 m² hors collecte",
+    "date": "2026-12-30"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299232666A1KIVHAP000": {
+    "reason": "surface 88 m² hors collecte",
+    "date": "2026-12-30"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53305379/17-acheter-appartement-pyrenees-atlantiques-64.htm": {
+    "reason": "commune non reconnue",
+    "date": "2026-12-30"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53299029/17-acheter-appartement-capbreton-40130.htm": {
+    "reason": "surface 35 m² hors collecte",
+    "date": "2026-12-30"
   }
 }
