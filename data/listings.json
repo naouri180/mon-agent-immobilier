@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:52:30.592Z",
+  "updatedAt": "2026-12-30T21:26:12.337Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -104,7 +104,8 @@
         }
       ],
       "postalCode": "64100",
-      "distanceKm": 0
+      "distanceKm": 0,
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "capifrance-117218",
@@ -3600,8 +3601,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -3707,8 +3708,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -3815,7 +3816,7 @@
       "city": "Boucau",
       "postalCode": "64340",
       "distanceKm": 3.6,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-12-19",
@@ -3836,7 +3837,8 @@
       ],
       "duplicates": [
         "fnaim.fr"
-      ]
+      ],
+      "removedOn": "2026-12-30"
     },
     {
       "id": "paruvendu-1295281333",
@@ -3873,8 +3875,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -3972,7 +3974,7 @@
       "city": "Tarnos",
       "postalCode": "40220",
       "distanceKm": 5.5,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-12-19",
@@ -3987,7 +3989,8 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-30"
     },
     {
       "id": "paruvendu-1295432953",
@@ -4024,8 +4027,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -5209,7 +5212,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1291616400A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1291616400A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299247451A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -9775,7 +9779,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299165636A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299170830A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299170216A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299170345A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299170345A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299246383A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -12061,8 +12066,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -12121,8 +12126,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -12169,8 +12174,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -17343,7 +17348,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1291619320A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1291619320A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299244527A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -46956,8 +46962,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
-      "lastChecked": "2026-12-17",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-12-17",
@@ -47007,8 +47013,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
-      "lastChecked": "2026-12-17",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-12-17",
@@ -47058,8 +47064,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
-      "lastChecked": "2026-12-17",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-12-17",
@@ -47104,7 +47110,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
@@ -47124,7 +47130,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-30"
     },
     {
       "id": "paruvendu-1298777426",
@@ -47158,7 +47165,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
@@ -47179,7 +47186,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-30"
     },
     {
       "id": "paruvendu-1298775349",
@@ -47213,7 +47221,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
@@ -47235,7 +47243,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-30"
     },
     {
       "id": "paruvendu-1298765717",
@@ -47269,7 +47278,7 @@
       "city": "Soorts-Hossegor",
       "postalCode": "40150",
       "distanceKm": 20.1,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
@@ -47284,7 +47293,8 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-30"
     },
     {
       "id": "paruvendu-1298788903",
@@ -47322,8 +47332,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
-      "lastChecked": "2026-12-18",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-12-18",
@@ -47372,8 +47382,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
-      "lastChecked": "2026-12-18",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-12-18",
@@ -47421,8 +47431,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
-      "lastChecked": "2026-12-18",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-12-18",
@@ -47469,7 +47479,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
@@ -47490,7 +47500,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-30"
     },
     {
       "id": "paruvendu-1298812693",
@@ -47525,7 +47536,7 @@
       "city": "Anglet",
       "postalCode": "64600",
       "distanceKm": 3.4,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
@@ -47547,7 +47558,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-30"
     },
     {
       "id": "paruvendu-1298803604",
@@ -47585,8 +47597,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
-      "lastChecked": "2026-12-18",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-12-18",
@@ -47641,8 +47653,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
-      "lastChecked": "2026-12-18",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "priceHistory": [
         {
           "date": "2026-12-18",
@@ -47686,7 +47698,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
@@ -47707,7 +47719,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-30"
     },
     {
       "id": "paruvendu-1298812777",
@@ -47741,7 +47754,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
@@ -47756,7 +47769,8 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-30"
     },
     {
       "id": "paruvendu-1298812805",
@@ -47790,7 +47804,7 @@
       "city": "Capbreton",
       "postalCode": "40130",
       "distanceKm": 16.9,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
@@ -47805,7 +47819,8 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-30"
     },
     {
       "id": "paruvendu-1298813601",
@@ -47840,7 +47855,7 @@
       "city": "Saint-Vincent-de-Tyrosse",
       "postalCode": "40230",
       "distanceKm": 23,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
@@ -47861,7 +47876,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-30"
     },
     {
       "id": "paruvendu-1298812749",
@@ -47895,7 +47911,7 @@
       "city": "Saint-Vincent-de-Tyrosse",
       "postalCode": "40230",
       "distanceKm": 23,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
@@ -47915,7 +47931,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "removedOn": "2026-12-30"
     },
     {
       "id": "paruvendu-1298812781",
@@ -47949,7 +47966,7 @@
       "city": "Saint-Vincent-de-Tyrosse",
       "postalCode": "40230",
       "distanceKm": 23,
-      "status": "active",
+      "status": "removed",
       "verified": false,
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
@@ -47963,7 +47980,8 @@
       "weaknesses": [
         "Nature du parking non précisée",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "removedOn": "2026-12-30"
     },
     {
       "id": "foncia-00892282",
@@ -51085,6 +51103,103 @@
       ],
       "duplicates": [
         "paruvendu.fr"
+      ]
+    },
+    {
+      "id": "paruvendu-1299238083",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299238083A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 71m2 à Saint martin de seignanx (40390) - ParuVendu.fr ref 992793853691",
+      "price": 299000,
+      "surface": 71,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "F",
+      "dpeKwh": 362,
+      "ges": "C",
+      "gesKg": 13,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "exterieur",
+        "detail": "parking"
+      },
+      "floor": "1er étage",
+      "elevator": null,
+      "charges": 237,
+      "taxeFonciere": 850,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Saint-Martin-de-Seignanx",
+      "postalCode": "40390",
+      "distanceKm": 9.1,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "priceHistory": [
+        {
+          "date": "2026-12-30",
+          "price": 299000
+        }
+      ],
+      "weaknesses": [
+        "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299246524",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299246524A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 74m2 à Soorts hossegor (40150) - ParuVendu.fr ref 992793860796",
+      "price": 565000,
+      "surface": 74,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 2,
+        "type": "inconnu",
+        "detail": "parking soorts hossegor"
+      },
+      "floor": "1er étage",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "3 de 74,38m² avec 8m² de terrasse et parking Soorts hossegor",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Soorts-Hossegor",
+      "postalCode": "40150",
+      "distanceKm": 20.1,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "priceHistory": [
+        {
+          "date": "2026-12-30",
+          "price": 565000
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
   ]
