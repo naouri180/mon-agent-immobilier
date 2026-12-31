@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:26:12.337Z",
+  "updatedAt": "2026-12-31T13:09:51.623Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -12222,8 +12222,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-31",
+      "lastChecked": "2026-12-31",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -12275,8 +12275,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-31",
+      "lastChecked": "2026-12-31",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -12346,8 +12346,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-31",
+      "lastChecked": "2026-12-31",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -12393,8 +12393,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-31",
+      "lastChecked": "2026-12-31",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -12548,8 +12548,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-31",
+      "lastChecked": "2026-12-31",
       "priceHistory": [
         {
           "date": "2026-10-25",
@@ -12969,8 +12969,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-31",
+      "lastChecked": "2026-12-31",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -13018,8 +13018,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-31",
+      "lastChecked": "2026-12-31",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -13067,8 +13067,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-31",
+      "lastChecked": "2026-12-31",
       "priceHistory": [
         {
           "date": "2026-10-26",
@@ -32033,7 +32033,8 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00582487",
@@ -32188,7 +32189,8 @@
       "weaknesses": [
         "Parking non confirmé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00822812",
@@ -32288,7 +32290,8 @@
         "Charges élevées",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00797274",
@@ -32337,7 +32340,8 @@
         "Charges élevées",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00848413",
@@ -32386,7 +32390,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00535169",
@@ -32435,7 +32440,8 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00762430",
@@ -32486,7 +32492,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00736731",
@@ -32585,7 +32592,8 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00828329",
@@ -32638,7 +32646,8 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00855579",
@@ -32694,7 +32703,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00828813",
@@ -32743,7 +32753,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00550328",
@@ -32792,7 +32803,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00789124",
@@ -32841,7 +32853,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00794913",
@@ -32895,11 +32908,13 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299138471A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299138471A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299266423A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00794670",
@@ -33102,7 +33117,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00764790",
@@ -33201,7 +33217,8 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00849165",
@@ -33251,7 +33268,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00858861",
@@ -33302,7 +33320,8 @@
       ],
       "weaknesses": [
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00746562",
@@ -33352,7 +33371,8 @@
         "Parking non confirmé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "paruvendu-1297435065",
@@ -36911,8 +36931,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-31",
+      "lastChecked": "2026-12-31",
       "priceHistory": [
         {
           "date": "2026-11-21",
@@ -36961,8 +36981,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-31",
+      "lastChecked": "2026-12-31",
       "priceHistory": [
         {
           "date": "2026-11-21",
@@ -51199,6 +51219,55 @@
       "weaknesses": [
         "Nature du parking non précisée",
         "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "fnaim-64700-974",
+      "source": "FNAIM",
+      "url": "https://www.fnaim.fr/annonce-immobiliere/53306147/17-acheter-appartement-hendaye-64700.htm",
+      "title": "Achat Appartement 2 pièce(s) 40 m² HENDAYE 64700 175 000 € - fnaim.fr",
+      "price": 175000,
+      "surface": 40,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": "C",
+      "dpeKwh": 169,
+      "ges": "A",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": null,
+      "elevator": true,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "rte et accès direct à un balcon",
+      "condition": "excellent",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Hendaye",
+      "postalCode": "64700",
+      "distanceKm": 28.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "lastChecked": "2026-12-31",
+      "priceHistory": [
+        {
+          "date": "2026-12-31",
+          "price": 175000
+        }
+      ],
+      "weaknesses": [
+        "Parking non confirmé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }

@@ -1661,7 +1661,7 @@
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296877954A1KIVHAP000": {
     "reason": "surface 100 m² hors collecte",
-    "date": "2026-11-30"
+    "date": "2026-12-31"
   },
   "https://www.paruvendu.fr/immobilier/vente/appartement/1296878859A1KIVHAP000": {
     "reason": "surface 20 m² hors collecte",
@@ -5662,5 +5662,25 @@
   "https://www.paruvendu.fr/immobilier/vente/appartement/1299246928A1KIVHAP000": {
     "reason": "surface 37 m² hors collecte",
     "date": "2026-12-30"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299264881A1KIVHAP000": {
+    "reason": "surface 86 m² hors collecte",
+    "date": "2026-12-31"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299264461A1KIVHAP000": {
+    "reason": "surface 25 m² hors collecte",
+    "date": "2026-12-31"
+  },
+  "https://www.paruvendu.fr/immobilier/vente/appartement/1299270609A1KIVHAP000": {
+    "reason": "surface 86 m² hors collecte",
+    "date": "2026-12-31"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53306129/17-acheter-appartement-anglet-64600.htm": {
+    "reason": "surface 31 m² hors collecte",
+    "date": "2026-12-31"
+  },
+  "https://www.fnaim.fr/annonce-immobiliere/53306119/17-acheter-appartement-biarritz-64200.htm": {
+    "reason": "surface 25 m² hors collecte",
+    "date": "2026-12-31"
   }
 }
