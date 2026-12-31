@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:09:51.623Z",
+  "updatedAt": "2026-12-31T21:24:49.890Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -1260,7 +1260,8 @@
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298061669A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299028341A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299072506A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299072506A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299283087A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -3726,7 +3727,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1298793295A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299069874A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299110566A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299176276A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299176276A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299285387A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -10336,6 +10338,12 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.fnaim.fr/annonce-immobiliere/53063903/17-acheter-appartement-soorts-hossegor-40150.htm"
+      ],
+      "duplicates": [
+        "fnaim.fr"
       ]
     },
     {
@@ -21419,7 +21427,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1298023978A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1298023978A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299278558A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -32909,7 +32918,8 @@
       ],
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299138471A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299266423A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299266423A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299279646A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -37082,8 +37092,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-31",
+      "lastChecked": "2026-12-31",
       "priceHistory": [
         {
           "date": "2026-11-21",
@@ -37132,8 +37142,8 @@
       "status": "active",
       "verified": false,
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-19",
-      "lastChecked": "2026-12-19",
+      "lastSeen": "2026-12-31",
+      "lastChecked": "2026-12-31",
       "priceHistory": [
         {
           "date": "2026-11-21",
@@ -48049,7 +48059,8 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00807337",
@@ -48098,7 +48109,8 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00834712",
@@ -48146,7 +48158,8 @@
       "weaknesses": [
         "Charges élevées",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00603769",
@@ -48195,7 +48208,8 @@
         "Prix au m² élevé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00679602",
@@ -48243,7 +48257,8 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00889142",
@@ -48292,7 +48307,8 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00655776",
@@ -48346,7 +48362,8 @@
       ],
       "duplicates": [
         "paruvendu.fr"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00887272",
@@ -48394,7 +48411,8 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00890704",
@@ -49365,7 +49383,8 @@
       ],
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299079489A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299136845A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299136845A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299282778A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -51268,6 +51287,55 @@
       ],
       "weaknesses": [
         "Parking non confirmé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299282779",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299282779A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 63m2 à Anglet (64600) - ParuVendu.fr ref 992793894557",
+      "price": 457560,
+      "surface": 63,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 45,
+      "ges": "A",
+      "gesKg": 3,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "inconnu",
+        "detail": "parking anglet"
+      },
+      "floor": "2ème étage",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "T3 de 63,3m² avec 8m² de jardin et parking Anglet",
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Anglet",
+      "postalCode": "64600",
+      "distanceKm": 3.4,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "lastChecked": "2026-12-31",
+      "priceHistory": [
+        {
+          "date": "2026-12-31",
+          "price": 457560
+        }
+      ],
+      "weaknesses": [
+        "Nature du parking non précisée",
+        "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
