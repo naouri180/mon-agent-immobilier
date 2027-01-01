@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:42:00.901Z",
+  "updatedAt": "2027-01-01T21:42:14.091Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -3729,7 +3729,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299110566A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299176276A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299285387A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299300646A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299300646A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299312835A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -4628,7 +4629,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1296128239A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297181107A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297719473A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1297946906A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1297946906A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299315436A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -8853,7 +8855,9 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1287869311A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1287869311A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299313865A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299312860A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -16969,6 +16973,12 @@
       ],
       "weaknesses": [
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299314064A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -26865,7 +26875,8 @@
       ],
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1297424544A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1297757476A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1297757476A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299313864A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -32921,7 +32932,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299138471A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299266423A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299279646A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299301255A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299301255A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299316745A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -34699,7 +34711,8 @@
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ],
       "altUrls": [
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299138591A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299138591A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299316776A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -38864,6 +38877,12 @@
         "Parking non confirmé",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299314019A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -51243,6 +51262,12 @@
         "Nature du parking non précisée",
         "Prix au m² élevé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ],
+      "altUrls": [
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299316578A1KIVHAP000"
+      ],
+      "duplicates": [
+        "paruvendu.fr"
       ]
     },
     {
@@ -51389,6 +51414,56 @@
       "weaknesses": [
         "Prix au m² élevé",
         "État non précisé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299311931",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299311931A1KIVHAP000",
+      "title": "Annonce vente appartement 2 pièces de 42m2 à Saint vincent de tyrosse (40230) - ParuVendu.fr ref 992793921391",
+      "price": 212000,
+      "surface": 42,
+      "surfaceCarrez": null,
+      "rooms": 2,
+      "bedrooms": 1,
+      "dpe": null,
+      "dpeKwh": null,
+      "ges": null,
+      "gesKg": null,
+      "dpeDerived": false,
+      "parking": {
+        "count": 0,
+        "type": null,
+        "detail": null,
+        "uncertain": true
+      },
+      "floor": "1er étage",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": null,
+      "condition": "neuf",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Saint-Vincent-de-Tyrosse",
+      "postalCode": "40230",
+      "distanceKm": 23,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "lastChecked": "2027-01-01",
+      "priceHistory": [
+        {
+          "date": "2027-01-01",
+          "price": 212000
+        }
+      ],
+      "weaknesses": [
+        "DPE non trouvé dans l’annonce",
+        "Parking non confirmé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
