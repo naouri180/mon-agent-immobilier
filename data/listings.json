@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:24:49.890Z",
+  "updatedAt": "2027-01-01T13:42:00.901Z",
   "listings": [
     {
       "id": "paruvendu-1295247715",
@@ -3728,7 +3728,8 @@
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299069874A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299110566A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299176276A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299285387A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299285387A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299300646A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -32919,7 +32920,8 @@
       "altUrls": [
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299138471A1KIVHAP000",
         "https://www.paruvendu.fr/immobilier/vente/appartement/1299266423A1KIVHAP000",
-        "https://www.paruvendu.fr/immobilier/vente/appartement/1299279646A1KIVHAP000"
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299279646A1KIVHAP000",
+        "https://www.paruvendu.fr/immobilier/vente/appartement/1299301255A1KIVHAP000"
       ],
       "duplicates": [
         "paruvendu.fr"
@@ -48460,7 +48462,8 @@
       "weaknesses": [
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00884641",
@@ -48509,7 +48512,8 @@
         "Nature du parking non précisée",
         "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
-      ]
+      ],
+      "lastCheckProblem": "accès refusé par le site"
     },
     {
       "id": "foncia-00884743",
@@ -51336,6 +51340,55 @@
       "weaknesses": [
         "Nature du parking non précisée",
         "Prix au m² élevé",
+        "Fiche lue automatiquement : à vérifier sur l’annonce"
+      ]
+    },
+    {
+      "id": "paruvendu-1299289802",
+      "source": "ParuVendu",
+      "url": "https://www.paruvendu.fr/immobilier/vente/appartement/1299289802A1KIVHAP000",
+      "title": "Annonce vente appartement 3 pièces de 70m2 à Bayonne (64100) - ParuVendu.fr ref 992793900886",
+      "price": 470000,
+      "surface": 70,
+      "surfaceCarrez": null,
+      "rooms": 3,
+      "bedrooms": 2,
+      "dpe": "A",
+      "dpeKwh": 50,
+      "ges": "D",
+      "gesKg": 5,
+      "dpeDerived": false,
+      "parking": {
+        "count": 1,
+        "type": "souterrain",
+        "detail": "parking"
+      },
+      "floor": "dernier étage",
+      "elevator": null,
+      "charges": null,
+      "taxeFonciere": null,
+      "exterior": "Balcon / Terrasse",
+      "condition": "inconnu",
+      "year": null,
+      "procedure": null,
+      "quartier": null,
+      "city": "Bayonne",
+      "postalCode": "64100",
+      "distanceKm": 0,
+      "status": "active",
+      "verified": false,
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "lastChecked": "2027-01-01",
+      "priceHistory": [
+        {
+          "date": "2027-01-01",
+          "price": 470000
+        }
+      ],
+      "weaknesses": [
+        "Prix au m² élevé",
+        "État non précisé",
         "Fiche lue automatiquement : à vérifier sur l’annonce"
       ]
     }
