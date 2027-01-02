@@ -1,7 +1,7 @@
 {
-  "lastRun": "2027-01-01T21:42:14.091Z",
+  "lastRun": "2027-01-02T12:16:52.145Z",
   "mode": "search",
-  "message": "1 nouvelle(s) annonce(s), 0 baisse(s) de prix, 0 retirée(s). 0 annonce(s) revérifiée(s), 2 source(s) bloquée(s).",
+  "message": "5 nouvelle(s) annonce(s), 0 baisse(s) de prix, 0 retirée(s). 0 annonce(s) revérifiée(s), 2 source(s) bloquée(s).",
   "sources": [
     {
       "name": "Foncia",
@@ -9,7 +9,7 @@
     },
     {
       "name": "ParuVendu",
-      "result": "340 annonce(s) listée(s)"
+      "result": "329 annonce(s) listée(s)"
     },
     {
       "name": "FNAIM",
@@ -21,11 +21,11 @@
     }
   ],
   "stats": {
-    "pagesFetched": 96,
-    "new": 1,
+    "pagesFetched": 103,
+    "new": 5,
     "priceDrops": 0,
     "removed": 0,
-    "duplicates": 10,
+    "duplicates": 13,
     "rejected": 7,
     "rechecked": 0
   }
